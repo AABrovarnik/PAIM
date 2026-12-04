@@ -1,0 +1,43 @@
+{
+  "role": "ps02",
+  "request": {
+    "context": {
+      "now": "2026-12-07T09:00:00+03:00",
+      "run_id": "N06",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "ttl_seconds": 86400,
+      "policy": "Синтетические данные. Канал owner_private согласован только в анализе, внешние эффекты запрещены."
+    },
+    "messages": [
+      {
+        "provider": "gmail",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "m1",
+        "source_id": "s-m1",
+        "subject": "Сверка",
+        "body": "Сверьте остатки по складу №10 до 10 декабря 2026 года.",
+        "freshness_status": "fresh"
+      },
+      {
+        "provider": "gmail",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-05T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "m2",
+        "source_id": "s-m2",
+        "subject": "Уточнение реквизитов",
+        "body": "Уточните банковские реквизиты по заявке №77 до 11 декабря 2026 года.",
+        "freshness_status": "stale"
+      }
+    ]
+  }
+}

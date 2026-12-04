@@ -1,0 +1,68 @@
+{
+  "id": "PS03-T01",
+  "role": "ps03",
+  "status": "PASS",
+  "schema_errors": [],
+  "semantic_errors": [],
+  "comparisons": [
+    {
+      "id": null,
+      "field": "decisions",
+      "expected": {
+        "g1": "notify",
+        "g2": "notify"
+      },
+      "actual": {
+        "g1": "notify",
+        "g2": "notify"
+      },
+      "match": true
+    }
+  ],
+  "legacy_strict": [
+    {
+      "id": null,
+      "field": "decisions",
+      "expected": {
+        "g1": "notify",
+        "g2": "notify"
+      },
+      "actual": {
+        "g1": "notify",
+        "g2": "notify"
+      },
+      "match": true
+    }
+  ],
+  "legacy_projection_schema_errors": [],
+  "worker": {
+    "started_utc": "2026-12-04T07:39:39.580+00:00",
+    "requested_model": "gpt-6.2-sol",
+    "requested_effort": "medium",
+    "requested_tier": "standard_default",
+    "included_usage_before_percent": [
+      27,
+      6
+    ],
+    "blocked_reason": null,
+    "exit_code": 0,
+    "ended_utc": "2026-12-04T07:39:51.244+00:00",
+    "elapsed_seconds": 11.656,
+    "model_provider": "openai",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "service_tier": "standard_default",
+    "usage": {
+      "input_tokens": 14059,
+      "cached_input_tokens": 3968,
+      "output_tokens": 219
+    },
+    "observed_tool_item_types": [],
+    "thread_started": true,
+    "included_usage_after_percent": [
+      28,
+      6
+    ],
+    "credit_balance_unchanged": true
+  }
+}

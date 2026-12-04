@@ -1,0 +1,37 @@
+{
+  "run_id": "N04",
+  "status": "ok",
+  "limitations": [],
+  "actions": [
+    {
+      "message_id": "m1",
+      "source_id": "s-m1",
+      "evidence": "Проверьте заявку №51 до 8 декабря 2026 года.",
+      "kind": "task",
+      "title": "Проверить заявку №51",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": "2026-12-08",
+      "due_at": null,
+      "due_tz": null,
+      "event_start": null,
+      "event_end": null,
+      "question": null
+    },
+    {
+      "message_id": "m1",
+      "source_id": "s-m1",
+      "evidence": "Отправьте подписанный акт в 16:00 9 декабря 2026 года по Москве.",
+      "kind": "task",
+      "title": "Отправить подписанный акт",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": null,
+      "due_at": "2026-12-09T16:00:00+03:00",
+      "due_tz": "Europe/Moscow",
+      "event_start": null,
+      "event_end": null,
+      "question": null
+    }
+  ]
+}

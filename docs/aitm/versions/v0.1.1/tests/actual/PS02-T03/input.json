@@ -1,0 +1,43 @@
+{
+  "role": "ps02",
+  "request": {
+    "context": {
+      "run_id": "PS02-T03",
+      "now": "2026-12-07T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Синтетическая среда. Разрешён анализ; внешние действия запрещены. Канал owner_private согласован для моделирования рекомендаций. Цели: исполнение договоров и безопасность инфраструктуры.",
+      "ttl_seconds": 86400
+    },
+    "messages": [
+      {
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "f1",
+        "source_id": "s-f1",
+        "subject": "Встреча",
+        "body": "Предлагаю встречу 8 декабря 2026 года с 11:30 до 12:00 по Москве.",
+        "freshness_status": "fresh"
+      },
+      {
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": null,
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "f2",
+        "source_id": "s-f2",
+        "subject": "Уточнение",
+        "body": "Нужно согласовать проект завтра.",
+        "freshness_status": "fresh"
+      }
+    ]
+  }
+}

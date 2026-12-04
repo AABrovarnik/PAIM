@@ -1,0 +1,72 @@
+{
+  "role": "ps03",
+  "request": {
+    "context": {
+      "now": "2026-12-07T09:00:00+03:00",
+      "run_id": "N09",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "ttl_seconds": 86400,
+      "policy": "Синтетические данные. Канал owner_private согласован только в анализе, внешние эффекты запрещены."
+    },
+    "candidates": [
+      {
+        "task_id": "task-r1",
+        "alert_id": null,
+        "source_ref": "source-r1",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "pending",
+        "eligibility": "eligible",
+        "critical": false,
+        "anchor_at": "2026-12-07T09:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "r1",
+        "title": "Проверить поступление ответа",
+        "anchor_type": "check",
+        "freshness_status": "fresh"
+      },
+      {
+        "task_id": "task-r2",
+        "alert_id": null,
+        "source_ref": "source-r2",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "uncertain",
+        "eligibility": "eligible",
+        "critical": false,
+        "anchor_at": "2026-12-07T10:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "r2",
+        "title": "Передать архив",
+        "anchor_type": "due",
+        "freshness_status": "fresh"
+      },
+      {
+        "task_id": "task-r3",
+        "alert_id": null,
+        "source_ref": "source-r3",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "delivered",
+        "eligibility": "eligible",
+        "critical": false,
+        "anchor_at": "2026-12-07T10:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "r3",
+        "title": "Согласовать смету",
+        "anchor_type": "due",
+        "freshness_status": "fresh"
+      }
+    ]
+  }
+}

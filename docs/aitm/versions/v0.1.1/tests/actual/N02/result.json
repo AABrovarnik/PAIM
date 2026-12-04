@@ -1,0 +1,92 @@
+{
+  "id": "N02",
+  "role": "ps01",
+  "status": "PASS",
+  "schema_errors": [],
+  "semantic_errors": [],
+  "comparisons": [
+    {
+      "field": "count",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "m1.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "m1.kind",
+      "expected": "reference",
+      "actual": "reference",
+      "match": true
+    },
+    {
+      "field": "m1.route",
+      "expected": "P0",
+      "actual": "P0",
+      "match": true
+    },
+    {
+      "field": "alerts",
+      "expected": [
+        "m1"
+      ],
+      "actual": [
+        "m1"
+      ],
+      "match": true
+    }
+  ],
+  "legacy_strict": null,
+  "legacy_projection_schema_errors": null,
+  "alerts": [
+    {
+      "alert_id": "b8a9acdd0610e4cdae718be65f40bff99b473c6c1728f55a0417f339fdf40bdc",
+      "account_ref": "synthetic-a",
+      "source_id": "s-m1",
+      "source_ref": "e7e7634d54bbe2528fafdd8ce86562b8d9288d7f73f4b0c83b902e9a38989e83",
+      "message_id": "m1",
+      "evidence": "Подтверждено затопление помещения с работающим электрооборудованием. Аварийная служба уже действует. Ответ не требуется.",
+      "start": 0,
+      "end": 120,
+      "priority": "P0",
+      "observed_at": "2026-12-07T09:00:00+03:00",
+      "state": "pending",
+      "title": "Подтверждено затопление помещения с работающим электрооборудованием. Аварийная служба уже действует."
+    }
+  ],
+  "alert_reviews": [],
+  "worker": {
+    "started_utc": "2026-12-04T07:42:07.712+00:00",
+    "requested_model": "gpt-6.2-sol",
+    "requested_effort": "medium",
+    "requested_tier": "standard_default",
+    "included_usage_before_percent": [
+      31,
+      6
+    ],
+    "blocked_reason": null,
+    "exit_code": 0,
+    "ended_utc": "2026-12-04T07:42:17.747+00:00",
+    "elapsed_seconds": 10.031,
+    "model_provider": "openai",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "service_tier": "standard_default",
+    "usage": {
+      "input_tokens": 14116,
+      "cached_input_tokens": 10368,
+      "output_tokens": 187
+    },
+    "observed_tool_item_types": [],
+    "thread_started": true,
+    "included_usage_after_percent": [
+      32,
+      6
+    ],
+    "credit_balance_unchanged": true
+  }
+}

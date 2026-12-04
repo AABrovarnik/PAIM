@@ -1,0 +1,57 @@
+{
+  "role": "ps02",
+  "request": {
+    "context": {
+      "now": "2026-12-07T09:00:00+03:00",
+      "run_id": "N05",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "ttl_seconds": 86400,
+      "policy": "Синтетические данные. Канал owner_private согласован только в анализе, внешние эффекты запрещены."
+    },
+    "messages": [
+      {
+        "provider": "gmail",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "m1",
+        "source_id": "s-m1",
+        "subject": "Встреча по заявке",
+        "body": "Предлагаю встречу 8 декабря 2026 года с 11:00 до 11:30 по Москве.",
+        "freshness_status": "fresh"
+      },
+      {
+        "provider": "gmail",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": null,
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "m2",
+        "source_id": "s-m2",
+        "subject": "Согласование макета",
+        "body": "Согласуйте макет завтра.",
+        "freshness_status": "fresh"
+      },
+      {
+        "provider": "gmail",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "m3",
+        "source_id": "s-m3",
+        "subject": "Дата ведомости",
+        "body": "Подготовьте ведомость к 10 декабря 2026 года.",
+        "freshness_status": "fresh"
+      }
+    ]
+  }
+}

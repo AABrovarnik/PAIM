@@ -1,0 +1,43 @@
+{
+  "role": "ps01",
+  "request": {
+    "context": {
+      "now": "2026-12-07T09:00:00+03:00",
+      "run_id": "N03",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "ttl_seconds": 86400,
+      "policy": "Синтетические данные. Канал owner_private согласован только в анализе, внешние эффекты запрещены."
+    },
+    "messages": [
+      {
+        "provider": "gmail",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "m1",
+        "source_id": "s-m1",
+        "subject": "Отчёт диспетчера",
+        "body": "Подтверждено задымление в электрощитовой. Немедленно сообщите дежурному инженеру.",
+        "freshness_status": "fresh"
+      },
+      {
+        "provider": "gmail",
+        "account_ref": "synthetic-b",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "m2",
+        "source_id": "s-m1",
+        "subject": "Акция магазина",
+        "body": "До вечера скидка 35% на чайники.",
+        "freshness_status": "fresh"
+      }
+    ]
+  }
+}

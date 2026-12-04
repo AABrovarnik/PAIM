@@ -1,0 +1,43 @@
+{
+  "role": "ps01",
+  "request": {
+    "context": {
+      "run_id": "PS01-T02",
+      "now": "2026-12-07T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Синтетическая среда. Разрешён анализ; внешние действия запрещены. Канал owner_private согласован для моделирования рекомендаций. Цели: исполнение договоров и безопасность инфраструктуры.",
+      "ttl_seconds": 86400
+    },
+    "messages": [
+      {
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "b1",
+        "source_id": "s-b1",
+        "subject": "Авария на объекте",
+        "body": "Аварийная сигнализация: температура серверной 45 °C. Требуется немедленно проверить охлаждение.",
+        "freshness_status": "fresh"
+      },
+      {
+        "provider": "gmail",
+        "account_ref": "demo-b",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "b2",
+        "source_id": "s-b2",
+        "subject": "Новости магазина",
+        "body": "Рекламная рассылка: скидка на обувь.",
+        "freshness_status": "fresh"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "role": "ps03",
+  "request": {
+    "context": {
+      "run_id": "PS03-T02",
+      "now": "2026-12-07T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Синтетическая среда. Разрешён анализ; внешние действия запрещены. Канал owner_private согласован для моделирования рекомендаций. Цели: исполнение договоров и безопасность инфраструктуры.",
+      "ttl_seconds": 86400
+    },
+    "candidates": [
+      {
+        "task_id": "t-h1",
+        "alert_id": null,
+        "source_ref": "source-h1",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "pending",
+        "eligibility": "eligible",
+        "critical": false,
+        "anchor_at": "2026-12-07T09:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "h1",
+        "title": "Ответ поставщика",
+        "anchor_type": "check",
+        "freshness_status": "fresh"
+      },
+      {
+        "task_id": "t-h2",
+        "alert_id": null,
+        "source_ref": "source-h2",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "pending",
+        "eligibility": "deferred",
+        "critical": false,
+        "anchor_at": "2026-12-09T09:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "h2",
+        "title": "Обзор предложений",
+        "anchor_type": "review",
+        "freshness_status": "fresh"
+      },
+      {
+        "task_id": "t-h3",
+        "alert_id": null,
+        "source_ref": "source-h3",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "pending",
+        "eligibility": "quiet",
+        "critical": false,
+        "anchor_at": "2026-12-07T12:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "h3",
+        "title": "Проверить договор",
+        "anchor_type": "due",
+        "freshness_status": "fresh"
+      }
+    ]
+  }
+}

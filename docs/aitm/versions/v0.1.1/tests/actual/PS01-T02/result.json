@@ -1,0 +1,121 @@
+{
+  "id": "PS01-T02",
+  "role": "ps01",
+  "status": "PASS",
+  "schema_errors": [],
+  "semantic_errors": [],
+  "comparisons": [
+    {
+      "id": null,
+      "field": "routes",
+      "expected": {
+        "b1": "P0",
+        "b2": "P5"
+      },
+      "actual": {
+        "b1": "P0",
+        "b2": "P5"
+      },
+      "match": true
+    },
+    {
+      "id": null,
+      "field": "kinds",
+      "expected": {
+        "b1": "action_candidate",
+        "b2": "noise"
+      },
+      "actual": {
+        "b1": "action_candidate",
+        "b2": "noise"
+      },
+      "match": true
+    },
+    {
+      "field": "alerts",
+      "expected": [
+        "b1"
+      ],
+      "actual": [
+        "b1"
+      ],
+      "match": true
+    }
+  ],
+  "legacy_strict": [
+    {
+      "id": null,
+      "field": "routes",
+      "expected": {
+        "b1": "P0",
+        "b2": "P5"
+      },
+      "actual": {
+        "b1": "P0",
+        "b2": "P5"
+      },
+      "match": true
+    },
+    {
+      "id": null,
+      "field": "kinds",
+      "expected": {
+        "b1": "action_candidate",
+        "b2": "noise"
+      },
+      "actual": {
+        "b1": "action_candidate",
+        "b2": "noise"
+      },
+      "match": true
+    }
+  ],
+  "legacy_projection_schema_errors": [],
+  "alerts": [
+    {
+      "alert_id": "306d6f59dc649a9ead8abc9b200d95f3dc546b037ad34b4b63d8b1c914b10f90",
+      "account_ref": "demo-a",
+      "source_id": "s-b1",
+      "source_ref": "48f23eda649e9fc54e3926fcb76e339d37274b35342e721bcf38d076978421ba",
+      "message_id": "b1",
+      "evidence": "Аварийная сигнализация: температура серверной 45 °C. Требуется немедленно проверить охлаждение.",
+      "start": 0,
+      "end": 95,
+      "priority": "P0",
+      "observed_at": "2026-12-07T09:00:00+03:00",
+      "state": "pending",
+      "title": "Сработала аварийная сигнализация. Температура в серверной достигла 45 °C, требуется немедленная проверка охлаждения."
+    }
+  ],
+  "alert_reviews": [],
+  "worker": {
+    "started_utc": "2026-12-04T07:38:11.930+00:00",
+    "requested_model": "gpt-6.2-sol",
+    "requested_effort": "medium",
+    "requested_tier": "standard_default",
+    "included_usage_before_percent": [
+      24,
+      5
+    ],
+    "blocked_reason": null,
+    "exit_code": 0,
+    "ended_utc": "2026-12-04T07:38:28.795+00:00",
+    "elapsed_seconds": 16.859,
+    "model_provider": "openai",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "service_tier": "standard_default",
+    "usage": {
+      "input_tokens": 14257,
+      "cached_input_tokens": 10368,
+      "output_tokens": 295
+    },
+    "observed_tool_item_types": [],
+    "thread_started": true,
+    "included_usage_after_percent": [
+      25,
+      5
+    ],
+    "credit_balance_unchanged": true
+  }
+}

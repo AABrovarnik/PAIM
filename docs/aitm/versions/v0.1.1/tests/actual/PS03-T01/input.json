@@ -1,0 +1,53 @@
+{
+  "role": "ps03",
+  "request": {
+    "context": {
+      "run_id": "PS03-T01",
+      "now": "2026-12-07T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Синтетическая среда. Разрешён анализ; внешние действия запрещены. Канал owner_private согласован для моделирования рекомендаций. Цели: исполнение договоров и безопасность инфраструктуры.",
+      "ttl_seconds": 86400
+    },
+    "candidates": [
+      {
+        "task_id": "t-g1",
+        "alert_id": null,
+        "source_ref": "source-g1",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "pending",
+        "eligibility": "eligible",
+        "critical": true,
+        "anchor_at": "2026-12-07T10:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "g1",
+        "title": "Подписать договор",
+        "anchor_type": "due",
+        "freshness_status": "fresh"
+      },
+      {
+        "task_id": "t-g2",
+        "alert_id": null,
+        "source_ref": "source-g2",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "pending",
+        "eligibility": "eligible",
+        "critical": false,
+        "anchor_at": "2026-12-06T18:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "g2",
+        "title": "Оплатить счёт",
+        "anchor_type": "due",
+        "freshness_status": "fresh"
+      }
+    ]
+  }
+}

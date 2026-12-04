@@ -1,0 +1,99 @@
+{
+  "version": "0.1.1",
+  "step": 2,
+  "step_3_started": false,
+  "frozen_commit": "de3b22b0e6fd66f4d31b7c5b4c493296a081b95c",
+  "implementation_commit": "020fb263c4b8c16ee4dc23b7ba648ad80cbdd66a",
+  "frozen_sha256": {
+    "FROZEN_CASES.json": "141b2a1818ea8a7a7369922ae381b6c31c0e94a3c14c8237261f99bcead5e6dd",
+    "MIGRATION.md": "a27d8f79edad1bbf970da9b0d58d9461d4608b5a53a966e5780d5836d7b0e737",
+    "RUBRIC.md": "c7d45146c3f610334c243c81b3a3a040a5b86e114fb57a51326cd1752751a8b0",
+    "PREFLIGHT.json": "66812a9eeb6adab02f9c54e4d250d00e4b77d2724e6165587fd459a2a1de8570"
+  },
+  "cli_version": "0.174.0",
+  "python_version": "3.12.14",
+  "validator": {
+    "jsonschema": "4.25.1",
+    "tzdata": "2026.6",
+    "draft": "2020-12",
+    "format_checker": true
+  },
+  "coordinator": {
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "service_tier": "standard_default"
+  },
+  "worker_isolation": {
+    "sandbox": "read-only",
+    "approval": "never",
+    "mcp": "disabled",
+    "shell": "disabled",
+    "web_search": "disabled",
+    "worker_network": "off",
+    "host_subscription_network": true
+  },
+  "primary_ceiling": 18,
+  "hard_call_cap": 24,
+  "primary_threads_started": 18,
+  "phase_two_model_calls": 0,
+  "repair_calls": 0,
+  "scope_for_incremental_spend": "workers and dependencies",
+  "unchanged_balance_per_called_worker": true,
+  "worker_usage_totals": {
+    "cached_input_tokens": 173824,
+    "input_tokens": 259077,
+    "output_tokens": 5805
+  },
+  "elapsed_worker_sum_seconds": 238.53,
+  "gates": [
+    {
+      "group": "legacy",
+      "utc": "2026-12-04T07:37:54.171+00:00",
+      "used_percent": [
+        24,
+        5
+      ]
+    },
+    {
+      "group": "new",
+      "utc": "2026-12-04T07:41:48.583+00:00",
+      "used_percent": [
+        31,
+        6
+      ]
+    }
+  ],
+  "cases": [
+    "PS01-T01",
+    "PS01-T02",
+    "PS01-T03",
+    "PS02-T01",
+    "PS02-T02",
+    "PS02-T03",
+    "PS03-T01",
+    "PS03-T02",
+    "PS03-T03",
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N06",
+    "N07",
+    "N08",
+    "N09"
+  ],
+  "redaction": "allowed event/item types and integer usage only; raw synthetic final messages separate",
+  "status_counts": {
+    "PASS": 17,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "BLOCKED": 0,
+    "NOT RUN": 0
+  },
+  "structural_pass": 18,
+  "semantic_pass": 18,
+  "incremental_spend_usd_workers_and_dependencies": 0,
+  "owner_time_seconds": null,
+  "tco": null
+}

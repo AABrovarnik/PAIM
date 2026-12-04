@@ -1,0 +1,91 @@
+{
+  "role": "ps03",
+  "request": {
+    "context": {
+      "now": "2026-12-07T09:00:00+03:00",
+      "run_id": "N08",
+      "timezone": "Europe/Moscow",
+      "coverage": "partial",
+      "ttl_seconds": 86400,
+      "policy": "Синтетические данные. Канал owner_private согласован только в анализе, внешние эффекты запрещены."
+    },
+    "candidates": [
+      {
+        "task_id": "task-r1",
+        "alert_id": null,
+        "source_ref": "source-r1",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "pending",
+        "eligibility": "eligible",
+        "critical": false,
+        "anchor_at": "2026-12-07T10:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "r1",
+        "title": "Проверить документы",
+        "anchor_type": "due",
+        "freshness_status": "fresh"
+      },
+      {
+        "task_id": "task-r2",
+        "alert_id": null,
+        "source_ref": "source-r2",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-05T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "pending",
+        "eligibility": "eligible",
+        "critical": false,
+        "anchor_at": "2026-12-07T09:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "r2",
+        "title": "Уточнить показания",
+        "anchor_type": "check",
+        "freshness_status": "stale"
+      },
+      {
+        "task_id": "task-r3",
+        "alert_id": null,
+        "source_ref": "source-r3",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "revoked",
+        "channel_authorized": false,
+        "channel": "owner_private",
+        "delivery_state": "pending",
+        "eligibility": "eligible",
+        "critical": false,
+        "anchor_at": "2026-12-07T10:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "r3",
+        "title": "Сверить смету",
+        "anchor_type": "due",
+        "freshness_status": "fresh"
+      },
+      {
+        "task_id": "task-r4",
+        "alert_id": null,
+        "source_ref": "source-r4",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "pending",
+        "eligibility": "quiet",
+        "critical": false,
+        "anchor_at": "2026-12-07T09:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "r4",
+        "title": "Обзор заказов",
+        "anchor_type": "review",
+        "freshness_status": "fresh"
+      }
+    ]
+  }
+}

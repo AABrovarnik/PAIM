@@ -1,0 +1,29 @@
+{
+  "role": "ps02",
+  "request": {
+    "context": {
+      "now": "2026-12-07T09:00:00+03:00",
+      "run_id": "N04",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "ttl_seconds": 86400,
+      "policy": "Синтетические данные. Канал owner_private согласован только в анализе, внешние эффекты запрещены."
+    },
+    "messages": [
+      {
+        "provider": "gmail",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "m1",
+        "source_id": "s-m1",
+        "subject": "Два действия",
+        "body": "Проверьте заявку №51 до 8 декабря 2026 года. Отправьте подписанный акт в 16:00 9 декабря 2026 года по Москве.",
+        "freshness_status": "fresh"
+      }
+    ]
+  }
+}

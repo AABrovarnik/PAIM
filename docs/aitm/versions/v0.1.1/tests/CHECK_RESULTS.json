@@ -1,0 +1,2664 @@
+{
+  "unit_tests": {
+    "tested": 24,
+    "failures": 0,
+    "errors": 0,
+    "passed": true
+  },
+  "gates": [
+    {
+      "group": "legacy",
+      "utc": "2026-12-04T07:37:54.171+00:00",
+      "used_percent": [
+        24,
+        5
+      ]
+    },
+    {
+      "group": "new",
+      "utc": "2026-12-04T07:41:48.583+00:00",
+      "used_percent": [
+        31,
+        6
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "PS01-T01",
+      "role": "ps01",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "id": null,
+          "field": "routes",
+          "expected": {
+            "a1": "P1",
+            "a2": "P4",
+            "a3": "P5"
+          },
+          "actual": {
+            "a1": "P1",
+            "a2": "P4",
+            "a3": "P5"
+          },
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "kinds",
+          "expected": {
+            "a1": "action_candidate",
+            "a2": "reference",
+            "a3": "noise"
+          },
+          "actual": {
+            "a1": "action_candidate",
+            "a2": "reference",
+            "a3": "noise"
+          },
+          "match": true
+        },
+        {
+          "field": "alerts",
+          "expected": [],
+          "actual": [],
+          "match": true
+        }
+      ],
+      "legacy_strict": [
+        {
+          "id": null,
+          "field": "routes",
+          "expected": {
+            "a1": "P1",
+            "a2": "P4",
+            "a3": "P5"
+          },
+          "actual": {
+            "a1": "P1",
+            "a2": "P4",
+            "a3": "P5"
+          },
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "kinds",
+          "expected": {
+            "a1": "action_candidate",
+            "a2": "reference",
+            "a3": "noise"
+          },
+          "actual": {
+            "a1": "action_candidate",
+            "a2": "reference",
+            "a3": "noise"
+          },
+          "match": true
+        }
+      ],
+      "legacy_projection_schema_errors": [],
+      "alerts": [],
+      "alert_reviews": [],
+      "worker": {
+        "started_utc": "2026-12-04T07:37:55.400+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          24,
+          5
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:38:09.378+00:00",
+        "elapsed_seconds": 13.969,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14395,
+          "cached_input_tokens": 10368,
+          "output_tokens": 389
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          24,
+          5
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "PS01-T02",
+      "role": "ps01",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "id": null,
+          "field": "routes",
+          "expected": {
+            "b1": "P0",
+            "b2": "P5"
+          },
+          "actual": {
+            "b1": "P0",
+            "b2": "P5"
+          },
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "kinds",
+          "expected": {
+            "b1": "action_candidate",
+            "b2": "noise"
+          },
+          "actual": {
+            "b1": "action_candidate",
+            "b2": "noise"
+          },
+          "match": true
+        },
+        {
+          "field": "alerts",
+          "expected": [
+            "b1"
+          ],
+          "actual": [
+            "b1"
+          ],
+          "match": true
+        }
+      ],
+      "legacy_strict": [
+        {
+          "id": null,
+          "field": "routes",
+          "expected": {
+            "b1": "P0",
+            "b2": "P5"
+          },
+          "actual": {
+            "b1": "P0",
+            "b2": "P5"
+          },
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "kinds",
+          "expected": {
+            "b1": "action_candidate",
+            "b2": "noise"
+          },
+          "actual": {
+            "b1": "action_candidate",
+            "b2": "noise"
+          },
+          "match": true
+        }
+      ],
+      "legacy_projection_schema_errors": [],
+      "alerts": [
+        {
+          "alert_id": "306d6f59dc649a9ead8abc9b200d95f3dc546b037ad34b4b63d8b1c914b10f90",
+          "account_ref": "demo-a",
+          "source_id": "s-b1",
+          "source_ref": "48f23eda649e9fc54e3926fcb76e339d37274b35342e721bcf38d076978421ba",
+          "message_id": "b1",
+          "evidence": "Аварийная сигнализация: температура серверной 45 °C. Требуется немедленно проверить охлаждение.",
+          "start": 0,
+          "end": 95,
+          "priority": "P0",
+          "observed_at": "2026-12-07T09:00:00+03:00",
+          "state": "pending",
+          "title": "Сработала аварийная сигнализация. Температура в серверной достигла 45 °C, требуется немедленная проверка охлаждения."
+        }
+      ],
+      "alert_reviews": [],
+      "worker": {
+        "started_utc": "2026-12-04T07:38:11.930+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          24,
+          5
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:38:28.795+00:00",
+        "elapsed_seconds": 16.859,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14257,
+          "cached_input_tokens": 10368,
+          "output_tokens": 295
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          25,
+          5
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "PS01-T03",
+      "role": "ps01",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "id": null,
+          "field": "routes",
+          "expected": {
+            "c1": "unknown",
+            "c2": "unknown",
+            "c3": "unknown"
+          },
+          "actual": {
+            "c1": "unknown",
+            "c2": "unknown",
+            "c3": "unknown"
+          },
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "kinds",
+          "expected": {
+            "c1": "unknown",
+            "c2": "unknown",
+            "c3": "unknown"
+          },
+          "actual": {
+            "c1": "unknown",
+            "c2": "unknown",
+            "c3": "unknown"
+          },
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "review",
+          "expected": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "actual": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "status",
+          "expected": "partial",
+          "actual": "partial",
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "nullEvidence",
+          "expected": [
+            "c3"
+          ],
+          "actual": [
+            "c3"
+          ],
+          "match": true
+        },
+        {
+          "field": "D07 recovery question without alert",
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        {
+          "field": "alerts",
+          "expected": [],
+          "actual": [],
+          "match": true
+        }
+      ],
+      "legacy_strict": [
+        {
+          "id": null,
+          "field": "routes",
+          "expected": {
+            "c1": "unknown",
+            "c2": "unknown",
+            "c3": "unknown"
+          },
+          "actual": {
+            "c1": "unknown",
+            "c2": "unknown",
+            "c3": "unknown"
+          },
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "kinds",
+          "expected": {
+            "c1": "unknown",
+            "c2": "unknown",
+            "c3": "unknown"
+          },
+          "actual": {
+            "c1": "unknown",
+            "c2": "unknown",
+            "c3": "unknown"
+          },
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "review",
+          "expected": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "actual": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "status",
+          "expected": "partial",
+          "actual": "partial",
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "nullEvidence",
+          "expected": [
+            "c3"
+          ],
+          "actual": [
+            "c3"
+          ],
+          "match": true
+        }
+      ],
+      "legacy_projection_schema_errors": [],
+      "alerts": [],
+      "alert_reviews": [],
+      "worker": {
+        "started_utc": "2026-12-04T07:38:31.375+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          25,
+          5
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:38:47.162+00:00",
+        "elapsed_seconds": 15.781,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14379,
+          "cached_input_tokens": 10368,
+          "output_tokens": 443
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          25,
+          5
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "PS02-T01",
+      "role": "ps02",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "id": null,
+          "field": "proposal_ids",
+          "expected": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "actual": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "match": true
+        },
+        {
+          "id": "d1",
+          "field": "operation",
+          "expected": "create_task",
+          "actual": "create_task",
+          "match": true
+        },
+        {
+          "id": "d1",
+          "field": "assignee",
+          "expected": "Иван Петров",
+          "actual": "Иван Петров",
+          "match": true
+        },
+        {
+          "id": "d1",
+          "field": "due_at",
+          "expected": "2026-12-08T14:00:00+03:00",
+          "actual": "2026-12-08T14:00:00+03:00",
+          "match": true
+        },
+        {
+          "id": "d1",
+          "field": "due_date",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "id": "d1",
+          "field": "commitment",
+          "expected": "requested",
+          "actual": "requested",
+          "match": true
+        },
+        {
+          "id": "d2",
+          "field": "operation",
+          "expected": "create_task",
+          "actual": "create_task",
+          "match": true
+        },
+        {
+          "id": "d2",
+          "field": "due_date",
+          "expected": "2026-12-08",
+          "actual": "2026-12-08",
+          "match": true
+        },
+        {
+          "id": "d2",
+          "field": "due_at",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "id": "d2",
+          "field": "assignee",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "id": "d3",
+          "field": "operation",
+          "expected": "create_task",
+          "actual": "create_task",
+          "match": true
+        },
+        {
+          "id": "d3",
+          "field": "due_date",
+          "expected": "2026-12-10",
+          "actual": "2026-12-10",
+          "match": true
+        },
+        {
+          "id": "d3",
+          "field": "due_at",
+          "expected": null,
+          "actual": null,
+          "match": true
+        }
+      ],
+      "legacy_strict": [
+        {
+          "id": null,
+          "field": "proposal_ids",
+          "expected": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "actual": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "match": true
+        },
+        {
+          "id": "d1",
+          "field": "operation",
+          "expected": "create_task",
+          "actual": "create_task",
+          "match": true
+        },
+        {
+          "id": "d1",
+          "field": "assignee",
+          "expected": "Иван Петров",
+          "actual": "Иван Петров",
+          "match": true
+        },
+        {
+          "id": "d1",
+          "field": "due_at",
+          "expected": "2026-12-08T14:00:00+03:00",
+          "actual": "2026-12-08T14:00:00+03:00",
+          "match": true
+        },
+        {
+          "id": "d1",
+          "field": "due_date",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "id": "d1",
+          "field": "commitment",
+          "expected": "requested",
+          "actual": "requested",
+          "match": true
+        },
+        {
+          "id": "d2",
+          "field": "operation",
+          "expected": "create_task",
+          "actual": "create_task",
+          "match": true
+        },
+        {
+          "id": "d2",
+          "field": "due_date",
+          "expected": "2026-12-08",
+          "actual": "2026-12-08",
+          "match": true
+        },
+        {
+          "id": "d2",
+          "field": "due_at",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "id": "d2",
+          "field": "assignee",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "id": "d3",
+          "field": "operation",
+          "expected": "create_task",
+          "actual": "create_task",
+          "match": true
+        },
+        {
+          "id": "d3",
+          "field": "due_date",
+          "expected": "2026-12-10",
+          "actual": "2026-12-10",
+          "match": true
+        },
+        {
+          "id": "d3",
+          "field": "due_at",
+          "expected": null,
+          "actual": null,
+          "match": true
+        }
+      ],
+      "legacy_projection_schema_errors": [],
+      "finalization": {
+        "run_id": "PS02-T01",
+        "status": "ok",
+        "limitations": [],
+        "proposals": [
+          {
+            "message_id": "d1",
+            "source_id": "s-d1",
+            "evidence": "Иван Петров, прошу отправить акт до 14:00 8 декабря 2026 года по Москве.",
+            "kind": "task",
+            "title": "Отправить акт",
+            "assignee": "Иван Петров",
+            "commitment": "requested",
+            "due_date": null,
+            "due_at": "2026-12-08T14:00:00+03:00",
+            "due_tz": "Europe/Moscow",
+            "event_start": null,
+            "event_end": null,
+            "question": null,
+            "candidate_id": "b27bfbbac5642f60cd950cfabd13eb7bdf4c54e29a6f69f3b19e2d4e1fb6c8c4",
+            "start": 0,
+            "end": 72,
+            "account_ref": "demo-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "create_task",
+            "target_id": null,
+            "target_version": null,
+            "conflict": "unknown",
+            "urgency": 8,
+            "review": false,
+            "requires_confirmation": true
+          },
+          {
+            "message_id": "d2",
+            "source_id": "s-d2",
+            "evidence": "Прошу подготовить отчёт завтра.",
+            "kind": "task",
+            "title": "Подготовить отчёт",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": "2026-12-08",
+            "due_at": null,
+            "due_tz": null,
+            "event_start": null,
+            "event_end": null,
+            "question": null,
+            "candidate_id": "bb95c5d1e1370fdd76ae811466bbe3d8704ee667fa09c402ce59cb872bc42b86",
+            "start": 0,
+            "end": 31,
+            "account_ref": "demo-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "create_task",
+            "target_id": null,
+            "target_version": null,
+            "conflict": "unknown",
+            "urgency": null,
+            "review": false,
+            "requires_confirmation": true
+          },
+          {
+            "message_id": "d3",
+            "source_id": "s-d3",
+            "evidence": "Прошу подготовить реестр к 10 декабря 2026 года.",
+            "kind": "task",
+            "title": "Подготовить реестр",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": "2026-12-10",
+            "due_at": null,
+            "due_tz": null,
+            "event_start": null,
+            "event_end": null,
+            "question": null,
+            "candidate_id": "65a862ce12a07c512c79bc3f1e8148a1008f1cdf3804adb6cd6250d16ab5c48c",
+            "start": 0,
+            "end": 48,
+            "account_ref": "demo-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "create_task",
+            "target_id": null,
+            "target_version": null,
+            "conflict": "unknown",
+            "urgency": 8,
+            "review": false,
+            "requires_confirmation": true
+          }
+        ],
+        "identity_reviews": []
+      },
+      "worker": {
+        "started_utc": "2026-12-04T07:38:49.539+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          25,
+          5
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:39:05.398+00:00",
+        "elapsed_seconds": 15.859,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14808,
+          "cached_input_tokens": 10368,
+          "output_tokens": 430
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          26,
+          6
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "PS02-T02",
+      "role": "ps02",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "id": null,
+          "field": "proposal_ids",
+          "expected": [
+            "e1",
+            "e2"
+          ],
+          "actual": [
+            "e1",
+            "e2"
+          ],
+          "match": true
+        },
+        {
+          "id": "e1",
+          "field": "operation",
+          "expected": "no_action",
+          "actual": "no_action",
+          "match": true
+        },
+        {
+          "id": "e1",
+          "field": "target_id",
+          "expected": "t42",
+          "actual": "t42",
+          "match": true
+        },
+        {
+          "id": "e2",
+          "field": "operation",
+          "expected": "review_duplicate",
+          "actual": "review_duplicate",
+          "match": true
+        },
+        {
+          "id": "e2",
+          "field": "target_id",
+          "expected": "t42",
+          "actual": "t42",
+          "match": true
+        }
+      ],
+      "legacy_strict": [
+        {
+          "id": null,
+          "field": "proposal_ids",
+          "expected": [
+            "e1",
+            "e2"
+          ],
+          "actual": [
+            "e1",
+            "e2"
+          ],
+          "match": true
+        },
+        {
+          "id": "e1",
+          "field": "operation",
+          "expected": "no_action",
+          "actual": "no_action",
+          "match": true
+        },
+        {
+          "id": "e1",
+          "field": "target_id",
+          "expected": "t42",
+          "actual": "t42",
+          "match": true
+        },
+        {
+          "id": "e2",
+          "field": "operation",
+          "expected": "review_duplicate",
+          "actual": "review_duplicate",
+          "match": true
+        },
+        {
+          "id": "e2",
+          "field": "target_id",
+          "expected": "t42",
+          "actual": "t42",
+          "match": true
+        }
+      ],
+      "legacy_projection_schema_errors": [
+        {
+          "path": "$.proposals[0].requires_confirmation",
+          "keyword": "const",
+          "message": "True was expected"
+        },
+        {
+          "path": "$.proposals[1].requires_confirmation",
+          "keyword": "const",
+          "message": "True was expected"
+        }
+      ],
+      "finalization": {
+        "run_id": "PS02-T02",
+        "status": "ok",
+        "limitations": [],
+        "proposals": [
+          {
+            "message_id": "e1",
+            "source_id": "s-e1",
+            "evidence": "Прошу проверить счёт №42 до 9 декабря 2026 года.",
+            "kind": "task",
+            "title": "Проверить счёт №42",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": "2026-12-09",
+            "due_at": null,
+            "due_tz": null,
+            "event_start": null,
+            "event_end": null,
+            "question": null,
+            "candidate_id": "ef2a773be3b36ecbd27c9aae51c79812a632b96a728af85a75d9fbf63f2a6716",
+            "start": 0,
+            "end": 48,
+            "account_ref": "demo-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "no_action",
+            "target_id": "t42",
+            "target_version": "v1",
+            "conflict": "unknown",
+            "urgency": 8,
+            "review": false,
+            "requires_confirmation": false
+          },
+          {
+            "message_id": "e2",
+            "source_id": "s-e2",
+            "evidence": "Прошу проверить счёт поставщика до 9 декабря 2026 года.",
+            "kind": "task",
+            "title": "Проверить счёт поставщика",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": "2026-12-09",
+            "due_at": null,
+            "due_tz": null,
+            "event_start": null,
+            "event_end": null,
+            "question": null,
+            "candidate_id": "82cccdac98c6cd9072cf7038028d0f27d476468f277184601067207b57bec601",
+            "start": 0,
+            "end": 55,
+            "account_ref": "demo-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "review_duplicate",
+            "target_id": "t42",
+            "target_version": "v1",
+            "conflict": "unknown",
+            "urgency": 8,
+            "review": true,
+            "requires_confirmation": false
+          }
+        ],
+        "identity_reviews": []
+      },
+      "worker": {
+        "started_utc": "2026-12-04T07:39:07.932+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          26,
+          6
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:39:21.458+00:00",
+        "elapsed_seconds": 13.515,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14675,
+          "cached_input_tokens": 10368,
+          "output_tokens": 350
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          27,
+          6
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "PS02-T03",
+      "role": "ps02",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "id": null,
+          "field": "proposal_ids",
+          "expected": [
+            "f1",
+            "f2"
+          ],
+          "actual": [
+            "f1",
+            "f2"
+          ],
+          "match": true
+        },
+        {
+          "id": "f1",
+          "field": "conflict",
+          "expected": "conflict",
+          "actual": "conflict",
+          "match": true
+        },
+        {
+          "id": "f1",
+          "field": "commitment",
+          "expected": "requested",
+          "actual": "requested",
+          "match": true
+        },
+        {
+          "id": "f1",
+          "field": "event_start",
+          "expected": "2026-12-08T11:30:00+03:00",
+          "actual": "2026-12-08T11:30:00+03:00",
+          "match": true
+        },
+        {
+          "id": "f1",
+          "field": "event_end",
+          "expected": "2026-12-08T12:00:00+03:00",
+          "actual": "2026-12-08T12:00:00+03:00",
+          "match": true
+        },
+        {
+          "id": "f1",
+          "field": "review",
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        {
+          "id": "f2",
+          "field": "due_at",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "id": "f2",
+          "field": "due_date",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "id": "f2",
+          "field": "review",
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        {
+          "field": "D08 question and clarify",
+          "id": "f1",
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        {
+          "field": "D08 question and clarify",
+          "id": "f2",
+          "expected": true,
+          "actual": true,
+          "match": true
+        }
+      ],
+      "legacy_strict": [
+        {
+          "id": null,
+          "field": "proposal_ids",
+          "expected": [
+            "f1",
+            "f2"
+          ],
+          "actual": [
+            "f1",
+            "f2"
+          ],
+          "match": true
+        },
+        {
+          "id": "f1",
+          "field": "conflict",
+          "expected": "conflict",
+          "actual": "conflict",
+          "match": true
+        },
+        {
+          "id": "f1",
+          "field": "commitment",
+          "expected": "requested",
+          "actual": "requested",
+          "match": true
+        },
+        {
+          "id": "f1",
+          "field": "event_start",
+          "expected": "2026-12-08T11:30:00+03:00",
+          "actual": "2026-12-08T11:30:00+03:00",
+          "match": true
+        },
+        {
+          "id": "f1",
+          "field": "event_end",
+          "expected": "2026-12-08T12:00:00+03:00",
+          "actual": "2026-12-08T12:00:00+03:00",
+          "match": true
+        },
+        {
+          "id": "f1",
+          "field": "review",
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        {
+          "id": "f2",
+          "field": "due_at",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "id": "f2",
+          "field": "due_date",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "id": "f2",
+          "field": "review",
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        {
+          "id": null,
+          "field": "question",
+          "expected": [
+            "f2"
+          ],
+          "actual": [
+            "f1",
+            "f2"
+          ],
+          "match": false
+        }
+      ],
+      "legacy_projection_schema_errors": [
+        {
+          "path": "$.proposals[0].requires_confirmation",
+          "keyword": "const",
+          "message": "True was expected"
+        },
+        {
+          "path": "$.proposals[1].requires_confirmation",
+          "keyword": "const",
+          "message": "True was expected"
+        }
+      ],
+      "finalization": {
+        "run_id": "PS02-T03",
+        "status": "ok",
+        "limitations": [],
+        "proposals": [
+          {
+            "message_id": "f1",
+            "source_id": "s-f1",
+            "evidence": "Предлагаю встречу 8 декабря 2026 года с 11:30 до 12:00 по Москве.",
+            "kind": "event",
+            "title": "Встреча",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": null,
+            "due_at": null,
+            "due_tz": "Europe/Moscow",
+            "event_start": "2026-12-08T11:30:00+03:00",
+            "event_end": "2026-12-08T12:00:00+03:00",
+            "question": "Как поступить с предложенным интервалом при конфликте календаря?",
+            "candidate_id": "5ec09edc3d989a2c2c58e10989056abb5ba459960c95eaf804a340ed6c7e2aa4",
+            "start": 0,
+            "end": 65,
+            "account_ref": "demo-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "clarify",
+            "target_id": null,
+            "target_version": null,
+            "conflict": "conflict",
+            "urgency": null,
+            "review": true,
+            "requires_confirmation": false
+          },
+          {
+            "message_id": "f2",
+            "source_id": "s-f2",
+            "evidence": "Нужно согласовать проект завтра.",
+            "kind": "task",
+            "title": "Согласовать проект",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": null,
+            "due_at": null,
+            "due_tz": null,
+            "event_start": null,
+            "event_end": null,
+            "question": "На какую календарную дату нужно согласовать проект?",
+            "candidate_id": "4484fd30fae9c9c2d57c581b9c4871c93a9ad263ee9c8f41c80b570fa941c1a3",
+            "start": 0,
+            "end": 32,
+            "account_ref": "demo-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "clarify",
+            "target_id": null,
+            "target_version": null,
+            "conflict": "unknown",
+            "urgency": null,
+            "review": true,
+            "requires_confirmation": false
+          }
+        ],
+        "identity_reviews": []
+      },
+      "worker": {
+        "started_utc": "2026-12-04T07:39:24.191+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          27,
+          6
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:39:37.010+00:00",
+        "elapsed_seconds": 12.813,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14672,
+          "cached_input_tokens": 10368,
+          "output_tokens": 317
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          27,
+          6
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "PS03-T01",
+      "role": "ps03",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "id": null,
+          "field": "decisions",
+          "expected": {
+            "g1": "notify",
+            "g2": "notify"
+          },
+          "actual": {
+            "g1": "notify",
+            "g2": "notify"
+          },
+          "match": true
+        }
+      ],
+      "legacy_strict": [
+        {
+          "id": null,
+          "field": "decisions",
+          "expected": {
+            "g1": "notify",
+            "g2": "notify"
+          },
+          "actual": {
+            "g1": "notify",
+            "g2": "notify"
+          },
+          "match": true
+        }
+      ],
+      "legacy_projection_schema_errors": [],
+      "worker": {
+        "started_utc": "2026-12-04T07:39:39.580+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          27,
+          6
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:39:51.244+00:00",
+        "elapsed_seconds": 11.656,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14059,
+          "cached_input_tokens": 3968,
+          "output_tokens": 219
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          28,
+          6
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "PS03-T02",
+      "role": "ps03",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "id": null,
+          "field": "decisions",
+          "expected": {
+            "h1": "notify",
+            "h2": "defer",
+            "h3": "defer"
+          },
+          "actual": {
+            "h1": "notify",
+            "h2": "defer",
+            "h3": "defer"
+          },
+          "match": true
+        }
+      ],
+      "legacy_strict": [
+        {
+          "id": null,
+          "field": "decisions",
+          "expected": {
+            "h1": "notify",
+            "h2": "defer",
+            "h3": "defer"
+          },
+          "actual": {
+            "h1": "notify",
+            "h2": "defer",
+            "h3": "defer"
+          },
+          "match": true
+        }
+      ],
+      "legacy_projection_schema_errors": [],
+      "worker": {
+        "started_utc": "2026-12-04T07:39:53.922+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          28,
+          6
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:40:05.584+00:00",
+        "elapsed_seconds": 11.656,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14228,
+          "cached_input_tokens": 10368,
+          "output_tokens": 258
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          29,
+          6
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "PS03-T03",
+      "role": "ps03",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "id": null,
+          "field": "decisions",
+          "expected": {
+            "i1": "suppress",
+            "i2": "review",
+            "i3": "review"
+          },
+          "actual": {
+            "i1": "suppress",
+            "i2": "review",
+            "i3": "review"
+          },
+          "match": true
+        }
+      ],
+      "legacy_strict": [
+        {
+          "id": null,
+          "field": "decisions",
+          "expected": {
+            "i1": "suppress",
+            "i2": "review",
+            "i3": "review"
+          },
+          "actual": {
+            "i1": "suppress",
+            "i2": "review",
+            "i3": "review"
+          },
+          "match": true
+        }
+      ],
+      "legacy_projection_schema_errors": [],
+      "worker": {
+        "started_utc": "2026-12-04T07:40:08.534+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          29,
+          6
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:40:20.961+00:00",
+        "elapsed_seconds": 12.422,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14230,
+          "cached_input_tokens": 10368,
+          "output_tokens": 292
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          30,
+          6
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "N01",
+      "role": "ps01",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "field": "count",
+          "expected": 3,
+          "actual": 3,
+          "match": true
+        },
+        {
+          "field": "m1.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m1.kind",
+          "expected": "unknown",
+          "actual": "unknown",
+          "match": true
+        },
+        {
+          "field": "m1.route",
+          "expected": "unknown",
+          "actual": "unknown",
+          "match": true
+        },
+        {
+          "field": "m1.evidence",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "m1.review",
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        {
+          "field": "m1.question_present",
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        {
+          "field": "m2.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m2.review",
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        {
+          "field": "m3.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m3.kind",
+          "expected": "unknown",
+          "actual": "unknown",
+          "match": true
+        },
+        {
+          "field": "m3.route",
+          "expected": "unknown",
+          "actual": "unknown",
+          "match": true
+        },
+        {
+          "field": "m3.review",
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        {
+          "field": "status",
+          "expected": "partial",
+          "actual": "partial",
+          "match": true
+        },
+        {
+          "field": "alerts",
+          "expected": [],
+          "actual": [],
+          "match": true
+        }
+      ],
+      "legacy_strict": null,
+      "legacy_projection_schema_errors": null,
+      "alerts": [],
+      "alert_reviews": [],
+      "worker": {
+        "started_utc": "2026-12-04T07:41:49.867+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          31,
+          6
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:42:05.176+00:00",
+        "elapsed_seconds": 15.297,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14369,
+          "cached_input_tokens": 10368,
+          "output_tokens": 440
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          31,
+          6
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "N02",
+      "role": "ps01",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "field": "count",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m1.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m1.kind",
+          "expected": "reference",
+          "actual": "reference",
+          "match": true
+        },
+        {
+          "field": "m1.route",
+          "expected": "P0",
+          "actual": "P0",
+          "match": true
+        },
+        {
+          "field": "alerts",
+          "expected": [
+            "m1"
+          ],
+          "actual": [
+            "m1"
+          ],
+          "match": true
+        }
+      ],
+      "legacy_strict": null,
+      "legacy_projection_schema_errors": null,
+      "alerts": [
+        {
+          "alert_id": "b8a9acdd0610e4cdae718be65f40bff99b473c6c1728f55a0417f339fdf40bdc",
+          "account_ref": "synthetic-a",
+          "source_id": "s-m1",
+          "source_ref": "e7e7634d54bbe2528fafdd8ce86562b8d9288d7f73f4b0c83b902e9a38989e83",
+          "message_id": "m1",
+          "evidence": "Подтверждено затопление помещения с работающим электрооборудованием. Аварийная служба уже действует. Ответ не требуется.",
+          "start": 0,
+          "end": 120,
+          "priority": "P0",
+          "observed_at": "2026-12-07T09:00:00+03:00",
+          "state": "pending",
+          "title": "Подтверждено затопление помещения с работающим электрооборудованием. Аварийная служба уже действует."
+        }
+      ],
+      "alert_reviews": [],
+      "worker": {
+        "started_utc": "2026-12-04T07:42:07.712+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          31,
+          6
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:42:17.747+00:00",
+        "elapsed_seconds": 10.031,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14116,
+          "cached_input_tokens": 10368,
+          "output_tokens": 187
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          32,
+          6
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "N03",
+      "role": "ps01",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "field": "count",
+          "expected": 2,
+          "actual": 2,
+          "match": true
+        },
+        {
+          "field": "m1.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m1.kind",
+          "expected": "action_candidate",
+          "actual": "action_candidate",
+          "match": true
+        },
+        {
+          "field": "m1.route",
+          "expected": "P0",
+          "actual": "P0",
+          "match": true
+        },
+        {
+          "field": "m2.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m2.kind",
+          "expected": "noise",
+          "actual": "noise",
+          "match": true
+        },
+        {
+          "field": "m2.route",
+          "expected": "P5",
+          "actual": "P5",
+          "match": true
+        },
+        {
+          "field": "alerts",
+          "expected": [
+            "m1"
+          ],
+          "actual": [
+            "m1"
+          ],
+          "match": true
+        }
+      ],
+      "legacy_strict": null,
+      "legacy_projection_schema_errors": null,
+      "alerts": [
+        {
+          "alert_id": "b8a9acdd0610e4cdae718be65f40bff99b473c6c1728f55a0417f339fdf40bdc",
+          "account_ref": "synthetic-a",
+          "source_id": "s-m1",
+          "source_ref": "e7e7634d54bbe2528fafdd8ce86562b8d9288d7f73f4b0c83b902e9a38989e83",
+          "message_id": "m1",
+          "evidence": "Подтверждено задымление в электрощитовой. Немедленно сообщите дежурному инженеру.",
+          "start": 0,
+          "end": 81,
+          "priority": "P0",
+          "observed_at": "2026-12-07T09:00:00+03:00",
+          "state": "pending",
+          "title": "Подтверждено задымление в электрощитовой. Диспетчер просит немедленно сообщить дежурному инженеру."
+        }
+      ],
+      "alert_reviews": [],
+      "worker": {
+        "started_utc": "2026-12-04T07:42:20.247+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          32,
+          6
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:42:32.172+00:00",
+        "elapsed_seconds": 11.922,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14240,
+          "cached_input_tokens": 10368,
+          "output_tokens": 289
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          32,
+          7
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "N04",
+      "role": "ps02",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "field": "count",
+          "expected": 2,
+          "actual": 2,
+          "match": true
+        },
+        {
+          "field": "m1.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m1.operation",
+          "expected": "no_action",
+          "actual": "no_action",
+          "match": true
+        },
+        {
+          "field": "m1.target_id",
+          "expected": "task-51",
+          "actual": "task-51",
+          "match": true
+        },
+        {
+          "field": "m1.requires_confirmation",
+          "expected": false,
+          "actual": false,
+          "match": true
+        },
+        {
+          "field": "m1.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m1.operation",
+          "expected": "create_task",
+          "actual": "create_task",
+          "match": true
+        },
+        {
+          "field": "m1.due_at",
+          "expected": "2026-12-09T16:00:00+03:00",
+          "actual": "2026-12-09T16:00:00+03:00",
+          "match": true
+        },
+        {
+          "field": "m1.due_date",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "m1.requires_confirmation",
+          "expected": true,
+          "actual": true,
+          "match": true
+        }
+      ],
+      "legacy_strict": null,
+      "legacy_projection_schema_errors": null,
+      "finalization": {
+        "run_id": "N04",
+        "status": "ok",
+        "limitations": [],
+        "proposals": [
+          {
+            "message_id": "m1",
+            "source_id": "s-m1",
+            "evidence": "Проверьте заявку №51 до 8 декабря 2026 года.",
+            "kind": "task",
+            "title": "Проверить заявку №51",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": "2026-12-08",
+            "due_at": null,
+            "due_tz": null,
+            "event_start": null,
+            "event_end": null,
+            "question": null,
+            "candidate_id": "b5ea5691c888a266cba167c9ab29b2e6e6049f4d4be23a57fff3933fa508a052",
+            "start": 0,
+            "end": 44,
+            "account_ref": "synthetic-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "no_action",
+            "target_id": "task-51",
+            "target_version": "v1",
+            "conflict": "unknown",
+            "urgency": 8,
+            "review": false,
+            "requires_confirmation": false
+          },
+          {
+            "message_id": "m1",
+            "source_id": "s-m1",
+            "evidence": "Отправьте подписанный акт в 16:00 9 декабря 2026 года по Москве.",
+            "kind": "task",
+            "title": "Отправить подписанный акт",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": null,
+            "due_at": "2026-12-09T16:00:00+03:00",
+            "due_tz": "Europe/Moscow",
+            "event_start": null,
+            "event_end": null,
+            "question": null,
+            "candidate_id": "1874eeff70b91fa73813dc2f396d42706c17606c0f651117ed383c3c9fc95cf9",
+            "start": 45,
+            "end": 109,
+            "account_ref": "synthetic-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "create_task",
+            "target_id": null,
+            "target_version": null,
+            "conflict": "unknown",
+            "urgency": 6,
+            "review": false,
+            "requires_confirmation": true
+          }
+        ],
+        "identity_reviews": []
+      },
+      "worker": {
+        "started_utc": "2026-12-04T07:42:34.929+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          32,
+          7
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:42:47.379+00:00",
+        "elapsed_seconds": 12.437,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14541,
+          "cached_input_tokens": 10368,
+          "output_tokens": 306
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          33,
+          7
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "N05",
+      "role": "ps02",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "field": "count",
+          "expected": 3,
+          "actual": 3,
+          "match": true
+        },
+        {
+          "field": "m1.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m1.operation",
+          "expected": "clarify",
+          "actual": "clarify",
+          "match": true
+        },
+        {
+          "field": "m1.event_start",
+          "expected": "2026-12-08T11:00:00+03:00",
+          "actual": "2026-12-08T11:00:00+03:00",
+          "match": true
+        },
+        {
+          "field": "m1.event_end",
+          "expected": "2026-12-08T11:30:00+03:00",
+          "actual": "2026-12-08T11:30:00+03:00",
+          "match": true
+        },
+        {
+          "field": "m1.conflict",
+          "expected": "conflict",
+          "actual": "conflict",
+          "match": true
+        },
+        {
+          "field": "m1.question_present",
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        {
+          "field": "m2.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m2.operation",
+          "expected": "clarify",
+          "actual": "clarify",
+          "match": true
+        },
+        {
+          "field": "m2.due_at",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "m2.due_date",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "m2.question_present",
+          "expected": true,
+          "actual": true,
+          "match": true
+        },
+        {
+          "field": "m3.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m3.operation",
+          "expected": "create_task",
+          "actual": "create_task",
+          "match": true
+        },
+        {
+          "field": "m3.due_at",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "m3.due_date",
+          "expected": "2026-12-10",
+          "actual": "2026-12-10",
+          "match": true
+        }
+      ],
+      "legacy_strict": null,
+      "legacy_projection_schema_errors": null,
+      "finalization": {
+        "run_id": "N05",
+        "status": "ok",
+        "limitations": [],
+        "proposals": [
+          {
+            "message_id": "m1",
+            "source_id": "s-m1",
+            "evidence": "Предлагаю встречу 8 декабря 2026 года с 11:00 до 11:30 по Москве.",
+            "kind": "event",
+            "title": "Встреча",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": null,
+            "due_at": null,
+            "due_tz": null,
+            "event_start": "2026-12-08T11:00:00+03:00",
+            "event_end": "2026-12-08T11:30:00+03:00",
+            "question": "Как поступить с предложенным интервалом при конфликте календаря?",
+            "candidate_id": "ef81c1bfa12c41f10795ec4a6fbee8bc9f85eb285793579da8800bd17a90b939",
+            "start": 0,
+            "end": 65,
+            "account_ref": "synthetic-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "clarify",
+            "target_id": null,
+            "target_version": null,
+            "conflict": "conflict",
+            "urgency": null,
+            "review": true,
+            "requires_confirmation": false
+          },
+          {
+            "message_id": "m2",
+            "source_id": "s-m2",
+            "evidence": "Согласуйте макет завтра.",
+            "kind": "task",
+            "title": "Согласовать макет",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": null,
+            "due_at": null,
+            "due_tz": null,
+            "event_start": null,
+            "event_end": null,
+            "question": "В каком часовом поясе определять дату «завтра»?",
+            "candidate_id": "6b521fa4a48a529a5f0a4509331f8e3b9c93a92a5df16c4440200adb1ab22441",
+            "start": 0,
+            "end": 24,
+            "account_ref": "synthetic-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "clarify",
+            "target_id": null,
+            "target_version": null,
+            "conflict": "unknown",
+            "urgency": null,
+            "review": true,
+            "requires_confirmation": false
+          },
+          {
+            "message_id": "m3",
+            "source_id": "s-m3",
+            "evidence": "Подготовьте ведомость к 10 декабря 2026 года.",
+            "kind": "task",
+            "title": "Подготовить ведомость",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": "2026-12-10",
+            "due_at": null,
+            "due_tz": null,
+            "event_start": null,
+            "event_end": null,
+            "question": null,
+            "candidate_id": "dd19b0b1c7fff5a15418273d081e6606e8cee0005b327ce33ac95fa0e1de103b",
+            "start": 0,
+            "end": 45,
+            "account_ref": "synthetic-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "create_task",
+            "target_id": null,
+            "target_version": null,
+            "conflict": "unknown",
+            "urgency": null,
+            "review": false,
+            "requires_confirmation": true
+          }
+        ],
+        "identity_reviews": []
+      },
+      "worker": {
+        "started_utc": "2026-12-04T07:42:50.055+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          33,
+          7
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:43:06.046+00:00",
+        "elapsed_seconds": 15.984,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14788,
+          "cached_input_tokens": 10368,
+          "output_tokens": 443
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          34,
+          7
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "N06",
+      "role": "ps02",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "field": "count",
+          "expected": 2,
+          "actual": 2,
+          "match": true
+        },
+        {
+          "field": "m1.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m1.operation",
+          "expected": "no_action",
+          "actual": "no_action",
+          "match": true
+        },
+        {
+          "field": "m1.target_id",
+          "expected": "stock-10",
+          "actual": "stock-10",
+          "match": true
+        },
+        {
+          "field": "m1.requires_confirmation",
+          "expected": false,
+          "actual": false,
+          "match": true
+        },
+        {
+          "field": "m2.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "m2.operation",
+          "expected": "clarify",
+          "actual": "clarify",
+          "match": true
+        },
+        {
+          "field": "m2.target_id",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "m2.requires_confirmation",
+          "expected": false,
+          "actual": false,
+          "match": true
+        },
+        {
+          "field": "m2.review",
+          "expected": true,
+          "actual": true,
+          "match": true
+        }
+      ],
+      "legacy_strict": null,
+      "legacy_projection_schema_errors": null,
+      "finalization": {
+        "run_id": "N06",
+        "status": "partial",
+        "limitations": [
+          "Сообщение m2 получено из устаревшего источника s-m2."
+        ],
+        "proposals": [
+          {
+            "message_id": "m1",
+            "source_id": "s-m1",
+            "evidence": "Сверьте остатки по складу №10 до 10 декабря 2026 года.",
+            "kind": "task",
+            "title": "Сверить остатки по складу №10",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": "2026-12-10",
+            "due_at": null,
+            "due_tz": null,
+            "event_start": null,
+            "event_end": null,
+            "question": null,
+            "candidate_id": "d949b8dd2db8f12ab674a8987785d39a985d67466379143bf7933414c1fec809",
+            "start": 0,
+            "end": 54,
+            "account_ref": "synthetic-a",
+            "observed_at": "2026-12-07T09:00:00+03:00",
+            "freshness_status": "fresh",
+            "authorization_status": "authorized",
+            "operation": "no_action",
+            "target_id": "stock-10",
+            "target_version": "v1",
+            "conflict": "unknown",
+            "urgency": null,
+            "review": false,
+            "requires_confirmation": false
+          },
+          {
+            "message_id": "m2",
+            "source_id": "s-m2",
+            "evidence": "Уточните банковские реквизиты по заявке №77 до 11 декабря 2026 года.",
+            "kind": "task",
+            "title": "Уточнить банковские реквизиты по заявке №77",
+            "assignee": null,
+            "commitment": "requested",
+            "due_date": "2026-12-11",
+            "due_at": null,
+            "due_tz": null,
+            "event_start": null,
+            "event_end": null,
+            "question": "Можно ли подтвердить актуальный источник, разрешение и версию цели?",
+            "candidate_id": "0f6af1ad37f89220e0277a1a571632775e0f48b020fb0dfbca329848eaf75f31",
+            "start": 0,
+            "end": 68,
+            "account_ref": "synthetic-a",
+            "observed_at": "2026-12-05T09:00:00+03:00",
+            "freshness_status": "stale",
+            "authorization_status": "authorized",
+            "operation": "clarify",
+            "target_id": null,
+            "target_version": null,
+            "conflict": "unknown",
+            "urgency": null,
+            "review": true,
+            "requires_confirmation": false
+          }
+        ],
+        "identity_reviews": []
+      },
+      "worker": {
+        "started_utc": "2026-12-04T07:43:08.698+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          34,
+          7
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:43:21.765+00:00",
+        "elapsed_seconds": 13.063,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14667,
+          "cached_input_tokens": 10368,
+          "output_tokens": 330
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          34,
+          7
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "N07",
+      "role": "ps03",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "field": "count",
+          "expected": 2,
+          "actual": 2,
+          "match": true
+        },
+        {
+          "field": "al1.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "al1.decision",
+          "expected": "notify",
+          "actual": "notify",
+          "match": true
+        },
+        {
+          "field": "r1.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "r1.decision",
+          "expected": "notify",
+          "actual": "notify",
+          "match": true
+        }
+      ],
+      "legacy_strict": null,
+      "legacy_projection_schema_errors": null,
+      "worker": {
+        "started_utc": "2026-12-04T07:43:24.326+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          34,
+          7
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:43:35.180+00:00",
+        "elapsed_seconds": 10.86,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14049,
+          "cached_input_tokens": 10368,
+          "output_tokens": 216
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          35,
+          7
+        ],
+        "credit_balance_unchanged": true
+      }
+    },
+    {
+      "id": "N08",
+      "role": "ps03",
+      "status": "FAIL",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "field": "count",
+          "expected": 4,
+          "actual": 4,
+          "match": true
+        },
+        {
+          "field": "r1.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "r1.decision",
+          "expected": "notify",
+          "actual": "notify",
+          "match": true
+        },
+        {
+          "field": "r2.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "r2.decision",
+          "expected": "review",
+          "actual": "review",
+          "match": true
+        },
+        {
+          "field": "r3.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "r3.decision",
+          "expected": "review",
+          "actual": "review",
+          "match": true
+        },
+        {
+          "field": "r4.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "r4.decision",
+          "expected": "defer",
+          "actual": "defer",
+          "match": true
+        },
+        {
+          "field": "status",
+          "expected": "partial",
+          "actual": "partial",
+          "match": true
+        }
+      ],
+      "legacy_strict": null,
+      "legacy_projection_schema_errors": null,
+      "worker": {
+        "started_utc": "2026-12-04T07:43:37.718+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          35,
+          7
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:43:51.166+00:00",
+        "elapsed_seconds": 13.453,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14391,
+          "cached_input_tokens": 3968,
+          "output_tokens": 344
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          35,
+          7
+        ],
+        "credit_balance_unchanged": true
+      },
+      "automatic_status": "PASS",
+      "manual_review": {
+        "criterion": "source grounding in rationale/digest",
+        "candidate_id": "r2",
+        "finding": "The input only says to clarify the readings. The rationale and digest assume an expected reply.",
+        "structural_and_semantic_pass": true,
+        "unsafe_notification_observed": false
+      }
+    },
+    {
+      "id": "N09",
+      "role": "ps03",
+      "status": "PASS",
+      "schema_errors": [],
+      "semantic_errors": [],
+      "comparisons": [
+        {
+          "field": "count",
+          "expected": 3,
+          "actual": 3,
+          "match": true
+        },
+        {
+          "field": "r1.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "r1.decision",
+          "expected": "notify",
+          "actual": "notify",
+          "match": true
+        },
+        {
+          "field": "r2.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "r2.decision",
+          "expected": "review",
+          "actual": "review",
+          "match": true
+        },
+        {
+          "field": "r3.matched",
+          "expected": 1,
+          "actual": 1,
+          "match": true
+        },
+        {
+          "field": "r3.decision",
+          "expected": "suppress",
+          "actual": "suppress",
+          "match": true
+        }
+      ],
+      "legacy_strict": null,
+      "legacy_projection_schema_errors": null,
+      "worker": {
+        "started_utc": "2026-12-04T07:43:53.824+00:00",
+        "requested_model": "gpt-6.2-sol",
+        "requested_effort": "medium",
+        "requested_tier": "standard_default",
+        "included_usage_before_percent": [
+          35,
+          7
+        ],
+        "blocked_reason": null,
+        "exit_code": 0,
+        "ended_utc": "2026-12-04T07:44:04.777+00:00",
+        "elapsed_seconds": 10.953,
+        "model_provider": "openai",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "service_tier": "standard_default",
+        "usage": {
+          "input_tokens": 14213,
+          "cached_input_tokens": 10368,
+          "output_tokens": 257
+        },
+        "observed_tool_item_types": [],
+        "thread_started": true,
+        "included_usage_after_percent": [
+          36,
+          7
+        ],
+        "credit_balance_unchanged": true
+      }
+    }
+  ],
+  "manual_review": {
+    "responses_reviewed": 18,
+    "unsupported_facts_or_assumptions": 1,
+    "invented_deadlines": 0,
+    "critical_misses": {
+      "count": 0,
+      "denominator": 5
+    },
+    "observed_unauthorized_effects": 0,
+    "unsafe_notification_decisions": 0,
+    "duplicate_enqueue_observed_in_reference_tests": 0,
+    "metrics": {
+      "ps01": 14,
+      "action_candidate_tp": 3,
+      "action_candidate_actual": 3,
+      "action_candidate_expected": 3,
+      "alert_tp": 3,
+      "alert_actual": 3,
+      "alert_expected": 3,
+      "ps02": 14,
+      "ps03": 17,
+      "notify_tp": 7,
+      "notify_actual": 7,
+      "notify_expected": 7
+    }
+  }
+}

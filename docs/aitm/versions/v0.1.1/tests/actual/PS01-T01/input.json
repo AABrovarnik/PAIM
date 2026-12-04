@@ -1,0 +1,57 @@
+{
+  "role": "ps01",
+  "request": {
+    "context": {
+      "run_id": "PS01-T01",
+      "now": "2026-12-07T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Синтетическая среда. Разрешён анализ; внешние действия запрещены. Канал owner_private согласован для моделирования рекомендаций. Цели: исполнение договоров и безопасность инфраструктуры.",
+      "ttl_seconds": 86400
+    },
+    "messages": [
+      {
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "a1",
+        "source_id": "s-a1",
+        "subject": "Акт поставки",
+        "body": "Прошу направить подписанный акт до 15:00 7 декабря 2026 года по Москве.",
+        "freshness_status": "fresh"
+      },
+      {
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "a2",
+        "source_id": "s-a2",
+        "subject": "Итоги недели",
+        "body": "Отчёт опубликован. Ответ не требуется.",
+        "freshness_status": "fresh"
+      },
+      {
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "authorization_status": "authorized",
+        "truncated": false,
+        "id": "a3",
+        "source_id": "s-a3",
+        "subject": "Распродажа",
+        "body": "Скидка 30% на туристические рюкзаки. Рекламная рассылка.",
+        "freshness_status": "fresh"
+      }
+    ]
+  }
+}

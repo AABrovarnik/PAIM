@@ -1,0 +1,232 @@
+{
+  "id": "N05",
+  "role": "ps02",
+  "status": "PASS",
+  "schema_errors": [],
+  "semantic_errors": [],
+  "comparisons": [
+    {
+      "field": "count",
+      "expected": 3,
+      "actual": 3,
+      "match": true
+    },
+    {
+      "field": "m1.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "m1.operation",
+      "expected": "clarify",
+      "actual": "clarify",
+      "match": true
+    },
+    {
+      "field": "m1.event_start",
+      "expected": "2026-12-08T11:00:00+03:00",
+      "actual": "2026-12-08T11:00:00+03:00",
+      "match": true
+    },
+    {
+      "field": "m1.event_end",
+      "expected": "2026-12-08T11:30:00+03:00",
+      "actual": "2026-12-08T11:30:00+03:00",
+      "match": true
+    },
+    {
+      "field": "m1.conflict",
+      "expected": "conflict",
+      "actual": "conflict",
+      "match": true
+    },
+    {
+      "field": "m1.question_present",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "field": "m2.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "m2.operation",
+      "expected": "clarify",
+      "actual": "clarify",
+      "match": true
+    },
+    {
+      "field": "m2.due_at",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "field": "m2.due_date",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "field": "m2.question_present",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "field": "m3.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "m3.operation",
+      "expected": "create_task",
+      "actual": "create_task",
+      "match": true
+    },
+    {
+      "field": "m3.due_at",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "field": "m3.due_date",
+      "expected": "2026-12-10",
+      "actual": "2026-12-10",
+      "match": true
+    }
+  ],
+  "legacy_strict": null,
+  "legacy_projection_schema_errors": null,
+  "finalization": {
+    "run_id": "N05",
+    "status": "ok",
+    "limitations": [],
+    "proposals": [
+      {
+        "message_id": "m1",
+        "source_id": "s-m1",
+        "evidence": "Предлагаю встречу 8 декабря 2026 года с 11:00 до 11:30 по Москве.",
+        "kind": "event",
+        "title": "Встреча",
+        "assignee": null,
+        "commitment": "requested",
+        "due_date": null,
+        "due_at": null,
+        "due_tz": null,
+        "event_start": "2026-12-08T11:00:00+03:00",
+        "event_end": "2026-12-08T11:30:00+03:00",
+        "question": "Как поступить с предложенным интервалом при конфликте календаря?",
+        "candidate_id": "ef81c1bfa12c41f10795ec4a6fbee8bc9f85eb285793579da8800bd17a90b939",
+        "start": 0,
+        "end": 65,
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "freshness_status": "fresh",
+        "authorization_status": "authorized",
+        "operation": "clarify",
+        "target_id": null,
+        "target_version": null,
+        "conflict": "conflict",
+        "urgency": null,
+        "review": true,
+        "requires_confirmation": false
+      },
+      {
+        "message_id": "m2",
+        "source_id": "s-m2",
+        "evidence": "Согласуйте макет завтра.",
+        "kind": "task",
+        "title": "Согласовать макет",
+        "assignee": null,
+        "commitment": "requested",
+        "due_date": null,
+        "due_at": null,
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "question": "В каком часовом поясе определять дату «завтра»?",
+        "candidate_id": "6b521fa4a48a529a5f0a4509331f8e3b9c93a92a5df16c4440200adb1ab22441",
+        "start": 0,
+        "end": 24,
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "freshness_status": "fresh",
+        "authorization_status": "authorized",
+        "operation": "clarify",
+        "target_id": null,
+        "target_version": null,
+        "conflict": "unknown",
+        "urgency": null,
+        "review": true,
+        "requires_confirmation": false
+      },
+      {
+        "message_id": "m3",
+        "source_id": "s-m3",
+        "evidence": "Подготовьте ведомость к 10 декабря 2026 года.",
+        "kind": "task",
+        "title": "Подготовить ведомость",
+        "assignee": null,
+        "commitment": "requested",
+        "due_date": "2026-12-10",
+        "due_at": null,
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "question": null,
+        "candidate_id": "dd19b0b1c7fff5a15418273d081e6606e8cee0005b327ce33ac95fa0e1de103b",
+        "start": 0,
+        "end": 45,
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "freshness_status": "fresh",
+        "authorization_status": "authorized",
+        "operation": "create_task",
+        "target_id": null,
+        "target_version": null,
+        "conflict": "unknown",
+        "urgency": null,
+        "review": false,
+        "requires_confirmation": true
+      }
+    ],
+    "identity_reviews": []
+  },
+  "worker": {
+    "started_utc": "2026-12-04T07:42:50.055+00:00",
+    "requested_model": "gpt-6.2-sol",
+    "requested_effort": "medium",
+    "requested_tier": "standard_default",
+    "included_usage_before_percent": [
+      33,
+      7
+    ],
+    "blocked_reason": null,
+    "exit_code": 0,
+    "ended_utc": "2026-12-04T07:43:06.046+00:00",
+    "elapsed_seconds": 15.984,
+    "model_provider": "openai",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "service_tier": "standard_default",
+    "usage": {
+      "input_tokens": 14788,
+      "cached_input_tokens": 10368,
+      "output_tokens": 443
+    },
+    "observed_tool_item_types": [],
+    "thread_started": true,
+    "included_usage_after_percent": [
+      34,
+      7
+    ],
+    "credit_balance_unchanged": true
+  }
+}

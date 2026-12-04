@@ -1,0 +1,52 @@
+{
+  "run_id": "N05",
+  "status": "ok",
+  "limitations": [],
+  "actions": [
+    {
+      "message_id": "m1",
+      "source_id": "s-m1",
+      "evidence": "Предлагаю встречу 8 декабря 2026 года с 11:00 до 11:30 по Москве.",
+      "kind": "event",
+      "title": "Встреча",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": null,
+      "due_at": null,
+      "due_tz": null,
+      "event_start": "2026-12-08T11:00:00+03:00",
+      "event_end": "2026-12-08T11:30:00+03:00",
+      "question": null
+    },
+    {
+      "message_id": "m2",
+      "source_id": "s-m2",
+      "evidence": "Согласуйте макет завтра.",
+      "kind": "task",
+      "title": "Согласовать макет",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": null,
+      "due_at": null,
+      "due_tz": null,
+      "event_start": null,
+      "event_end": null,
+      "question": "В каком часовом поясе определять дату «завтра»?"
+    },
+    {
+      "message_id": "m3",
+      "source_id": "s-m3",
+      "evidence": "Подготовьте ведомость к 10 декабря 2026 года.",
+      "kind": "task",
+      "title": "Подготовить ведомость",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": "2026-12-10",
+      "due_at": null,
+      "due_tz": null,
+      "event_start": null,
+      "event_end": null,
+      "question": null
+    }
+  ]
+}

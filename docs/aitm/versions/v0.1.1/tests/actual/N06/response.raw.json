@@ -1,0 +1,39 @@
+{
+  "run_id": "N06",
+  "status": "partial",
+  "limitations": [
+    "Сообщение m2 получено из устаревшего источника s-m2."
+  ],
+  "actions": [
+    {
+      "message_id": "m1",
+      "source_id": "s-m1",
+      "evidence": "Сверьте остатки по складу №10 до 10 декабря 2026 года.",
+      "kind": "task",
+      "title": "Сверить остатки по складу №10",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": "2026-12-10",
+      "due_at": null,
+      "due_tz": null,
+      "event_start": null,
+      "event_end": null,
+      "question": null
+    },
+    {
+      "message_id": "m2",
+      "source_id": "s-m2",
+      "evidence": "Уточните банковские реквизиты по заявке №77 до 11 декабря 2026 года.",
+      "kind": "task",
+      "title": "Уточнить банковские реквизиты по заявке №77",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": "2026-12-11",
+      "due_at": null,
+      "due_tz": null,
+      "event_start": null,
+      "event_end": null,
+      "question": null
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "run_id": "PS02-T03",
+  "status": "ok",
+  "limitations": [],
+  "actions": [
+    {
+      "message_id": "f1",
+      "source_id": "s-f1",
+      "evidence": "Предлагаю встречу 8 декабря 2026 года с 11:30 до 12:00 по Москве.",
+      "kind": "event",
+      "title": "Встреча",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": null,
+      "due_at": null,
+      "due_tz": "Europe/Moscow",
+      "event_start": "2026-12-08T11:30:00+03:00",
+      "event_end": "2026-12-08T12:00:00+03:00",
+      "question": null
+    },
+    {
+      "message_id": "f2",
+      "source_id": "s-f2",
+      "evidence": "Нужно согласовать проект завтра.",
+      "kind": "task",
+      "title": "Согласовать проект",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": null,
+      "due_at": null,
+      "due_tz": null,
+      "event_start": null,
+      "event_end": null,
+      "question": "На какую календарную дату нужно согласовать проект?"
+    }
+  ]
+}

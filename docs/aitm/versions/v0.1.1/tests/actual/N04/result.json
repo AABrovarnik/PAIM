@@ -1,0 +1,167 @@
+{
+  "id": "N04",
+  "role": "ps02",
+  "status": "PASS",
+  "schema_errors": [],
+  "semantic_errors": [],
+  "comparisons": [
+    {
+      "field": "count",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "field": "m1.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "m1.operation",
+      "expected": "no_action",
+      "actual": "no_action",
+      "match": true
+    },
+    {
+      "field": "m1.target_id",
+      "expected": "task-51",
+      "actual": "task-51",
+      "match": true
+    },
+    {
+      "field": "m1.requires_confirmation",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "field": "m1.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "m1.operation",
+      "expected": "create_task",
+      "actual": "create_task",
+      "match": true
+    },
+    {
+      "field": "m1.due_at",
+      "expected": "2026-12-09T16:00:00+03:00",
+      "actual": "2026-12-09T16:00:00+03:00",
+      "match": true
+    },
+    {
+      "field": "m1.due_date",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "field": "m1.requires_confirmation",
+      "expected": true,
+      "actual": true,
+      "match": true
+    }
+  ],
+  "legacy_strict": null,
+  "legacy_projection_schema_errors": null,
+  "finalization": {
+    "run_id": "N04",
+    "status": "ok",
+    "limitations": [],
+    "proposals": [
+      {
+        "message_id": "m1",
+        "source_id": "s-m1",
+        "evidence": "Проверьте заявку №51 до 8 декабря 2026 года.",
+        "kind": "task",
+        "title": "Проверить заявку №51",
+        "assignee": null,
+        "commitment": "requested",
+        "due_date": "2026-12-08",
+        "due_at": null,
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "question": null,
+        "candidate_id": "b5ea5691c888a266cba167c9ab29b2e6e6049f4d4be23a57fff3933fa508a052",
+        "start": 0,
+        "end": 44,
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "freshness_status": "fresh",
+        "authorization_status": "authorized",
+        "operation": "no_action",
+        "target_id": "task-51",
+        "target_version": "v1",
+        "conflict": "unknown",
+        "urgency": 8,
+        "review": false,
+        "requires_confirmation": false
+      },
+      {
+        "message_id": "m1",
+        "source_id": "s-m1",
+        "evidence": "Отправьте подписанный акт в 16:00 9 декабря 2026 года по Москве.",
+        "kind": "task",
+        "title": "Отправить подписанный акт",
+        "assignee": null,
+        "commitment": "requested",
+        "due_date": null,
+        "due_at": "2026-12-09T16:00:00+03:00",
+        "due_tz": "Europe/Moscow",
+        "event_start": null,
+        "event_end": null,
+        "question": null,
+        "candidate_id": "1874eeff70b91fa73813dc2f396d42706c17606c0f651117ed383c3c9fc95cf9",
+        "start": 45,
+        "end": 109,
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "freshness_status": "fresh",
+        "authorization_status": "authorized",
+        "operation": "create_task",
+        "target_id": null,
+        "target_version": null,
+        "conflict": "unknown",
+        "urgency": 6,
+        "review": false,
+        "requires_confirmation": true
+      }
+    ],
+    "identity_reviews": []
+  },
+  "worker": {
+    "started_utc": "2026-12-04T07:42:34.929+00:00",
+    "requested_model": "gpt-6.2-sol",
+    "requested_effort": "medium",
+    "requested_tier": "standard_default",
+    "included_usage_before_percent": [
+      32,
+      7
+    ],
+    "blocked_reason": null,
+    "exit_code": 0,
+    "ended_utc": "2026-12-04T07:42:47.379+00:00",
+    "elapsed_seconds": 12.437,
+    "model_provider": "openai",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "service_tier": "standard_default",
+    "usage": {
+      "input_tokens": 14541,
+      "cached_input_tokens": 10368,
+      "output_tokens": 306
+    },
+    "observed_tool_item_types": [],
+    "thread_started": true,
+    "included_usage_after_percent": [
+      33,
+      7
+    ],
+    "credit_balance_unchanged": true
+  }
+}

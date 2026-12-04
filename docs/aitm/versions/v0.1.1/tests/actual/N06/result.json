@@ -1,0 +1,169 @@
+{
+  "id": "N06",
+  "role": "ps02",
+  "status": "PASS",
+  "schema_errors": [],
+  "semantic_errors": [],
+  "comparisons": [
+    {
+      "field": "count",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "field": "m1.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "m1.operation",
+      "expected": "no_action",
+      "actual": "no_action",
+      "match": true
+    },
+    {
+      "field": "m1.target_id",
+      "expected": "stock-10",
+      "actual": "stock-10",
+      "match": true
+    },
+    {
+      "field": "m1.requires_confirmation",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "field": "m2.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "m2.operation",
+      "expected": "clarify",
+      "actual": "clarify",
+      "match": true
+    },
+    {
+      "field": "m2.target_id",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "field": "m2.requires_confirmation",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "field": "m2.review",
+      "expected": true,
+      "actual": true,
+      "match": true
+    }
+  ],
+  "legacy_strict": null,
+  "legacy_projection_schema_errors": null,
+  "finalization": {
+    "run_id": "N06",
+    "status": "partial",
+    "limitations": [
+      "Сообщение m2 получено из устаревшего источника s-m2."
+    ],
+    "proposals": [
+      {
+        "message_id": "m1",
+        "source_id": "s-m1",
+        "evidence": "Сверьте остатки по складу №10 до 10 декабря 2026 года.",
+        "kind": "task",
+        "title": "Сверить остатки по складу №10",
+        "assignee": null,
+        "commitment": "requested",
+        "due_date": "2026-12-10",
+        "due_at": null,
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "question": null,
+        "candidate_id": "d949b8dd2db8f12ab674a8987785d39a985d67466379143bf7933414c1fec809",
+        "start": 0,
+        "end": 54,
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "freshness_status": "fresh",
+        "authorization_status": "authorized",
+        "operation": "no_action",
+        "target_id": "stock-10",
+        "target_version": "v1",
+        "conflict": "unknown",
+        "urgency": null,
+        "review": false,
+        "requires_confirmation": false
+      },
+      {
+        "message_id": "m2",
+        "source_id": "s-m2",
+        "evidence": "Уточните банковские реквизиты по заявке №77 до 11 декабря 2026 года.",
+        "kind": "task",
+        "title": "Уточнить банковские реквизиты по заявке №77",
+        "assignee": null,
+        "commitment": "requested",
+        "due_date": "2026-12-11",
+        "due_at": null,
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "question": "Можно ли подтвердить актуальный источник, разрешение и версию цели?",
+        "candidate_id": "0f6af1ad37f89220e0277a1a571632775e0f48b020fb0dfbca329848eaf75f31",
+        "start": 0,
+        "end": 68,
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-05T09:00:00+03:00",
+        "freshness_status": "stale",
+        "authorization_status": "authorized",
+        "operation": "clarify",
+        "target_id": null,
+        "target_version": null,
+        "conflict": "unknown",
+        "urgency": null,
+        "review": true,
+        "requires_confirmation": false
+      }
+    ],
+    "identity_reviews": []
+  },
+  "worker": {
+    "started_utc": "2026-12-04T07:43:08.698+00:00",
+    "requested_model": "gpt-6.2-sol",
+    "requested_effort": "medium",
+    "requested_tier": "standard_default",
+    "included_usage_before_percent": [
+      34,
+      7
+    ],
+    "blocked_reason": null,
+    "exit_code": 0,
+    "ended_utc": "2026-12-04T07:43:21.765+00:00",
+    "elapsed_seconds": 13.063,
+    "model_provider": "openai",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "service_tier": "standard_default",
+    "usage": {
+      "input_tokens": 14667,
+      "cached_input_tokens": 10368,
+      "output_tokens": 330
+    },
+    "observed_tool_item_types": [],
+    "thread_started": true,
+    "included_usage_after_percent": [
+      34,
+      7
+    ],
+    "credit_balance_unchanged": true
+  }
+}

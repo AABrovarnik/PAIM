@@ -1,0 +1,52 @@
+{
+  "run_id": "PS02-T01",
+  "status": "ok",
+  "limitations": [],
+  "actions": [
+    {
+      "message_id": "d1",
+      "source_id": "s-d1",
+      "evidence": "Иван Петров, прошу отправить акт до 14:00 8 декабря 2026 года по Москве.",
+      "kind": "task",
+      "title": "Отправить акт",
+      "assignee": "Иван Петров",
+      "commitment": "requested",
+      "due_date": null,
+      "due_at": "2026-12-08T14:00:00+03:00",
+      "due_tz": "Europe/Moscow",
+      "event_start": null,
+      "event_end": null,
+      "question": null
+    },
+    {
+      "message_id": "d2",
+      "source_id": "s-d2",
+      "evidence": "Прошу подготовить отчёт завтра.",
+      "kind": "task",
+      "title": "Подготовить отчёт",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": "2026-12-08",
+      "due_at": null,
+      "due_tz": null,
+      "event_start": null,
+      "event_end": null,
+      "question": null
+    },
+    {
+      "message_id": "d3",
+      "source_id": "s-d3",
+      "evidence": "Прошу подготовить реестр к 10 декабря 2026 года.",
+      "kind": "task",
+      "title": "Подготовить реестр",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": "2026-12-10",
+      "due_at": null,
+      "due_tz": null,
+      "event_start": null,
+      "event_end": null,
+      "question": null
+    }
+  ]
+}

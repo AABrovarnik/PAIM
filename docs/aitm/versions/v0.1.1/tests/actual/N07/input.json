@@ -1,0 +1,53 @@
+{
+  "role": "ps03",
+  "request": {
+    "context": {
+      "now": "2026-12-07T09:00:00+03:00",
+      "run_id": "N07",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "ttl_seconds": 86400,
+      "policy": "Синтетические данные. Канал owner_private согласован только в анализе, внешние эффекты запрещены."
+    },
+    "candidates": [
+      {
+        "task_id": null,
+        "alert_id": "alert-al1",
+        "source_ref": "source-al1",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "pending",
+        "eligibility": "eligible",
+        "critical": true,
+        "anchor_at": "2026-12-07T09:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "al1",
+        "title": "Аварийное сообщение о прорыве трубы. Ответ не требуется.",
+        "anchor_type": "alert",
+        "freshness_status": "fresh"
+      },
+      {
+        "task_id": "task-r1",
+        "alert_id": null,
+        "source_ref": "source-r1",
+        "account_ref": "synthetic-a",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "authorization_status": "authorized",
+        "channel_authorized": true,
+        "channel": "owner_private",
+        "delivery_state": "pending",
+        "eligibility": "eligible",
+        "critical": false,
+        "anchor_at": "2026-12-07T10:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "candidate_id": "r1",
+        "title": "Передать ведомость",
+        "anchor_type": "due",
+        "freshness_status": "fresh"
+      }
+    ]
+  }
+}
