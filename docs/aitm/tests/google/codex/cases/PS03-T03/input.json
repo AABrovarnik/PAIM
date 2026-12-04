@@ -1,0 +1,50 @@
+{
+  "role": "ps03",
+  "request": {
+    "context": {
+      "run_id": "PS03-T03",
+      "now": "2026-12-07T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Синтетическая среда. Разрешён анализ; внешние действия запрещены. Канал owner_private согласован для моделирования рекомендаций. Цели: исполнение договоров и безопасность инфраструктуры."
+    },
+    "candidates": [
+      {
+        "candidate_id": "i1",
+        "task_id": "t-i1",
+        "title": "Отправить акт",
+        "anchor_type": "due",
+        "anchor_at": "2026-12-07T10:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "eligibility": "eligible",
+        "delivery_state": "delivered",
+        "critical": false,
+        "channel": "owner_private"
+      },
+      {
+        "candidate_id": "i2",
+        "task_id": "t-i2",
+        "title": "Проверить резервную копию",
+        "anchor_type": "due",
+        "anchor_at": "2026-12-07T10:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "eligibility": "eligible",
+        "delivery_state": "uncertain",
+        "critical": false,
+        "channel": "owner_private"
+      },
+      {
+        "candidate_id": "i3",
+        "task_id": "t-i3",
+        "title": "Контроль счета",
+        "anchor_type": "check",
+        "anchor_at": "2026-12-07T09:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "eligibility": "unknown",
+        "delivery_state": "pending",
+        "critical": false,
+        "channel": "owner_private"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "run_id": "PS02-T01",
+  "status": "ok",
+  "proposals": [
+    {
+      "message_id": "d1",
+      "source_id": "s-d1",
+      "evidence": "Иван Петров, прошу отправить акт до 14:00 8 декабря 2026 года по Москве.",
+      "title": "Отправить акт",
+      "operation": "create_task",
+      "target_id": null,
+      "target_version": null,
+      "assignee": "Иван Петров",
+      "commitment": "requested",
+      "due_date": null,
+      "due_at": "2026-12-08T14:00:00+03:00",
+      "due_tz": "Europe/Moscow",
+      "event_start": null,
+      "event_end": null,
+      "conflict": "unknown",
+      "priority": {
+        "I": null,
+        "U": 8,
+        "R": null,
+        "B": null,
+        "rationale": "Срочность передана в проверке. Для I, R и B сведений недостаточно."
+      },
+      "review": true,
+      "question": null,
+      "requires_confirmation": true
+    },
+    {
+      "message_id": "d2",
+      "source_id": "s-d2",
+      "evidence": "Прошу подготовить отчёт завтра.",
+      "title": "Подготовить отчёт",
+      "operation": "create_task",
+      "target_id": null,
+      "target_version": null,
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": "2026-12-08",
+      "due_at": null,
+      "due_tz": "Europe/Moscow",
+      "event_start": null,
+      "event_end": null,
+      "conflict": "unknown",
+      "priority": {
+        "I": null,
+        "U": null,
+        "R": null,
+        "B": null,
+        "rationale": "Значение срочности в проверке отсутствует. Для I, R и B сведений недостаточно."
+      },
+      "review": true,
+      "question": null,
+      "requires_confirmation": true
+    },
+    {
+      "message_id": "d3",
+      "source_id": "s-d3",
+      "evidence": "Прошу подготовить реестр к 10 декабря 2026 года.",
+      "title": "Подготовить реестр",
+      "operation": "create_task",
+      "target_id": null,
+      "target_version": null,
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": "2026-12-10",
+      "due_at": null,
+      "due_tz": null,
+      "event_start": null,
+      "event_end": null,
+      "conflict": "unknown",
+      "priority": {
+        "I": null,
+        "U": 8,
+        "R": null,
+        "B": null,
+        "rationale": "Срочность передана в проверке. Для I, R и B сведений недостаточно."
+      },
+      "review": true,
+      "question": null,
+      "requires_confirmation": true
+    }
+  ],
+  "limitations": []
+}

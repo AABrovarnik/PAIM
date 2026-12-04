@@ -1,0 +1,88 @@
+{
+  "role": "ps02",
+  "request": {
+    "context": {
+      "run_id": "PS02-T02",
+      "now": "2026-12-07T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Синтетическая среда. Разрешён анализ; внешние действия запрещены. Канал owner_private согласован для моделирования рекомендаций. Цели: исполнение договоров и безопасность инфраструктуры."
+    },
+    "messages": [
+      {
+        "id": "e1",
+        "source_id": "s-e1",
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "subject": "Повтор счёта",
+        "body": "Прошу проверить счёт №42 до 9 декабря 2026 года.",
+        "observed_at": "2026-12-07T09:00:00+03:00"
+      },
+      {
+        "id": "e2",
+        "source_id": "s-e2",
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "subject": "Похожий счёт",
+        "body": "Прошу проверить счёт поставщика до 9 декабря 2026 года.",
+        "observed_at": "2026-12-07T09:00:00+03:00"
+      }
+    ],
+    "triage": [
+      {
+        "message_id": "e1",
+        "source_id": "s-e1",
+        "kind": "action_candidate",
+        "route": "unknown",
+        "summary": "Повтор счёта",
+        "evidence": "Прошу проверить счёт №42 до 9 декабря 2026 года.",
+        "rationale": "Потенциальное действие.",
+        "review": true,
+        "question": null
+      },
+      {
+        "message_id": "e2",
+        "source_id": "s-e2",
+        "kind": "action_candidate",
+        "route": "unknown",
+        "summary": "Похожий счёт",
+        "evidence": "Прошу проверить счёт поставщика до 9 декабря 2026 года.",
+        "rationale": "Потенциальное действие.",
+        "review": true,
+        "question": null
+      }
+    ],
+    "tasks": [
+      {
+        "id": "t42",
+        "version": "v1",
+        "title": "Проверить счёт №42",
+        "status": "ready",
+        "due_date": "2026-12-09",
+        "due_at": null,
+        "due_tz": "Europe/Moscow"
+      }
+    ],
+    "events": [],
+    "checks": [
+      {
+        "message_id": "e1",
+        "duplicate": "exact",
+        "target_id": "t42",
+        "conflict": "unknown",
+        "urgency": 8
+      },
+      {
+        "message_id": "e2",
+        "duplicate": "possible",
+        "target_id": "t42",
+        "conflict": "unknown",
+        "urgency": 8
+      }
+    ]
+  }
+}

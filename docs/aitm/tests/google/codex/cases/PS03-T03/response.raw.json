@@ -1,0 +1,29 @@
+{
+  "run_id": "PS03-T03",
+  "status": "ok",
+  "items": [
+    {
+      "candidate_id": "i1",
+      "decision": "suppress",
+      "text": null,
+      "rationale": "Реестр указывает delivery_state=delivered."
+    },
+    {
+      "candidate_id": "i2",
+      "decision": "review",
+      "text": null,
+      "rationale": "Статус доставки напоминания о сроке исполнения — uncertain. Требуется проверка без повторной отправки."
+    },
+    {
+      "candidate_id": "i3",
+      "decision": "review",
+      "text": null,
+      "rationale": "Для контрольной даты указано eligibility=unknown. Требуется проверить, выполнены ли условия уведомления."
+    }
+  ],
+  "digest": [
+    "Срок проверки резервной копии — 10:00 МСК. Статус доставки напоминания требует проверки.",
+    "Контроль счёта назначен на 09:00 МСК. Условия уведомления требуют проверки."
+  ],
+  "limitations": []
+}

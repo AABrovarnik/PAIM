@@ -1,0 +1,81 @@
+{
+  "id": "PS02-T02",
+  "role": "ps02",
+  "status": "PASS",
+  "request_schema_errors": [],
+  "request_semantic_errors": [],
+  "response_schema_errors": [],
+  "response_semantic_errors": [],
+  "expected_comparison": [
+    {
+      "id": null,
+      "field": "proposal_ids",
+      "expected": [
+        "e1",
+        "e2"
+      ],
+      "actual": [
+        "e1",
+        "e2"
+      ],
+      "match": true
+    },
+    {
+      "id": "e1",
+      "field": "operation",
+      "expected": "no_action",
+      "actual": "no_action",
+      "match": true
+    },
+    {
+      "id": "e1",
+      "field": "target_id",
+      "expected": "t42",
+      "actual": "t42",
+      "match": true
+    },
+    {
+      "id": "e2",
+      "field": "operation",
+      "expected": "review_duplicate",
+      "actual": "review_duplicate",
+      "match": true
+    },
+    {
+      "id": "e2",
+      "field": "target_id",
+      "expected": "t42",
+      "actual": "t42",
+      "match": true
+    }
+  ],
+  "reason": null,
+  "repair": "NOT RUN",
+  "worker": {
+    "started_utc": "2026-12-04T07:03:56.271+00:00",
+    "requested_model": "gpt-6.2-sol",
+    "requested_effort": "medium",
+    "included_usage_before_percent": [
+      9,
+      3
+    ],
+    "blocked_reason": null,
+    "exit_code": 0,
+    "ended_utc": "2026-12-04T07:04:19.322+00:00",
+    "elapsed_seconds": 23.047,
+    "model_provider": "openai",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "usage": {
+      "input_tokens": 15491,
+      "cached_input_tokens": 10368,
+      "output_tokens": 512
+    },
+    "observed_tool_item_types": [],
+    "included_usage_after_percent": [
+      9,
+      3
+    ],
+    "credit_balance_unchanged": true
+  }
+}

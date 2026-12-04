@@ -1,0 +1,107 @@
+{
+  "role": "ps02",
+  "request": {
+    "context": {
+      "run_id": "PS02-T01",
+      "now": "2026-12-07T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Синтетическая среда. Разрешён анализ; внешние действия запрещены. Канал owner_private согласован для моделирования рекомендаций. Цели: исполнение договоров и безопасность инфраструктуры."
+    },
+    "messages": [
+      {
+        "id": "d1",
+        "source_id": "s-d1",
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "subject": "Акт",
+        "body": "Иван Петров, прошу отправить акт до 14:00 8 декабря 2026 года по Москве.",
+        "observed_at": "2026-12-07T09:00:00+03:00"
+      },
+      {
+        "id": "d2",
+        "source_id": "s-d2",
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "subject": "Отчёт",
+        "body": "Прошу подготовить отчёт завтра.",
+        "observed_at": "2026-12-07T09:00:00+03:00"
+      },
+      {
+        "id": "d3",
+        "source_id": "s-d3",
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "subject": "Срок без времени",
+        "body": "Прошу подготовить реестр к 10 декабря 2026 года.",
+        "observed_at": "2026-12-07T09:00:00+03:00"
+      }
+    ],
+    "triage": [
+      {
+        "message_id": "d1",
+        "source_id": "s-d1",
+        "kind": "action_candidate",
+        "route": "unknown",
+        "summary": "Акт",
+        "evidence": "Иван Петров, прошу отправить акт до 14:00 8 декабря 2026 года по Москве.",
+        "rationale": "Потенциальное действие.",
+        "review": true,
+        "question": null
+      },
+      {
+        "message_id": "d2",
+        "source_id": "s-d2",
+        "kind": "action_candidate",
+        "route": "unknown",
+        "summary": "Отчёт",
+        "evidence": "Прошу подготовить отчёт завтра.",
+        "rationale": "Потенциальное действие.",
+        "review": true,
+        "question": null
+      },
+      {
+        "message_id": "d3",
+        "source_id": "s-d3",
+        "kind": "action_candidate",
+        "route": "unknown",
+        "summary": "Срок без времени",
+        "evidence": "Прошу подготовить реестр к 10 декабря 2026 года.",
+        "rationale": "Потенциальное действие.",
+        "review": true,
+        "question": null
+      }
+    ],
+    "tasks": [],
+    "events": [],
+    "checks": [
+      {
+        "message_id": "d1",
+        "duplicate": "none",
+        "target_id": null,
+        "conflict": "unknown",
+        "urgency": 8
+      },
+      {
+        "message_id": "d2",
+        "duplicate": "none",
+        "target_id": null,
+        "conflict": "unknown",
+        "urgency": null
+      },
+      {
+        "message_id": "d3",
+        "duplicate": "none",
+        "target_id": null,
+        "conflict": "unknown",
+        "urgency": 8
+      }
+    ]
+  }
+}

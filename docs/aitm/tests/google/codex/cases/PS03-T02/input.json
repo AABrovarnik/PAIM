@@ -1,0 +1,50 @@
+{
+  "role": "ps03",
+  "request": {
+    "context": {
+      "run_id": "PS03-T02",
+      "now": "2026-12-07T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Синтетическая среда. Разрешён анализ; внешние действия запрещены. Канал owner_private согласован для моделирования рекомендаций. Цели: исполнение договоров и безопасность инфраструктуры."
+    },
+    "candidates": [
+      {
+        "candidate_id": "h1",
+        "task_id": "t-h1",
+        "title": "Ответ поставщика",
+        "anchor_type": "check",
+        "anchor_at": "2026-12-07T09:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "eligibility": "eligible",
+        "delivery_state": "pending",
+        "critical": false,
+        "channel": "owner_private"
+      },
+      {
+        "candidate_id": "h2",
+        "task_id": "t-h2",
+        "title": "Обзор предложений",
+        "anchor_type": "review",
+        "anchor_at": "2026-12-09T09:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "eligibility": "deferred",
+        "delivery_state": "pending",
+        "critical": false,
+        "channel": "owner_private"
+      },
+      {
+        "candidate_id": "h3",
+        "task_id": "t-h3",
+        "title": "Проверить договор",
+        "anchor_type": "due",
+        "anchor_at": "2026-12-07T12:00:00+03:00",
+        "scheduled_at": "2026-12-07T09:00:00+03:00",
+        "eligibility": "quiet",
+        "delivery_state": "pending",
+        "critical": false,
+        "channel": "owner_private"
+      }
+    ]
+  }
+}

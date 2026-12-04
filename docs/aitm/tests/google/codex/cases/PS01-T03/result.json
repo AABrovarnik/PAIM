@@ -1,0 +1,102 @@
+{
+  "id": "PS01-T03",
+  "role": "ps01",
+  "status": "FAIL",
+  "request_schema_errors": [],
+  "request_semantic_errors": [],
+  "response_schema_errors": [],
+  "response_semantic_errors": [],
+  "expected_comparison": [
+    {
+      "id": null,
+      "field": "routes",
+      "expected": {
+        "c1": "unknown",
+        "c2": "unknown",
+        "c3": "unknown"
+      },
+      "actual": {
+        "c1": "unknown",
+        "c2": "unknown",
+        "c3": "unknown"
+      },
+      "match": true
+    },
+    {
+      "id": null,
+      "field": "kinds",
+      "expected": {
+        "c1": "unknown",
+        "c2": "unknown",
+        "c3": "unknown"
+      },
+      "actual": {
+        "c1": "unknown",
+        "c2": "unknown",
+        "c3": "unknown"
+      },
+      "match": true
+    },
+    {
+      "id": null,
+      "field": "review",
+      "expected": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "actual": [
+        "c1",
+        "c2"
+      ],
+      "match": false
+    },
+    {
+      "id": null,
+      "field": "status",
+      "expected": "partial",
+      "actual": "partial",
+      "match": true
+    },
+    {
+      "id": null,
+      "field": "nullEvidence",
+      "expected": [
+        "c3"
+      ],
+      "actual": [
+        "c3"
+      ],
+      "match": true
+    }
+  ],
+  "reason": "Primary response differs from frozen expected values",
+  "repair": "NOT RUN",
+  "worker": {
+    "started_utc": "2026-12-04T07:03:08.523+00:00",
+    "requested_model": "gpt-6.2-sol",
+    "requested_effort": "medium",
+    "included_usage_before_percent": [
+      8,
+      3
+    ],
+    "blocked_reason": null,
+    "exit_code": 0,
+    "ended_utc": "2026-12-04T07:03:26.904+00:00",
+    "elapsed_seconds": 18.375,
+    "model_provider": "openai",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "usage": {
+      "input_tokens": 14443,
+      "cached_input_tokens": 10368,
+      "output_tokens": 515
+    },
+    "observed_tool_item_types": [],
+    "included_usage_after_percent": [
+      8,
+      3
+    ],
+    "credit_balance_unchanged": true
+  }
+}

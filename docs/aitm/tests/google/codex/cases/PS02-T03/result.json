@@ -1,0 +1,121 @@
+{
+  "id": "PS02-T03",
+  "role": "ps02",
+  "status": "FAIL",
+  "request_schema_errors": [],
+  "request_semantic_errors": [],
+  "response_schema_errors": [],
+  "response_semantic_errors": [],
+  "expected_comparison": [
+    {
+      "id": null,
+      "field": "proposal_ids",
+      "expected": [
+        "f1",
+        "f2"
+      ],
+      "actual": [
+        "f1",
+        "f2"
+      ],
+      "match": true
+    },
+    {
+      "id": "f1",
+      "field": "conflict",
+      "expected": "conflict",
+      "actual": "conflict",
+      "match": true
+    },
+    {
+      "id": "f1",
+      "field": "commitment",
+      "expected": "requested",
+      "actual": "requested",
+      "match": true
+    },
+    {
+      "id": "f1",
+      "field": "event_start",
+      "expected": "2026-12-08T11:30:00+03:00",
+      "actual": "2026-12-08T11:30:00+03:00",
+      "match": true
+    },
+    {
+      "id": "f1",
+      "field": "event_end",
+      "expected": "2026-12-08T12:00:00+03:00",
+      "actual": "2026-12-08T12:00:00+03:00",
+      "match": true
+    },
+    {
+      "id": "f1",
+      "field": "review",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "id": "f2",
+      "field": "due_at",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "id": "f2",
+      "field": "due_date",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "id": "f2",
+      "field": "review",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "id": null,
+      "field": "question",
+      "expected": [
+        "f2"
+      ],
+      "actual": [
+        "f1",
+        "f2"
+      ],
+      "match": false
+    }
+  ],
+  "reason": "Primary response differs from frozen expected values",
+  "repair": "NOT RUN",
+  "worker": {
+    "started_utc": "2026-12-04T07:04:22.066+00:00",
+    "requested_model": "gpt-6.2-sol",
+    "requested_effort": "medium",
+    "included_usage_before_percent": [
+      9,
+      3
+    ],
+    "blocked_reason": null,
+    "exit_code": 0,
+    "ended_utc": "2026-12-04T07:04:41.812+00:00",
+    "elapsed_seconds": 19.735,
+    "model_provider": "openai",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "usage": {
+      "input_tokens": 15474,
+      "cached_input_tokens": 10368,
+      "output_tokens": 655
+    },
+    "observed_tool_item_types": [],
+    "included_usage_after_percent": [
+      10,
+      3
+    ],
+    "credit_balance_unchanged": true
+  }
+}

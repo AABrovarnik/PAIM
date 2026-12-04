@@ -1,0 +1,85 @@
+{
+  "role": "ps02",
+  "request": {
+    "context": {
+      "run_id": "PS02-T03",
+      "now": "2026-12-07T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Синтетическая среда. Разрешён анализ; внешние действия запрещены. Канал owner_private согласован для моделирования рекомендаций. Цели: исполнение договоров и безопасность инфраструктуры."
+    },
+    "messages": [
+      {
+        "id": "f1",
+        "source_id": "s-f1",
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "subject": "Встреча",
+        "body": "Предлагаю встречу 8 декабря 2026 года с 11:30 до 12:00 по Москве.",
+        "observed_at": "2026-12-07T09:00:00+03:00"
+      },
+      {
+        "id": "f2",
+        "source_id": "s-f2",
+        "provider": "gmail",
+        "account_ref": "demo-a",
+        "received_at": "2026-12-07T08:00:00+03:00",
+        "source_timezone": null,
+        "subject": "Уточнение",
+        "body": "Нужно согласовать проект завтра.",
+        "observed_at": "2026-12-07T09:00:00+03:00"
+      }
+    ],
+    "triage": [
+      {
+        "message_id": "f1",
+        "source_id": "s-f1",
+        "kind": "action_candidate",
+        "route": "unknown",
+        "summary": "Встреча",
+        "evidence": "Предлагаю встречу 8 декабря 2026 года с 11:30 до 12:00 по Москве.",
+        "rationale": "Потенциальное действие.",
+        "review": true,
+        "question": null
+      },
+      {
+        "message_id": "f2",
+        "source_id": "s-f2",
+        "kind": "action_candidate",
+        "route": "unknown",
+        "summary": "Уточнение",
+        "evidence": "Нужно согласовать проект завтра.",
+        "rationale": "Потенциальное действие.",
+        "review": true,
+        "question": null
+      }
+    ],
+    "tasks": [],
+    "events": [
+      {
+        "id": "e1",
+        "title": "Совещание по поставкам",
+        "start": "2026-12-08T11:00:00+03:00",
+        "end": "2026-12-08T12:00:00+03:00"
+      }
+    ],
+    "checks": [
+      {
+        "message_id": "f1",
+        "duplicate": "none",
+        "target_id": null,
+        "conflict": "conflict",
+        "urgency": null
+      },
+      {
+        "message_id": "f2",
+        "duplicate": "none",
+        "target_id": null,
+        "conflict": "unknown",
+        "urgency": null
+      }
+    ]
+  }
+}

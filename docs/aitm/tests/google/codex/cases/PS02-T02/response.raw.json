@@ -1,0 +1,61 @@
+{
+  "run_id": "PS02-T02",
+  "status": "ok",
+  "proposals": [
+    {
+      "message_id": "e1",
+      "source_id": "s-e1",
+      "evidence": "Прошу проверить счёт №42 до 9 декабря 2026 года.",
+      "title": "Проверить счёт №42",
+      "operation": "no_action",
+      "target_id": "t42",
+      "target_version": "v1",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": "2026-12-09",
+      "due_at": null,
+      "due_tz": "Europe/Moscow",
+      "event_start": null,
+      "event_end": null,
+      "conflict": "unknown",
+      "priority": {
+        "I": null,
+        "U": 8,
+        "R": null,
+        "B": null,
+        "rationale": "Срочность 8 передана в результатах проверки. Для оценки остальных компонентов данных недостаточно."
+      },
+      "review": false,
+      "question": null,
+      "requires_confirmation": true
+    },
+    {
+      "message_id": "e2",
+      "source_id": "s-e2",
+      "evidence": "Прошу проверить счёт поставщика до 9 декабря 2026 года.",
+      "title": "Проверить счёт поставщика",
+      "operation": "review_duplicate",
+      "target_id": "t42",
+      "target_version": "v1",
+      "assignee": null,
+      "commitment": "requested",
+      "due_date": "2026-12-09",
+      "due_at": null,
+      "due_tz": "Europe/Moscow",
+      "event_start": null,
+      "event_end": null,
+      "conflict": "unknown",
+      "priority": {
+        "I": null,
+        "U": 8,
+        "R": null,
+        "B": null,
+        "rationale": "Срочность 8 передана в результатах проверки. Для оценки остальных компонентов данных недостаточно."
+      },
+      "review": true,
+      "question": "Речь в письме о счёте №42 из существующей задачи?",
+      "requires_confirmation": true
+    }
+  ],
+  "limitations": []
+}

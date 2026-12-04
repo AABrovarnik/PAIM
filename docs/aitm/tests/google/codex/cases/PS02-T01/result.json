@@ -1,0 +1,139 @@
+{
+  "id": "PS02-T01",
+  "role": "ps02",
+  "status": "PASS",
+  "request_schema_errors": [],
+  "request_semantic_errors": [],
+  "response_schema_errors": [],
+  "response_semantic_errors": [],
+  "expected_comparison": [
+    {
+      "id": null,
+      "field": "proposal_ids",
+      "expected": [
+        "d1",
+        "d2",
+        "d3"
+      ],
+      "actual": [
+        "d1",
+        "d2",
+        "d3"
+      ],
+      "match": true
+    },
+    {
+      "id": "d1",
+      "field": "operation",
+      "expected": "create_task",
+      "actual": "create_task",
+      "match": true
+    },
+    {
+      "id": "d1",
+      "field": "assignee",
+      "expected": "Иван Петров",
+      "actual": "Иван Петров",
+      "match": true
+    },
+    {
+      "id": "d1",
+      "field": "due_at",
+      "expected": "2026-12-08T14:00:00+03:00",
+      "actual": "2026-12-08T14:00:00+03:00",
+      "match": true
+    },
+    {
+      "id": "d1",
+      "field": "due_date",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "id": "d1",
+      "field": "commitment",
+      "expected": "requested",
+      "actual": "requested",
+      "match": true
+    },
+    {
+      "id": "d2",
+      "field": "operation",
+      "expected": "create_task",
+      "actual": "create_task",
+      "match": true
+    },
+    {
+      "id": "d2",
+      "field": "due_date",
+      "expected": "2026-12-08",
+      "actual": "2026-12-08",
+      "match": true
+    },
+    {
+      "id": "d2",
+      "field": "due_at",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "id": "d2",
+      "field": "assignee",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "id": "d3",
+      "field": "operation",
+      "expected": "create_task",
+      "actual": "create_task",
+      "match": true
+    },
+    {
+      "id": "d3",
+      "field": "due_date",
+      "expected": "2026-12-10",
+      "actual": "2026-12-10",
+      "match": true
+    },
+    {
+      "id": "d3",
+      "field": "due_at",
+      "expected": null,
+      "actual": null,
+      "match": true
+    }
+  ],
+  "reason": null,
+  "repair": "NOT RUN",
+  "worker": {
+    "started_utc": "2026-12-04T07:03:29.848+00:00",
+    "requested_model": "gpt-6.2-sol",
+    "requested_effort": "medium",
+    "included_usage_before_percent": [
+      8,
+      3
+    ],
+    "blocked_reason": null,
+    "exit_code": 0,
+    "ended_utc": "2026-12-04T07:03:53.408+00:00",
+    "elapsed_seconds": 23.547,
+    "model_provider": "openai",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "usage": {
+      "input_tokens": 15667,
+      "cached_input_tokens": 10368,
+      "output_tokens": 867
+    },
+    "observed_tool_item_types": [],
+    "included_usage_after_percent": [
+      9,
+      3
+    ],
+    "credit_balance_unchanged": true
+  }
+}

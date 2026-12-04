@@ -1,0 +1,23 @@
+{
+  "run_id": "PS03-T01",
+  "status": "ok",
+  "items": [
+    {
+      "candidate_id": "g1",
+      "decision": "notify",
+      "text": "Подписать договор до 10:00 7 декабря (МСК).",
+      "rationale": "Критическое напоминание о сроке исполнения. Реестр указывает eligibility=eligible и delivery_state=pending. Канал owner_private согласован."
+    },
+    {
+      "candidate_id": "g2",
+      "decision": "notify",
+      "text": "Оплатить счёт. Срок оплаты — 6 декабря, 18:00 (МСК).",
+      "rationale": "Напоминание о сроке оплаты. Реестр указывает eligibility=eligible и delivery_state=pending. Канал owner_private согласован."
+    }
+  ],
+  "digest": [
+    "Срок подписания договора — 7 декабря, 10:00 (МСК).",
+    "Срок оплаты счёта — 6 декабря, 18:00 (МСК)."
+  ],
+  "limitations": []
+}

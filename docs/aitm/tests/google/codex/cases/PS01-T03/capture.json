@@ -1,0 +1,27 @@
+{
+  "started_utc": "2026-12-04T07:03:08.523+00:00",
+  "requested_model": "gpt-6.2-sol",
+  "requested_effort": "medium",
+  "included_usage_before_percent": [
+    8,
+    3
+  ],
+  "blocked_reason": null,
+  "exit_code": 0,
+  "ended_utc": "2026-12-04T07:03:26.904+00:00",
+  "elapsed_seconds": 18.375,
+  "model_provider": "openai",
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 14443,
+    "cached_input_tokens": 10368,
+    "output_tokens": 515
+  },
+  "observed_tool_item_types": [],
+  "included_usage_after_percent": [
+    8,
+    3
+  ],
+  "credit_balance_unchanged": true
+}

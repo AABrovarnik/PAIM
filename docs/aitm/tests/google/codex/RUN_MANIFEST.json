@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-04",
+  "stage": 1,
+  "step": 2,
+  "step_3_started": false,
+  "branch": "feature/aitm-prompt-library",
+  "initial_head": "53cf543a536bde4d4c3552756b0706c636488ef9",
+  "baseline": "3b18a07897e1291aeb69379a69dd524037d4af91",
+  "frozen_corpus_commit": "977df57ada1b4c445701a8f09ee965c12d7e0347",
+  "frozen_corpus_blob": "3d2950b6c1fc3ddaa66ae2796c2fd89a43f8aa20",
+  "initial_worktree_clean": true,
+  "repository_agents_md_found": false,
+  "cli_version": "0.174.0",
+  "python_version": "3.12.14",
+  "validator": {
+    "jsonschema": "4.25.1",
+    "tzdata": "2026.6",
+    "draft": "2020-12",
+    "format_checker": true
+  },
+  "coordinator": {
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "confirmation": "coordinator turn_context metadata"
+  },
+  "worker": {
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "provider": "openai",
+    "confirmation": "worker session_meta and turn_context metadata",
+    "auth": "ChatGPT Plus",
+    "sandbox": "read-only",
+    "approval": "never",
+    "sandbox_network": "off",
+    "host_network_for_subscription": true,
+    "user_config": "ignored",
+    "mcp": "disabled",
+    "tools_observed": 0
+  },
+  "included_usage": {
+    "status_source": "Codex app-server account/rateLimits/read",
+    "windows_minutes": [
+      300,
+      10080
+    ],
+    "preflight_used_percent": [
+      5,
+      2
+    ],
+    "first_worker_before_used_percent": [
+      7,
+      3
+    ],
+    "last_worker_after_used_percent": [
+      11,
+      3
+    ],
+    "credit_balance_unchanged_per_worker": true
+  },
+  "bootstrap_attempts_without_model_call": 1,
+  "primary_model_calls": 9,
+  "repair_model_calls": 0,
+  "status_counts": {
+    "PASS": 7,
+    "FAIL": 2,
+    "PARTIAL": 0,
+    "BLOCKED": 0,
+    "NOT RUN": 0
+  },
+  "cases": [
+    "PS01-T01",
+    "PS01-T02",
+    "PS01-T03",
+    "PS02-T01",
+    "PS02-T02",
+    "PS02-T03",
+    "PS03-T01",
+    "PS03-T02",
+    "PS03-T03"
+  ],
+  "primary_started_utc": "2026-12-04T07:02:35.723+00:00",
+  "primary_ended_utc": "2026-12-04T07:05:27.201+00:00",
+  "worker_elapsed_sum_seconds": 148.642,
+  "first_start_to_last_finish_seconds": 171.478,
+  "worker_usage_sum": {
+    "input_tokens": 132549,
+    "cached_input_tokens": 82560,
+    "output_tokens": 4057
+  },
+  "reasoning_tokens_reported_for_cases": 0,
+  "incremental_spend_usd_workers_and_dependencies": 0,
+  "owner_time": null,
+  "tco": null,
+  "redaction": "event and item type allowlists plus integer usage fields; session IDs, account IDs, paths, non-allowlisted content and stderr omitted from published event copies"
+}

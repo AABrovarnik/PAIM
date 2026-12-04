@@ -1,0 +1,2 @@
+﻿Bootstrap only, exit 1 before thread creation:
+Error loading config.toml: invalid transport in the disabled MCP server entry.

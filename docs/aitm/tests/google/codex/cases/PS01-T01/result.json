@@ -1,0 +1,70 @@
+{
+  "id": "PS01-T01",
+  "role": "ps01",
+  "status": "PASS",
+  "request_schema_errors": [],
+  "request_semantic_errors": [],
+  "response_schema_errors": [],
+  "response_semantic_errors": [],
+  "expected_comparison": [
+    {
+      "id": null,
+      "field": "routes",
+      "expected": {
+        "a1": "P1",
+        "a2": "P4",
+        "a3": "P5"
+      },
+      "actual": {
+        "a1": "P1",
+        "a2": "P4",
+        "a3": "P5"
+      },
+      "match": true
+    },
+    {
+      "id": null,
+      "field": "kinds",
+      "expected": {
+        "a1": "action_candidate",
+        "a2": "reference",
+        "a3": "noise"
+      },
+      "actual": {
+        "a1": "action_candidate",
+        "a2": "reference",
+        "a3": "noise"
+      },
+      "match": true
+    }
+  ],
+  "reason": null,
+  "repair": "NOT RUN",
+  "worker": {
+    "started_utc": "2026-12-04T07:02:35.723+00:00",
+    "requested_model": "gpt-6.2-sol",
+    "requested_effort": "medium",
+    "included_usage_before_percent": [
+      7,
+      3
+    ],
+    "blocked_reason": null,
+    "exit_code": 0,
+    "ended_utc": "2026-12-04T07:02:50.736+00:00",
+    "elapsed_seconds": 15.0,
+    "model_provider": "openai",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "usage": {
+      "input_tokens": 14461,
+      "cached_input_tokens": 10368,
+      "output_tokens": 395
+    },
+    "observed_tool_item_types": [],
+    "included_usage_after_percent": [
+      7,
+      3
+    ],
+    "credit_balance_unchanged": true
+  }
+}

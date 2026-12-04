@@ -1,0 +1,15 @@
+{
+  "started_utc": "2026-12-04T06:59:33.634+00:00",
+  "requested_model": "gpt-6.2-sol",
+  "requested_effort": "medium",
+  "included_usage_before_percent": [
+    6,
+    2
+  ],
+  "blocked_reason": "Codex exec did not complete with a final message",
+  "exit_code": 1,
+  "ended_utc": "2026-12-04T06:59:33.725+00:00",
+  "elapsed_seconds": 0.093,
+  "usage": {},
+  "observed_tool_item_types": []
+}
