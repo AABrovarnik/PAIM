@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "now": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "timezone": {
+          "type": "string",
+          "minLength": 1
+        },
+        "coverage": {
+          "enum": [
+            "complete",
+            "partial",
+            "stale",
+            "unavailable"
+          ]
+        },
+        "policy": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "run_id",
+        "now",
+        "timezone",
+        "coverage",
+        "policy"
+      ]
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "candidate_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "task_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "anchor_type": {
+            "enum": [
+              "due",
+              "check",
+              "review"
+            ]
+          },
+          "anchor_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "scheduled_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "eligibility": {
+            "enum": [
+              "eligible",
+              "quiet",
+              "deferred",
+              "unknown"
+            ]
+          },
+          "delivery_state": {
+            "enum": [
+              "pending",
+              "delivered",
+              "suppressed",
+              "uncertain"
+            ]
+          },
+          "critical": {
+            "type": "boolean"
+          },
+          "channel": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "candidate_id",
+          "task_id",
+          "title",
+          "anchor_type",
+          "anchor_at",
+          "scheduled_at",
+          "eligibility",
+          "delivery_state",
+          "critical",
+          "channel"
+        ]
+      },
+      "maxItems": 100
+    }
+  },
+  "required": [
+    "context",
+    "candidates"
+  ]
+}

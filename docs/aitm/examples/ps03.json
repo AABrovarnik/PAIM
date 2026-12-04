@@ -1,0 +1,42 @@
+{
+  "fixture_status": "authored_example_not_executed",
+  "request": {
+    "context": {
+      "run_id": "demo-01",
+      "now": "2026-12-04T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Разрешён анализ синтетического набора; внешние действия запрещены."
+    },
+    "candidates": [
+      {
+        "candidate_id": "n1",
+        "task_id": "t1",
+        "title": "Согласовать смету",
+        "anchor_type": "due",
+        "anchor_at": "2026-12-04T10:00:00+03:00",
+        "scheduled_at": "2026-12-04T09:00:00+03:00",
+        "eligibility": "eligible",
+        "delivery_state": "pending",
+        "critical": false,
+        "channel": "owner_private"
+      }
+    ]
+  },
+  "expected_response": {
+    "run_id": "demo-01",
+    "status": "ok",
+    "items": [
+      {
+        "candidate_id": "n1",
+        "decision": "notify",
+        "text": "Согласовать смету: срок сегодня в 10:00.",
+        "rationale": "Планировщик подтвердил наступление напоминания, доставка ожидается."
+      }
+    ],
+    "digest": [
+      "Согласование сметы — срок 10:00."
+    ],
+    "limitations": []
+  }
+}
