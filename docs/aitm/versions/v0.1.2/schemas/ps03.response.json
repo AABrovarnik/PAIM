@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["run_id", "registry_version", "status", "limitation_codes", "items", "digest_ids"],
+  "properties": {
+    "run_id": {"type": "string", "minLength": 1},
+    "registry_version": {"const": "0.1.2"},
+    "status": {"enum": ["ok", "partial"]},
+    "limitation_codes": {
+      "type": "array", "maxItems": 1,
+      "items": {"enum": ["coverage_partial", "coverage_stale", "coverage_unavailable"]}
+    },
+    "digest_ids": {
+      "type": "array", "uniqueItems": true, "maxItems": 3,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "items": {
+      "type": "array", "maxItems": 100,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["candidate_id", "decision", "critical", "reason_code", "template_id", "parameters"],
+        "properties": {
+          "candidate_id": {"type": "string", "minLength": 1},
+          "decision": {"enum": ["notify", "review", "defer", "suppress"]},
+          "critical": {"type": "boolean"},
+          "reason_code": {
+            "enum": ["ready", "restricted", "uncertain", "delivered", "suppressed", "freshness_stale",
+                     "freshness_unknown", "eligibility_unknown", "quiet", "deferred", "future"]
+          },
+          "template_id": {
+            "enum": [null, "due", "due_elapsed", "check", "await_response", "measurement_check",
+                     "status_check", "payment_check", "review", "alert"]
+          },
+          "parameters": {
+            "type": "object", "additionalProperties": false,
+            "properties": {
+              "due_at": {"type": "string", "format": "date-time"},
+              "timezone": {"type": "string", "minLength": 1}
+            },
+            "dependentRequired": {"due_at": ["timezone"], "timezone": ["due_at"]}
+          }
+        }
+      }
+    }
+  }
+}

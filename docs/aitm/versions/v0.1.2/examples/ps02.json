@@ -1,0 +1,50 @@
+{
+  "request": {
+    "context": {
+      "run_id": "example-extraction",
+      "now": "2026-11-25T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Synthetic example; analysis only.",
+      "ttl_seconds": 86400
+    },
+    "messages": [
+      {
+        "id": "x1",
+        "source_id": "sx1",
+        "provider": "gmail",
+        "account_ref": "example-a",
+        "observed_at": "2026-11-25T09:00:00+03:00",
+        "freshness_status": "fresh",
+        "authorization_status": "authorized",
+        "received_at": "2026-11-25T09:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "subject": "Насос",
+        "body": "Сверьте серийный номер насоса.",
+        "truncated": false
+      }
+    ]
+  },
+  "response": {
+    "run_id": "example-extraction",
+    "status": "ok",
+    "limitations": [],
+    "actions": [
+      {
+        "message_id": "x1",
+        "source_id": "sx1",
+        "evidence": "Сверьте серийный номер насоса.",
+        "title": "Сверить серийный номер насоса",
+        "kind": "task",
+        "assignee": null,
+        "commitment": "requested",
+        "due_date": null,
+        "due_at": null,
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "question": null
+      }
+    ]
+  }
+}

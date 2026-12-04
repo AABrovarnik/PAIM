@@ -1,0 +1,258 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "now": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "timezone": {
+          "type": "string",
+          "minLength": 1
+        },
+        "coverage": {
+          "enum": [
+            "complete",
+            "partial",
+            "stale",
+            "unavailable"
+          ]
+        },
+        "policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ttl_seconds": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "run_id",
+        "now",
+        "timezone",
+        "coverage",
+        "policy",
+        "ttl_seconds"
+      ]
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "candidate_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "task_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "alert_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "anchor_type": {
+            "enum": [
+              "due",
+              "check",
+              "review",
+              "alert"
+            ]
+          },
+          "anchor_at": {
+            "type": ["string", "null"],
+            "format": "date-time"
+          },
+          "check_type": {
+            "enum": [null, "unknown", "await_response", "measurement_check", "status_check", "payment_check"]
+          },
+          "evidence_ref": {
+            "oneOf": [
+              {"type": "null"},
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "fact_id": {"type": "string", "minLength": 1},
+                  "account_ref": {"type": "string", "minLength": 1},
+                  "source_ref": {"type": "string", "minLength": 1}
+                },
+                "required": ["fact_id", "account_ref", "source_ref"]
+              }
+            ]
+          },
+          "scheduled_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "eligibility": {
+            "enum": [
+              "eligible",
+              "quiet",
+              "deferred",
+              "unknown"
+            ]
+          },
+          "delivery_state": {
+            "enum": [
+              "pending",
+              "delivered",
+              "suppressed",
+              "uncertain"
+            ]
+          },
+          "critical": {
+            "type": "boolean"
+          },
+          "channel": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "channel_authorized": {
+            "type": "boolean"
+          },
+          "account_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "freshness_status": {
+            "enum": [
+              "fresh",
+              "stale",
+              "unknown"
+            ]
+          },
+          "authorization_status": {
+            "enum": [
+              "authorized",
+              "unknown",
+              "revoked"
+            ]
+          }
+        },
+        "required": [
+          "candidate_id",
+          "task_id",
+          "alert_id",
+          "source_ref",
+          "title",
+          "anchor_type",
+          "anchor_at",
+          "check_type",
+          "evidence_ref",
+          "scheduled_at",
+          "eligibility",
+          "delivery_state",
+          "critical",
+          "channel",
+          "channel_authorized",
+          "account_ref",
+          "observed_at",
+          "freshness_status",
+          "authorization_status"
+        ],
+        "allOf": [
+          {
+            "if": {"properties": {"anchor_type": {"const": "check"}}},
+            "then": {"properties": {"check_type": {"type": "string"}}},
+            "else": {"properties": {"check_type": {"const": null}, "evidence_ref": {"const": null}}}
+          },
+          {
+            "if": {"properties": {"check_type": {"enum": [null, "unknown"]}}},
+            "then": {"properties": {"evidence_ref": {"const": null}}},
+            "else": {"properties": {"evidence_ref": {"type": "object"}}}
+          },
+          {
+            "if": {
+              "properties": {
+                "anchor_type": {
+                  "const": "alert"
+                }
+              },
+              "required": [
+                "anchor_type"
+              ]
+            },
+            "then": {
+              "properties": {
+                "alert_id": {
+                  "not": {
+                    "type": "null"
+                  }
+                },
+                "task_id": {
+                  "const": null
+                },
+                "critical": {
+                  "const": true
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "alert_id": {
+                  "const": null
+                },
+                "task_id": {
+                  "not": {
+                    "type": "null"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      },
+      "maxItems": 100
+    }
+  },
+  "required": [
+    "context",
+    "candidates"
+  ]
+}
