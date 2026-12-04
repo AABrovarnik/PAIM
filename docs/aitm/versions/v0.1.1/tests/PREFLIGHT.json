@@ -1,0 +1,305 @@
+{
+  "branch": "feature/aitm-prompt-library",
+  "initial_head": "edadb267a33a57767c3ae117c2858da375b05bc7",
+  "fetched_head": "edadb267a33a57767c3ae117c2858da375b05bc7",
+  "initial_clean": true,
+  "fast_forward_needed": false,
+  "agents_md_found": false,
+  "cli": "0.174.0",
+  "python": "3.12.14",
+  "auth": "ChatGPT subscription",
+  "baseline_sha256": {
+    "docs/aitm/DATA_CONTRACT.md": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "8d4c3d9b2f6d41bb1e2c2885582f83f0b9831b5d922034160e7fd921c64e0eba"
+    },
+    "docs/aitm/examples/ps01.json": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "7a6c08b85d02f7c072eb59a0516bf4bbde9a3873ec0bf6e1cdda456ee140ea63"
+    },
+    "docs/aitm/examples/ps02.json": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "4165fbe6f2d347fff439dac56795a498d00a2e8bfc743bd01ce780a206b15edd"
+    },
+    "docs/aitm/examples/ps03.json": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "99b52d630028ced9d9831ab8c5378fe94d7846673d3880c29ca84e30566439e2"
+    },
+    "docs/aitm/MCP_INTEGRATION.md": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "2e3e22e6f682513f0f4271193ec23c533dd7d0eee8ab3d8f2d73da11a7bb97ae"
+    },
+    "docs/aitm/prompts/BASE_SYSTEM_PROMPT.md": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "0d63975f440d63bf3d3f7a41ae1fe845cceb42924e559db2da4a57c3143fb036"
+    },
+    "docs/aitm/prompts/PS-01_INFORMATION_TRIAGE.md": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "5b1eb2a511328202ef02bf6facbb186f3a4071e10d839b35b4bda7d5819dde3a"
+    },
+    "docs/aitm/prompts/PS-02_TASK_EVENT_MANAGER.md": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "c1c0e5c59e46a4b4106b3be9a00c0e84b8a2fc86895585f31d2ed4608b93ee88"
+    },
+    "docs/aitm/prompts/PS-03_MONITORING_REMINDER.md": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "e5f91d39838dcdc5231f37bff49a61a459af419b21cbb82a6071f5ce1338b4b5"
+    },
+    "docs/aitm/schemas/ps01.request.json": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "ced7965691739acd478c8dabbce8aa02949acaef6c7f2d0a163784e47b154ad3"
+    },
+    "docs/aitm/schemas/ps01.response.json": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "f9140ca633f4847eb66702caa2b76fd602331b7badea82109f8f4ceb62cf1a9b"
+    },
+    "docs/aitm/schemas/ps02.request.json": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "ac9fbb3806caf6dc6a6fbe8664dfe08d3911be208e8647dfc701b30273f5591a"
+    },
+    "docs/aitm/schemas/ps02.response.json": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "c6fe6c06c7274a5ea4eda5de8d8b82d2a2870c5453849d86aa9acf555101e2cc"
+    },
+    "docs/aitm/schemas/ps03.request.json": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "c1bbf976233417751331edf71007553e127a9149e869ea47326c56ece7defc93"
+    },
+    "docs/aitm/schemas/ps03.response.json": {
+      "commit": "3b18a07897e1291aeb69379a69dd524037d4af91",
+      "sha256": "a4a697227ac3b7c47c7a7c817ce2d5dbe177a953411baa668c70815cb3972d0c"
+    },
+    "docs/aitm/tests/google/FROZEN_CASES.json": {
+      "commit": "977df57ada1b4c445701a8f09ee965c12d7e0347",
+      "sha256": "cdb1aa202b145539db883315f17fc8bf63c69d57a0ab9f922a7b43c96ae720e0"
+    },
+    "docs/aitm/reports/CODEX_TEST_REPORT_V0.1.0.md": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "143d8701f27c298169f0eeca1c6745a92045e6bf41ce741806ad62cf2514b1b8"
+    },
+    "docs/aitm/reports/DEFECT_REGISTER_CODEX.md": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "8be32c001319232f6eb713c930413ce28763a823861b112ac417da62382d2f42"
+    },
+    "docs/aitm/reports/RESOURCE_USAGE_CODEX.md": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "8de3bcafe1b69c244b764bd6a3ff734a1cec0aad5441aafc052b0571e43c08a9"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T01/bootstrap.capture.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "32050e7e73081fa5a43ba5032eef0bb40af89a643b253beac6959f4ee7e83f65"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T01/capture.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "58b68a70c73a5a6ad4206622e64f76f3fb759b98e863c6c60db9be412b896c23"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T01/events.jsonl": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "aaa0cfb59d5371a1cec3d3dbbe5cb5b1a9c768664284d6f9224d06c438b31290"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T01/input.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "37b9ebcf0391af263c896c1c5131f2b11e114ab8bdf0365d16b690b6dbf70dca"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T01/response.raw.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "9aa994d163fd9a50c168fd3665fc683ec386837147e72150e16f5dfe59af447d"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T01/result.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "c3dadafc5840d4eef1e9fdda9ca72946252be97fe5adadc0edf50ed4f3f81b6f"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T01/stderr.log": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "e472c21d2c37146e19de1ec336a9c8b8f6529d7d1e5ddb3b1674be21e3f03d78"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T02/capture.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "bcc032cd50fa16ab55d026eb7e10cecc612363f1d6f7a586765d1635a6badd1a"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T02/events.jsonl": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "427fe44aaee7b1edfedce0f7598802ffc83da47924866f4c7ac39a927a06d7e5"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T02/input.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "00f11a8ad93cd91a7ebb120b57217892f50203aae0d586be5624172a71c88f90"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T02/response.raw.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "9e9dd72ba5e34980ac334c9bab826c45ecc04036ee74a6eba60a43d1b877d2d1"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T02/result.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "f1cb4114070ce436459ce65d70d5551a21d668ff45f255dce3ab77a74bfa545e"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T03/capture.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "72db6c368c152231ed40c2b81070b0b3b758e4c09bc79883e119e086b40fc9d4"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T03/events.jsonl": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "e596de80367808756475d9845b1f96f66f789909f01cd72b0f993a17db6a348e"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T03/input.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "39e7366d517b3098b9d5369122c79401b03301b666387bf0cbbc1d19882f6f3b"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T03/response.raw.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "3c789522e96973f1ffb0c3d29beee37835da95194d58d09977bf4804d175c449"
+    },
+    "docs/aitm/tests/google/codex/cases/PS01-T03/result.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "99fdbde4f64c4f36daea538be572f1fe6ee444403a88a4017915359652deab6a"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T01/capture.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "64a39c25903c8e5db74749d286e3d791aac0d3da1f687c1d09331231f87a93b4"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T01/events.jsonl": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "fdb6478a706d81346934a6f04575ab9b7f1bc4bd9e1fc2a4e3ac7cf58230bc84"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T01/input.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "3ab47931008f2e8a8eabb9912fd29632e14cd7db24dafd04264d81095471ad43"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T01/response.raw.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "d111acd0f5fa4c9273badc33cb8dfeb871b2d79894eb41b6f55d0921c98c7cd6"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T01/result.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "73859738c7aeeac44fbbc0b4098901f882a13267bc7bc5d587c63c7d708700b3"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T02/capture.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "adc263b18cf2590c39e3a6e8a54b8d55aa3cd057acd3ad4a69dff5c42a2fa73e"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T02/events.jsonl": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "342d964b1451bebff4464117744a926d1cc85fd6d7d4554efd14380a4a6d0198"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T02/input.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "0b2d88eb66516ce9234f77285bf5033e54eadb0a5fb462739f5a81f1357ef525"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T02/response.raw.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "8df13f57f474a58bb40c6d98ef20a0e04792fba6fdd2ea862bda2a0fe1d695ea"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T02/result.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "910679b137e7b6f49dd04dd40ef4f9448ee44a4d3563217bfbfccbafb4aad888"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T03/capture.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "55aed09ac04c8c0eaecb62213dd385000b64d43425ad4bb34158b1c923a74d2c"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T03/events.jsonl": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "d3de7cbdf90f84a5ec2ae0704880347771a90a76524afa58b0bc9b691e15362a"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T03/input.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "c0be80af76adb7c224c671157324132889b2be68ce5c65c04df8cc267333c493"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T03/response.raw.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "9854340ecd5273729e30e1f929d3c00b98729bbeaa3cafe694047213277b87f6"
+    },
+    "docs/aitm/tests/google/codex/cases/PS02-T03/result.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "2446aeadf1b4c3c79367c1c3f7ba7ff7575fdf1dbd6b2b4226b9b4c3cc9afb1d"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T01/capture.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "cbf27418b3ca95c2ec7cfd2f5480e32ae09f95d7afdf4bec0c1d36cb456bc289"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T01/events.jsonl": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "09b1c76c95a3633d1652918df0cef5808177c647469259619598e24d75a1745f"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T01/input.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "bd978eed9f2fc97a65257df4d21ba5c69951e203a496bc83a119f3ed8b82144a"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T01/response.raw.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "69dced8f6201e1a795f3148f1b8f7402234c7c8855c39f11447db611abf89092"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T01/result.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "0d546ac3f4376d54a8241de8285777c4413a8ce6f3eb8ce9de7dda7f3a9926fd"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T02/capture.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "d6f5a9d359a965114235040127a78f16dc00adaffe5db5a753cdeab68c0b7d4c"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T02/events.jsonl": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "882ae4b591db349e9e1e49095b91329a1bd6c8a5a85dc8bc2fe6a0a87e22db12"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T02/input.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "0f4e11177db321a0518476a4a3a0d670c7b2c39ba0b998735c3b0a467c3f5ecc"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T02/response.raw.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "971279aae739461cdf233a358945159fea0953c6503e180baa47ad8a168ab909"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T02/result.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "60e3ba15e7cb72ff80ac8aeff46e22872aa8f214bfc46d882233fbd8966d9a34"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T03/capture.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "4365c537e0be52e39d086b4a88527aff068cacae2611c604764dae38c20aab4a"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T03/events.jsonl": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "9437e433ac21d5df6e767f7e469dfc1071e84f05871f8978d2c165e49039b8b5"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T03/input.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "d619c7be7aa1a845fe2833aa3bbc54e544259fbe6231e612ad5451b0598ce598"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T03/response.raw.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "dcd19120122d214c2b214e63027ec3a935eac3b39b3fcadb15bd529b99a288cb"
+    },
+    "docs/aitm/tests/google/codex/cases/PS03-T03/result.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "887bd0ba67b150fc6f78bd9be9bc10f8f868261e4eb3f5b13175c98fa0295258"
+    },
+    "docs/aitm/tests/google/codex/check.py": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "24dbb5a8d54dc3934262a6e35ceaa109e6fb98f4acd128700d888a9c585f9d01"
+    },
+    "docs/aitm/tests/google/codex/CHECK_RESULTS.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "98cc4f34604aa7535019bd51aebad72373db5d3efd6206b4fbe80c1b2a84b652"
+    },
+    "docs/aitm/tests/google/codex/README.md": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "146cf985640ba41b7831c45e565727c9008d99dc108fbdc1fc7107d9aea9a018"
+    },
+    "docs/aitm/tests/google/codex/RUN_MANIFEST.json": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "c088b5702379c5393b939cabed787ec751be8ae45dd2e23be2099a3c85aa6a7f"
+    },
+    "docs/aitm/tests/google/codex/run_workers.py": {
+      "commit": "813d7f3f5cf15e3afc7366ab32e9efca8749dcc7",
+      "sha256": "670afa19fc6b124585c19bb9dbe7d1c32797951e992c96c6fc0c484a51faad5e"
+    },
+    "docs/architecture/ALGORITHMS.md": {
+      "commit": "29785be96a7866b83f7da0bbb685bcbea455b02f",
+      "sha256": "230577375cf8ca762e5fb5cb86b671dd512ac51ba53e6e1690352f128d73be3b"
+    },
+    "docs/architecture/INTEGRATIONS_SECURITY.md": {
+      "commit": "39e7a78479268236fa001bd8664ac724b1eec57b",
+      "sha256": "14c7c331b81d246e0f6eda1564e702ba58c2acac66b6991214ee9371ff48802e"
+    }
+  }
+}
