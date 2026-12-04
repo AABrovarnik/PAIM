@@ -1,0 +1,47 @@
+{
+  "request": {
+    "context": {
+      "run_id": "example-reminder",
+      "now": "2026-11-25T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Synthetic example; analysis only.",
+      "ttl_seconds": 86400
+    },
+    "candidates": [
+      {
+        "candidate_id": "rem-1",
+        "source_ref": "local-x",
+        "task_id": "x",
+        "alert_id": null,
+        "title": "Проверка поступления ведомости",
+        "anchor_type": "check",
+        "anchor_at": "2026-11-25T09:00:00+03:00",
+        "scheduled_at": "2026-11-25T09:00:00+03:00",
+        "eligibility": "eligible",
+        "delivery_state": "pending",
+        "critical": false,
+        "channel": "owner_private",
+        "channel_authorized": true,
+        "account_ref": "example-a",
+        "observed_at": "2026-11-25T09:00:00+03:00",
+        "freshness_status": "fresh",
+        "authorization_status": "authorized"
+      }
+    ]
+  },
+  "response": {
+    "run_id": "example-reminder",
+    "status": "ok",
+    "limitations": [],
+    "items": [
+      {
+        "candidate_id": "rem-1",
+        "decision": "notify",
+        "text": "Проверьте, поступила ли ведомость.",
+        "rationale": "Наступило время проверки ожидания."
+      }
+    ],
+    "digest": []
+  }
+}

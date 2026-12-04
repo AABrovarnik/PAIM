@@ -1,0 +1,46 @@
+{
+  "request": {
+    "context": {
+      "run_id": "example-triage",
+      "now": "2026-11-25T09:00:00+03:00",
+      "timezone": "Europe/Moscow",
+      "coverage": "complete",
+      "policy": "Synthetic example; analysis only.",
+      "ttl_seconds": 86400
+    },
+    "messages": [
+      {
+        "id": "x1",
+        "source_id": "sx1",
+        "provider": "gmail",
+        "account_ref": "example-a",
+        "observed_at": "2026-11-25T09:00:00+03:00",
+        "freshness_status": "fresh",
+        "authorization_status": "authorized",
+        "received_at": "2026-11-25T09:00:00+03:00",
+        "source_timezone": "Europe/Moscow",
+        "subject": "Локальный сигнал",
+        "body": "Сработал датчик дыма в подсобном помещении.",
+        "truncated": false
+      }
+    ]
+  },
+  "response": {
+    "run_id": "example-triage",
+    "status": "ok",
+    "limitations": [],
+    "items": [
+      {
+        "message_id": "x1",
+        "source_id": "sx1",
+        "kind": "reference",
+        "route": "P0",
+        "summary": "Сработал датчик дыма в подсобном помещении.",
+        "evidence": "Сработал датчик дыма в подсобном помещении.",
+        "rationale": "Получена аварийная сигнализация.",
+        "review": true,
+        "question": null
+      }
+    ]
+  }
+}
