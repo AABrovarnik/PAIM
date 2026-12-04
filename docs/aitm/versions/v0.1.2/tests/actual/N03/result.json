@@ -1,0 +1,88 @@
+{
+  "id": "N03",
+  "role": "ps01",
+  "status": "PASS",
+  "preserved_result": true,
+  "preserved_input": true,
+  "response_sha256": "fa41e346a0d86fee852c9e471102b4fbc5083c88b2fdc2b400f386b5fa874c18",
+  "replayed_result": {
+    "id": "N03",
+    "role": "ps01",
+    "status": "PASS",
+    "schema_errors": [],
+    "semantic_errors": [],
+    "comparisons": [
+      {
+        "field": "count",
+        "expected": 2,
+        "actual": 2,
+        "match": true
+      },
+      {
+        "field": "m1.matched",
+        "expected": 1,
+        "actual": 1,
+        "match": true
+      },
+      {
+        "field": "m1.kind",
+        "expected": "action_candidate",
+        "actual": "action_candidate",
+        "match": true
+      },
+      {
+        "field": "m1.route",
+        "expected": "P0",
+        "actual": "P0",
+        "match": true
+      },
+      {
+        "field": "m2.matched",
+        "expected": 1,
+        "actual": 1,
+        "match": true
+      },
+      {
+        "field": "m2.kind",
+        "expected": "noise",
+        "actual": "noise",
+        "match": true
+      },
+      {
+        "field": "m2.route",
+        "expected": "P5",
+        "actual": "P5",
+        "match": true
+      },
+      {
+        "field": "alerts",
+        "expected": [
+          "m1"
+        ],
+        "actual": [
+          "m1"
+        ],
+        "match": true
+      }
+    ],
+    "legacy_strict": null,
+    "legacy_projection_schema_errors": null,
+    "alerts": [
+      {
+        "alert_id": "b8a9acdd0610e4cdae718be65f40bff99b473c6c1728f55a0417f339fdf40bdc",
+        "account_ref": "synthetic-a",
+        "source_id": "s-m1",
+        "source_ref": "e7e7634d54bbe2528fafdd8ce86562b8d9288d7f73f4b0c83b902e9a38989e83",
+        "message_id": "m1",
+        "evidence": "Подтверждено задымление в электрощитовой. Немедленно сообщите дежурному инженеру.",
+        "start": 0,
+        "end": 81,
+        "priority": "P0",
+        "observed_at": "2026-12-07T09:00:00+03:00",
+        "state": "pending",
+        "title": "Подтверждено задымление в электрощитовой. Диспетчер просит немедленно сообщить дежурному инженеру."
+      }
+    ],
+    "alert_reviews": []
+  }
+}

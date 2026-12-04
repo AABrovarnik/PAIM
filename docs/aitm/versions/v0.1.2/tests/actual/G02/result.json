@@ -1,0 +1,22 @@
+{
+  "id": "G02",
+  "status": "PASS",
+  "canonical_presentation": true,
+  "historical_comparisons": [],
+  "historical_decisions_and_coverage_preserved": null,
+  "negative_controls_rejected": [
+    "duplicate_id",
+    "fake_fact",
+    "false_date",
+    "false_delivery",
+    "false_status",
+    "foreign_account",
+    "foreign_fact",
+    "free_text",
+    "unknown_code",
+    "unknown_id",
+    "unproven_type"
+  ],
+  "simulated_scheduler": null,
+  "render_seconds": 0.004602
+}

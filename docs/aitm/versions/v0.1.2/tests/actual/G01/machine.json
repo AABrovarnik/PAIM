@@ -1,0 +1,53 @@
+{
+  "run_id": "G01",
+  "registry_version": "0.1.2",
+  "status": "ok",
+  "limitation_codes": [],
+  "items": [
+    {
+      "candidate_id": "reply",
+      "decision": "notify",
+      "reason_code": "ready",
+      "template_id": "await_response",
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "readings",
+      "decision": "notify",
+      "reason_code": "ready",
+      "template_id": "measurement_check",
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "status",
+      "decision": "notify",
+      "reason_code": "ready",
+      "template_id": "status_check",
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "payment",
+      "decision": "notify",
+      "reason_code": "ready",
+      "template_id": "payment_check",
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "generic",
+      "decision": "notify",
+      "reason_code": "ready",
+      "template_id": "check",
+      "parameters": {},
+      "critical": false
+    }
+  ],
+  "digest_ids": [
+    "reply",
+    "readings",
+    "status"
+  ]
+}

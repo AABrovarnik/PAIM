@@ -1,0 +1,27 @@
+{
+  "id": "G03",
+  "status": "PASS",
+  "canonical_presentation": true,
+  "historical_comparisons": [],
+  "historical_decisions_and_coverage_preserved": null,
+  "negative_controls_rejected": null,
+  "simulated_scheduler": {
+    "quiet_enqueue": 0,
+    "due_enqueue": 3,
+    "repeat_enqueue": 0,
+    "bodies": [
+      "Срок.",
+      "Контрольная проверка.",
+      "Обзор."
+    ],
+    "recovered": 1,
+    "states": [
+      "delivered",
+      "queued",
+      "uncertain"
+    ],
+    "coverage": "partial",
+    "model_calls": 0
+  },
+  "render_seconds": 0.007859
+}

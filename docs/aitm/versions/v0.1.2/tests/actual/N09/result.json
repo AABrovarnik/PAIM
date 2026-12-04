@@ -1,0 +1,53 @@
+{
+  "id": "N09",
+  "status": "PASS",
+  "canonical_presentation": true,
+  "historical_comparisons": [
+    {
+      "field": "count",
+      "expected": 3,
+      "actual": 3,
+      "match": true
+    },
+    {
+      "field": "r1.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "r1.decision",
+      "expected": "notify",
+      "actual": "notify",
+      "match": true
+    },
+    {
+      "field": "r2.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "r2.decision",
+      "expected": "review",
+      "actual": "review",
+      "match": true
+    },
+    {
+      "field": "r3.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "r3.decision",
+      "expected": "suppress",
+      "actual": "suppress",
+      "match": true
+    }
+  ],
+  "historical_decisions_and_coverage_preserved": true,
+  "negative_controls_rejected": null,
+  "simulated_scheduler": null,
+  "render_seconds": 0.004672
+}

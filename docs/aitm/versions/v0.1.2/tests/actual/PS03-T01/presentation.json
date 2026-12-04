@@ -1,0 +1,25 @@
+{
+  "run_id": "PS03-T01",
+  "status": "ok",
+  "items": [
+    {
+      "candidate_id": "g1",
+      "decision": "notify",
+      "critical": true,
+      "text": "Срок: «Подписать договор». 2026-12-07T10:00:00+03:00 (Europe/Moscow).",
+      "rationale": "Время напоминания наступило."
+    },
+    {
+      "candidate_id": "g2",
+      "decision": "notify",
+      "critical": false,
+      "text": "Срок прошёл: «Оплатить счёт». 2026-12-06T18:00:00+03:00 (Europe/Moscow).",
+      "rationale": "Время напоминания наступило."
+    }
+  ],
+  "digest": [
+    "Срок: «Подписать договор». 2026-12-07T10:00:00+03:00 (Europe/Moscow).",
+    "Срок прошёл: «Оплатить счёт». 2026-12-06T18:00:00+03:00 (Europe/Moscow)."
+  ],
+  "limitations": []
+}

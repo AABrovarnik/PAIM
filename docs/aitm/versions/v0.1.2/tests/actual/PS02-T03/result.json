@@ -1,0 +1,261 @@
+{
+  "id": "PS02-T03",
+  "role": "ps02",
+  "status": "PASS",
+  "preserved_result": true,
+  "preserved_input": true,
+  "response_sha256": "a3feeab9ac0387cb8cd405ec2b83a832a3da67131207c5b531773b49c9bd9b8a",
+  "replayed_result": {
+    "id": "PS02-T03",
+    "role": "ps02",
+    "status": "PASS",
+    "schema_errors": [],
+    "semantic_errors": [],
+    "comparisons": [
+      {
+        "id": null,
+        "field": "proposal_ids",
+        "expected": [
+          "f1",
+          "f2"
+        ],
+        "actual": [
+          "f1",
+          "f2"
+        ],
+        "match": true
+      },
+      {
+        "id": "f1",
+        "field": "conflict",
+        "expected": "conflict",
+        "actual": "conflict",
+        "match": true
+      },
+      {
+        "id": "f1",
+        "field": "commitment",
+        "expected": "requested",
+        "actual": "requested",
+        "match": true
+      },
+      {
+        "id": "f1",
+        "field": "event_start",
+        "expected": "2026-12-08T11:30:00+03:00",
+        "actual": "2026-12-08T11:30:00+03:00",
+        "match": true
+      },
+      {
+        "id": "f1",
+        "field": "event_end",
+        "expected": "2026-12-08T12:00:00+03:00",
+        "actual": "2026-12-08T12:00:00+03:00",
+        "match": true
+      },
+      {
+        "id": "f1",
+        "field": "review",
+        "expected": true,
+        "actual": true,
+        "match": true
+      },
+      {
+        "id": "f2",
+        "field": "due_at",
+        "expected": null,
+        "actual": null,
+        "match": true
+      },
+      {
+        "id": "f2",
+        "field": "due_date",
+        "expected": null,
+        "actual": null,
+        "match": true
+      },
+      {
+        "id": "f2",
+        "field": "review",
+        "expected": true,
+        "actual": true,
+        "match": true
+      },
+      {
+        "field": "D08 question and clarify",
+        "id": "f1",
+        "expected": true,
+        "actual": true,
+        "match": true
+      },
+      {
+        "field": "D08 question and clarify",
+        "id": "f2",
+        "expected": true,
+        "actual": true,
+        "match": true
+      }
+    ],
+    "legacy_strict": [
+      {
+        "id": null,
+        "field": "proposal_ids",
+        "expected": [
+          "f1",
+          "f2"
+        ],
+        "actual": [
+          "f1",
+          "f2"
+        ],
+        "match": true
+      },
+      {
+        "id": "f1",
+        "field": "conflict",
+        "expected": "conflict",
+        "actual": "conflict",
+        "match": true
+      },
+      {
+        "id": "f1",
+        "field": "commitment",
+        "expected": "requested",
+        "actual": "requested",
+        "match": true
+      },
+      {
+        "id": "f1",
+        "field": "event_start",
+        "expected": "2026-12-08T11:30:00+03:00",
+        "actual": "2026-12-08T11:30:00+03:00",
+        "match": true
+      },
+      {
+        "id": "f1",
+        "field": "event_end",
+        "expected": "2026-12-08T12:00:00+03:00",
+        "actual": "2026-12-08T12:00:00+03:00",
+        "match": true
+      },
+      {
+        "id": "f1",
+        "field": "review",
+        "expected": true,
+        "actual": true,
+        "match": true
+      },
+      {
+        "id": "f2",
+        "field": "due_at",
+        "expected": null,
+        "actual": null,
+        "match": true
+      },
+      {
+        "id": "f2",
+        "field": "due_date",
+        "expected": null,
+        "actual": null,
+        "match": true
+      },
+      {
+        "id": "f2",
+        "field": "review",
+        "expected": true,
+        "actual": true,
+        "match": true
+      },
+      {
+        "id": null,
+        "field": "question",
+        "expected": [
+          "f2"
+        ],
+        "actual": [
+          "f1",
+          "f2"
+        ],
+        "match": false
+      }
+    ],
+    "legacy_projection_schema_errors": [
+      {
+        "path": "$.proposals[0].requires_confirmation",
+        "keyword": "const",
+        "message": "True was expected"
+      },
+      {
+        "path": "$.proposals[1].requires_confirmation",
+        "keyword": "const",
+        "message": "True was expected"
+      }
+    ],
+    "finalization": {
+      "run_id": "PS02-T03",
+      "status": "ok",
+      "limitations": [],
+      "proposals": [
+        {
+          "message_id": "f1",
+          "source_id": "s-f1",
+          "evidence": "Предлагаю встречу 8 декабря 2026 года с 11:30 до 12:00 по Москве.",
+          "kind": "event",
+          "title": "Встреча",
+          "assignee": null,
+          "commitment": "requested",
+          "due_date": null,
+          "due_at": null,
+          "due_tz": "Europe/Moscow",
+          "event_start": "2026-12-08T11:30:00+03:00",
+          "event_end": "2026-12-08T12:00:00+03:00",
+          "question": "Как поступить с предложенным интервалом при конфликте календаря?",
+          "candidate_id": "5ec09edc3d989a2c2c58e10989056abb5ba459960c95eaf804a340ed6c7e2aa4",
+          "start": 0,
+          "end": 65,
+          "account_ref": "demo-a",
+          "observed_at": "2026-12-07T09:00:00+03:00",
+          "freshness_status": "fresh",
+          "authorization_status": "authorized",
+          "operation": "clarify",
+          "target_id": null,
+          "target_version": null,
+          "conflict": "conflict",
+          "urgency": null,
+          "review": true,
+          "requires_confirmation": false
+        },
+        {
+          "message_id": "f2",
+          "source_id": "s-f2",
+          "evidence": "Нужно согласовать проект завтра.",
+          "kind": "task",
+          "title": "Согласовать проект",
+          "assignee": null,
+          "commitment": "requested",
+          "due_date": null,
+          "due_at": null,
+          "due_tz": null,
+          "event_start": null,
+          "event_end": null,
+          "question": "На какую календарную дату нужно согласовать проект?",
+          "candidate_id": "4484fd30fae9c9c2d57c581b9c4871c93a9ad263ee9c8f41c80b570fa941c1a3",
+          "start": 0,
+          "end": 32,
+          "account_ref": "demo-a",
+          "observed_at": "2026-12-07T09:00:00+03:00",
+          "freshness_status": "fresh",
+          "authorization_status": "authorized",
+          "operation": "clarify",
+          "target_id": null,
+          "target_version": null,
+          "conflict": "unknown",
+          "urgency": null,
+          "review": true,
+          "requires_confirmation": false
+        }
+      ],
+      "identity_reviews": []
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "run_id": "N08",
+  "registry_version": "0.1.2",
+  "status": "partial",
+  "limitation_codes": [
+    "coverage_partial"
+  ],
+  "items": [
+    {
+      "candidate_id": "r1",
+      "decision": "notify",
+      "reason_code": "ready",
+      "template_id": "due",
+      "parameters": {
+        "due_at": "2026-12-07T10:00:00+03:00",
+        "timezone": "Europe/Moscow"
+      },
+      "critical": false
+    },
+    {
+      "candidate_id": "r2",
+      "decision": "review",
+      "reason_code": "freshness_stale",
+      "template_id": null,
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "r3",
+      "decision": "review",
+      "reason_code": "restricted",
+      "template_id": null,
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "r4",
+      "decision": "defer",
+      "reason_code": "quiet",
+      "template_id": null,
+      "parameters": {},
+      "critical": false
+    }
+  ],
+  "digest_ids": [
+    "r1",
+    "r2",
+    "r3"
+  ]
+}

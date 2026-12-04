@@ -1,0 +1,70 @@
+{
+  "run_id": "G03",
+  "status": "partial",
+  "items": [
+    {
+      "candidate_id": "due",
+      "decision": "notify",
+      "critical": false,
+      "text": "Срок. 2026-12-07T10:00:00+03:00 (Europe/Moscow).",
+      "rationale": "Время напоминания наступило."
+    },
+    {
+      "candidate_id": "check",
+      "decision": "notify",
+      "critical": false,
+      "text": "Контрольная проверка.",
+      "rationale": "Время напоминания наступило."
+    },
+    {
+      "candidate_id": "review",
+      "decision": "notify",
+      "critical": false,
+      "text": "Обзор.",
+      "rationale": "Время напоминания наступило."
+    },
+    {
+      "candidate_id": "alert",
+      "decision": "notify",
+      "critical": true,
+      "text": "Критическое оповещение.",
+      "rationale": "Время напоминания наступило."
+    },
+    {
+      "candidate_id": "quiet",
+      "decision": "defer",
+      "critical": false,
+      "text": null,
+      "rationale": "Действуют тихие часы."
+    },
+    {
+      "candidate_id": "future",
+      "decision": "defer",
+      "critical": false,
+      "text": null,
+      "rationale": "Время напоминания ещё не наступило."
+    },
+    {
+      "candidate_id": "uncertain",
+      "decision": "review",
+      "critical": false,
+      "text": null,
+      "rationale": "Исход доставки неизвестен; требуется проверка."
+    },
+    {
+      "candidate_id": "delivered",
+      "decision": "suppress",
+      "critical": false,
+      "text": null,
+      "rationale": "Доставка подтверждена; повтор подавлен."
+    }
+  ],
+  "digest": [
+    "Критическое оповещение.",
+    "Срок. 2026-12-07T10:00:00+03:00 (Europe/Moscow).",
+    "Контрольная проверка."
+  ],
+  "limitations": [
+    "Охват напоминаний неполный."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "PS03-T03",
+  "status": "PASS",
+  "canonical_presentation": true,
+  "historical_comparisons": [
+    {
+      "id": null,
+      "field": "decisions",
+      "expected": {
+        "i1": "suppress",
+        "i2": "review",
+        "i3": "review"
+      },
+      "actual": {
+        "i1": "suppress",
+        "i2": "review",
+        "i3": "review"
+      },
+      "match": true
+    }
+  ],
+  "historical_decisions_and_coverage_preserved": true,
+  "negative_controls_rejected": null,
+  "simulated_scheduler": null,
+  "render_seconds": 0.003314
+}

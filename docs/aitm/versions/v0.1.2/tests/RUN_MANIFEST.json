@@ -1,0 +1,35 @@
+{
+  "command_from_v0.1.2": "python -B -m tests.run_offline",
+  "started_utc": "2026-12-04T08:16:28.420573+00:00",
+  "ended_utc": "2026-12-04T08:16:31.099897+00:00",
+  "elapsed_seconds": 2.668019,
+  "python_version": "3.12.14",
+  "dependencies": {
+    "jsonschema": "4.25.1",
+    "tzdata": "2026.6"
+  },
+  "implementation_head_at_run": "c8817fdc9847b937b2e70167176fa9ce22362974",
+  "freeze_commit": "bfeeff28376877d4bfea89119e199f7146fd1723",
+  "frozen_sha256": {
+    "FROZEN_CASES.json": "7140994026f4e2c4daae657230626468ca9ec5263ec912c60171131f1a168ff6",
+    "MIGRATION.md": "d9969f773604e74bd5bbe13f00a3059f9926c9eab266771a850f22d59e6ff061",
+    "RUBRIC.md": "96d117f98f8849ca9fc4da63eba8900ff030087c6363decfa4eb750c99eb90af",
+    "PREFLIGHT.json": "59bdb03e60b932049193b5ab6fe55134f500d0b876d5dabd8c9e699fbd14a551"
+  },
+  "protected_historical_files": 206,
+  "unchanged_inherited_files": 13,
+  "worker_invocations": 0,
+  "worker_tokens": {
+    "input": 0,
+    "cached_input": 0,
+    "output": 0
+  },
+  "external_operations_blocked": [],
+  "coordinator_usage": null,
+  "subscription_limit_snapshots": null,
+  "examples_checked": [
+    "ps01",
+    "ps02",
+    "ps03"
+  ]
+}

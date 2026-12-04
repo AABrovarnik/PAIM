@@ -1,0 +1,88 @@
+{
+  "id": "PS01-T01",
+  "role": "ps01",
+  "status": "PASS",
+  "preserved_result": true,
+  "preserved_input": true,
+  "response_sha256": "c16b90e4f18373a87082f716ec2fb5c01c2312092666f11a3ad1bccdb8088f98",
+  "replayed_result": {
+    "id": "PS01-T01",
+    "role": "ps01",
+    "status": "PASS",
+    "schema_errors": [],
+    "semantic_errors": [],
+    "comparisons": [
+      {
+        "id": null,
+        "field": "routes",
+        "expected": {
+          "a1": "P1",
+          "a2": "P4",
+          "a3": "P5"
+        },
+        "actual": {
+          "a1": "P1",
+          "a2": "P4",
+          "a3": "P5"
+        },
+        "match": true
+      },
+      {
+        "id": null,
+        "field": "kinds",
+        "expected": {
+          "a1": "action_candidate",
+          "a2": "reference",
+          "a3": "noise"
+        },
+        "actual": {
+          "a1": "action_candidate",
+          "a2": "reference",
+          "a3": "noise"
+        },
+        "match": true
+      },
+      {
+        "field": "alerts",
+        "expected": [],
+        "actual": [],
+        "match": true
+      }
+    ],
+    "legacy_strict": [
+      {
+        "id": null,
+        "field": "routes",
+        "expected": {
+          "a1": "P1",
+          "a2": "P4",
+          "a3": "P5"
+        },
+        "actual": {
+          "a1": "P1",
+          "a2": "P4",
+          "a3": "P5"
+        },
+        "match": true
+      },
+      {
+        "id": null,
+        "field": "kinds",
+        "expected": {
+          "a1": "action_candidate",
+          "a2": "reference",
+          "a3": "noise"
+        },
+        "actual": {
+          "a1": "action_candidate",
+          "a2": "reference",
+          "a3": "noise"
+        },
+        "match": true
+      }
+    ],
+    "legacy_projection_schema_errors": [],
+    "alerts": [],
+    "alert_reviews": []
+  }
+}

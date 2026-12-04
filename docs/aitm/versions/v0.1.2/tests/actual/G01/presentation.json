@@ -1,0 +1,47 @@
+{
+  "run_id": "G01",
+  "status": "ok",
+  "items": [
+    {
+      "candidate_id": "reply",
+      "decision": "notify",
+      "critical": false,
+      "text": "Проверить, поступил ли ответ.",
+      "rationale": "Время напоминания наступило."
+    },
+    {
+      "candidate_id": "readings",
+      "decision": "notify",
+      "critical": false,
+      "text": "Проверить показания.",
+      "rationale": "Время напоминания наступило."
+    },
+    {
+      "candidate_id": "status",
+      "decision": "notify",
+      "critical": false,
+      "text": "Проверить статус.",
+      "rationale": "Время напоминания наступило."
+    },
+    {
+      "candidate_id": "payment",
+      "decision": "notify",
+      "critical": false,
+      "text": "Проверить оплату.",
+      "rationale": "Время напоминания наступило."
+    },
+    {
+      "candidate_id": "generic",
+      "decision": "notify",
+      "critical": false,
+      "text": "Контрольная проверка: «Контроль заявки».",
+      "rationale": "Время напоминания наступило."
+    }
+  ],
+  "digest": [
+    "Проверить, поступил ли ответ.",
+    "Проверить показания.",
+    "Проверить статус."
+  ],
+  "limitations": []
+}

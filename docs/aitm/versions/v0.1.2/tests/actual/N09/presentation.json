@@ -1,0 +1,33 @@
+{
+  "run_id": "N09",
+  "status": "ok",
+  "items": [
+    {
+      "candidate_id": "r1",
+      "decision": "notify",
+      "critical": false,
+      "text": "Контрольная проверка: «Проверить поступление ответа».",
+      "rationale": "Время напоминания наступило."
+    },
+    {
+      "candidate_id": "r2",
+      "decision": "review",
+      "critical": false,
+      "text": null,
+      "rationale": "Исход доставки неизвестен; требуется проверка."
+    },
+    {
+      "candidate_id": "r3",
+      "decision": "suppress",
+      "critical": false,
+      "text": null,
+      "rationale": "Доставка подтверждена; повтор подавлен."
+    }
+  ],
+  "digest": [
+    "Контрольная проверка: «Проверить поступление ответа».",
+    "Исход доставки неизвестен; требуется проверка.",
+    "Доставка подтверждена; повтор подавлен."
+  ],
+  "limitations": []
+}

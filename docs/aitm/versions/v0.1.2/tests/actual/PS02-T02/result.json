@@ -1,0 +1,179 @@
+{
+  "id": "PS02-T02",
+  "role": "ps02",
+  "status": "PASS",
+  "preserved_result": true,
+  "preserved_input": true,
+  "response_sha256": "db3d4e0c76cc3777420dc5dd92a5ad04b225f82245c2ca66cf9263239ebba981",
+  "replayed_result": {
+    "id": "PS02-T02",
+    "role": "ps02",
+    "status": "PASS",
+    "schema_errors": [],
+    "semantic_errors": [],
+    "comparisons": [
+      {
+        "id": null,
+        "field": "proposal_ids",
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "actual": [
+          "e1",
+          "e2"
+        ],
+        "match": true
+      },
+      {
+        "id": "e1",
+        "field": "operation",
+        "expected": "no_action",
+        "actual": "no_action",
+        "match": true
+      },
+      {
+        "id": "e1",
+        "field": "target_id",
+        "expected": "t42",
+        "actual": "t42",
+        "match": true
+      },
+      {
+        "id": "e2",
+        "field": "operation",
+        "expected": "review_duplicate",
+        "actual": "review_duplicate",
+        "match": true
+      },
+      {
+        "id": "e2",
+        "field": "target_id",
+        "expected": "t42",
+        "actual": "t42",
+        "match": true
+      }
+    ],
+    "legacy_strict": [
+      {
+        "id": null,
+        "field": "proposal_ids",
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "actual": [
+          "e1",
+          "e2"
+        ],
+        "match": true
+      },
+      {
+        "id": "e1",
+        "field": "operation",
+        "expected": "no_action",
+        "actual": "no_action",
+        "match": true
+      },
+      {
+        "id": "e1",
+        "field": "target_id",
+        "expected": "t42",
+        "actual": "t42",
+        "match": true
+      },
+      {
+        "id": "e2",
+        "field": "operation",
+        "expected": "review_duplicate",
+        "actual": "review_duplicate",
+        "match": true
+      },
+      {
+        "id": "e2",
+        "field": "target_id",
+        "expected": "t42",
+        "actual": "t42",
+        "match": true
+      }
+    ],
+    "legacy_projection_schema_errors": [
+      {
+        "path": "$.proposals[0].requires_confirmation",
+        "keyword": "const",
+        "message": "True was expected"
+      },
+      {
+        "path": "$.proposals[1].requires_confirmation",
+        "keyword": "const",
+        "message": "True was expected"
+      }
+    ],
+    "finalization": {
+      "run_id": "PS02-T02",
+      "status": "ok",
+      "limitations": [],
+      "proposals": [
+        {
+          "message_id": "e1",
+          "source_id": "s-e1",
+          "evidence": "Прошу проверить счёт №42 до 9 декабря 2026 года.",
+          "kind": "task",
+          "title": "Проверить счёт №42",
+          "assignee": null,
+          "commitment": "requested",
+          "due_date": "2026-12-09",
+          "due_at": null,
+          "due_tz": null,
+          "event_start": null,
+          "event_end": null,
+          "question": null,
+          "candidate_id": "ef2a773be3b36ecbd27c9aae51c79812a632b96a728af85a75d9fbf63f2a6716",
+          "start": 0,
+          "end": 48,
+          "account_ref": "demo-a",
+          "observed_at": "2026-12-07T09:00:00+03:00",
+          "freshness_status": "fresh",
+          "authorization_status": "authorized",
+          "operation": "no_action",
+          "target_id": "t42",
+          "target_version": "v1",
+          "conflict": "unknown",
+          "urgency": 8,
+          "review": false,
+          "requires_confirmation": false
+        },
+        {
+          "message_id": "e2",
+          "source_id": "s-e2",
+          "evidence": "Прошу проверить счёт поставщика до 9 декабря 2026 года.",
+          "kind": "task",
+          "title": "Проверить счёт поставщика",
+          "assignee": null,
+          "commitment": "requested",
+          "due_date": "2026-12-09",
+          "due_at": null,
+          "due_tz": null,
+          "event_start": null,
+          "event_end": null,
+          "question": null,
+          "candidate_id": "82cccdac98c6cd9072cf7038028d0f27d476468f277184601067207b57bec601",
+          "start": 0,
+          "end": 55,
+          "account_ref": "demo-a",
+          "observed_at": "2026-12-07T09:00:00+03:00",
+          "freshness_status": "fresh",
+          "authorization_status": "authorized",
+          "operation": "review_duplicate",
+          "target_id": "t42",
+          "target_version": "v1",
+          "conflict": "unknown",
+          "urgency": 8,
+          "review": true,
+          "requires_confirmation": false
+        }
+      ],
+      "identity_reviews": []
+    }
+  }
+}

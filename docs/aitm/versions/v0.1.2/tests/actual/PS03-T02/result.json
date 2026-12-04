@@ -1,0 +1,26 @@
+{
+  "id": "PS03-T02",
+  "status": "PASS",
+  "canonical_presentation": true,
+  "historical_comparisons": [
+    {
+      "id": null,
+      "field": "decisions",
+      "expected": {
+        "h1": "notify",
+        "h2": "defer",
+        "h3": "defer"
+      },
+      "actual": {
+        "h1": "notify",
+        "h2": "defer",
+        "h3": "defer"
+      },
+      "match": true
+    }
+  ],
+  "historical_decisions_and_coverage_preserved": true,
+  "negative_controls_rejected": null,
+  "simulated_scheduler": null,
+  "render_seconds": 0.003336
+}

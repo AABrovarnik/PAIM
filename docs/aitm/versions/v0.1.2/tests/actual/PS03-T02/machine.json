@@ -1,0 +1,37 @@
+{
+  "run_id": "PS03-T02",
+  "registry_version": "0.1.2",
+  "status": "ok",
+  "limitation_codes": [],
+  "items": [
+    {
+      "candidate_id": "h1",
+      "decision": "notify",
+      "reason_code": "ready",
+      "template_id": "check",
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "h2",
+      "decision": "defer",
+      "reason_code": "deferred",
+      "template_id": null,
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "h3",
+      "decision": "defer",
+      "reason_code": "quiet",
+      "template_id": null,
+      "parameters": {},
+      "critical": false
+    }
+  ],
+  "digest_ids": [
+    "h1",
+    "h2",
+    "h3"
+  ]
+}

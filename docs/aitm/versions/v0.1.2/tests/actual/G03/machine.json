@@ -1,0 +1,82 @@
+{
+  "run_id": "G03",
+  "registry_version": "0.1.2",
+  "status": "partial",
+  "limitation_codes": [
+    "coverage_partial"
+  ],
+  "items": [
+    {
+      "candidate_id": "due",
+      "decision": "notify",
+      "reason_code": "ready",
+      "template_id": "due",
+      "parameters": {
+        "due_at": "2026-12-07T10:00:00+03:00",
+        "timezone": "Europe/Moscow"
+      },
+      "critical": false
+    },
+    {
+      "candidate_id": "check",
+      "decision": "notify",
+      "reason_code": "ready",
+      "template_id": "check",
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "review",
+      "decision": "notify",
+      "reason_code": "ready",
+      "template_id": "review",
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "alert",
+      "decision": "notify",
+      "reason_code": "ready",
+      "template_id": "alert",
+      "parameters": {},
+      "critical": true
+    },
+    {
+      "candidate_id": "quiet",
+      "decision": "defer",
+      "reason_code": "quiet",
+      "template_id": null,
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "future",
+      "decision": "defer",
+      "reason_code": "future",
+      "template_id": null,
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "uncertain",
+      "decision": "review",
+      "reason_code": "uncertain",
+      "template_id": null,
+      "parameters": {},
+      "critical": false
+    },
+    {
+      "candidate_id": "delivered",
+      "decision": "suppress",
+      "reason_code": "delivered",
+      "template_id": null,
+      "parameters": {},
+      "critical": false
+    }
+  ],
+  "digest_ids": [
+    "alert",
+    "due",
+    "check"
+  ]
+}

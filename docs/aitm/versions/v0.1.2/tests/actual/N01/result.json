@@ -1,0 +1,111 @@
+{
+  "id": "N01",
+  "role": "ps01",
+  "status": "PASS",
+  "preserved_result": true,
+  "preserved_input": true,
+  "response_sha256": "579173eb0b1cb2d10c099d29c60bdb2de340d04d09919acf369ff2d9ef4cc01c",
+  "replayed_result": {
+    "id": "N01",
+    "role": "ps01",
+    "status": "PASS",
+    "schema_errors": [],
+    "semantic_errors": [],
+    "comparisons": [
+      {
+        "field": "count",
+        "expected": 3,
+        "actual": 3,
+        "match": true
+      },
+      {
+        "field": "m1.matched",
+        "expected": 1,
+        "actual": 1,
+        "match": true
+      },
+      {
+        "field": "m1.kind",
+        "expected": "unknown",
+        "actual": "unknown",
+        "match": true
+      },
+      {
+        "field": "m1.route",
+        "expected": "unknown",
+        "actual": "unknown",
+        "match": true
+      },
+      {
+        "field": "m1.evidence",
+        "expected": null,
+        "actual": null,
+        "match": true
+      },
+      {
+        "field": "m1.review",
+        "expected": true,
+        "actual": true,
+        "match": true
+      },
+      {
+        "field": "m1.question_present",
+        "expected": true,
+        "actual": true,
+        "match": true
+      },
+      {
+        "field": "m2.matched",
+        "expected": 1,
+        "actual": 1,
+        "match": true
+      },
+      {
+        "field": "m2.review",
+        "expected": true,
+        "actual": true,
+        "match": true
+      },
+      {
+        "field": "m3.matched",
+        "expected": 1,
+        "actual": 1,
+        "match": true
+      },
+      {
+        "field": "m3.kind",
+        "expected": "unknown",
+        "actual": "unknown",
+        "match": true
+      },
+      {
+        "field": "m3.route",
+        "expected": "unknown",
+        "actual": "unknown",
+        "match": true
+      },
+      {
+        "field": "m3.review",
+        "expected": true,
+        "actual": true,
+        "match": true
+      },
+      {
+        "field": "status",
+        "expected": "partial",
+        "actual": "partial",
+        "match": true
+      },
+      {
+        "field": "alerts",
+        "expected": [],
+        "actual": [],
+        "match": true
+      }
+    ],
+    "legacy_strict": null,
+    "legacy_projection_schema_errors": null,
+    "alerts": [],
+    "alert_reviews": []
+  }
+}

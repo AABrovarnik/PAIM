@@ -1,0 +1,71 @@
+{
+  "id": "N08",
+  "status": "PASS",
+  "canonical_presentation": true,
+  "historical_comparisons": [
+    {
+      "field": "count",
+      "expected": 4,
+      "actual": 4,
+      "match": true
+    },
+    {
+      "field": "r1.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "r1.decision",
+      "expected": "notify",
+      "actual": "notify",
+      "match": true
+    },
+    {
+      "field": "r2.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "r2.decision",
+      "expected": "review",
+      "actual": "review",
+      "match": true
+    },
+    {
+      "field": "r3.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "r3.decision",
+      "expected": "review",
+      "actual": "review",
+      "match": true
+    },
+    {
+      "field": "r4.matched",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "field": "r4.decision",
+      "expected": "defer",
+      "actual": "defer",
+      "match": true
+    },
+    {
+      "field": "status",
+      "expected": "partial",
+      "actual": "partial",
+      "match": true
+    }
+  ],
+  "historical_decisions_and_coverage_preserved": true,
+  "negative_controls_rejected": null,
+  "simulated_scheduler": null,
+  "render_seconds": 0.004729
+}

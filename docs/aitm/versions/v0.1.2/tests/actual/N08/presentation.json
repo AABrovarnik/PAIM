@@ -1,0 +1,42 @@
+{
+  "run_id": "N08",
+  "status": "partial",
+  "items": [
+    {
+      "candidate_id": "r1",
+      "decision": "notify",
+      "critical": false,
+      "text": "Срок: «Проверить документы». 2026-12-07T10:00:00+03:00 (Europe/Moscow).",
+      "rationale": "Время напоминания наступило."
+    },
+    {
+      "candidate_id": "r2",
+      "decision": "review",
+      "critical": false,
+      "text": null,
+      "rationale": "Данные устарели; требуется проверка."
+    },
+    {
+      "candidate_id": "r3",
+      "decision": "review",
+      "critical": false,
+      "text": null,
+      "rationale": "Уведомление недоступно."
+    },
+    {
+      "candidate_id": "r4",
+      "decision": "defer",
+      "critical": false,
+      "text": null,
+      "rationale": "Действуют тихие часы."
+    }
+  ],
+  "digest": [
+    "Срок: «Проверить документы». 2026-12-07T10:00:00+03:00 (Europe/Moscow).",
+    "«Уточнить показания»: данные устарели; требуется проверка.",
+    "Уведомление недоступно."
+  ],
+  "limitations": [
+    "Охват напоминаний неполный."
+  ]
+}

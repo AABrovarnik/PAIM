@@ -1,0 +1,33 @@
+{
+  "run_id": "PS03-T03",
+  "status": "ok",
+  "items": [
+    {
+      "candidate_id": "i1",
+      "decision": "suppress",
+      "critical": false,
+      "text": null,
+      "rationale": "Доставка подтверждена; повтор подавлен."
+    },
+    {
+      "candidate_id": "i2",
+      "decision": "review",
+      "critical": false,
+      "text": null,
+      "rationale": "Исход доставки неизвестен; требуется проверка."
+    },
+    {
+      "candidate_id": "i3",
+      "decision": "review",
+      "critical": false,
+      "text": null,
+      "rationale": "Условия уведомления требуют проверки."
+    }
+  ],
+  "digest": [
+    "Доставка подтверждена; повтор подавлен.",
+    "Исход доставки неизвестен; требуется проверка.",
+    "Условия уведомления требуют проверки."
+  ],
+  "limitations": []
+}

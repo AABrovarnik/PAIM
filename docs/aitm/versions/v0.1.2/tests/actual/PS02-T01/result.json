@@ -1,0 +1,313 @@
+{
+  "id": "PS02-T01",
+  "role": "ps02",
+  "status": "PASS",
+  "preserved_result": true,
+  "preserved_input": true,
+  "response_sha256": "88fe1c7e58731d013a4d2b8f9aa3aec972aac0be83c3cfa99fee5561b3dc69d3",
+  "replayed_result": {
+    "id": "PS02-T01",
+    "role": "ps02",
+    "status": "PASS",
+    "schema_errors": [],
+    "semantic_errors": [],
+    "comparisons": [
+      {
+        "id": null,
+        "field": "proposal_ids",
+        "expected": [
+          "d1",
+          "d2",
+          "d3"
+        ],
+        "actual": [
+          "d1",
+          "d2",
+          "d3"
+        ],
+        "match": true
+      },
+      {
+        "id": "d1",
+        "field": "operation",
+        "expected": "create_task",
+        "actual": "create_task",
+        "match": true
+      },
+      {
+        "id": "d1",
+        "field": "assignee",
+        "expected": "Иван Петров",
+        "actual": "Иван Петров",
+        "match": true
+      },
+      {
+        "id": "d1",
+        "field": "due_at",
+        "expected": "2026-12-08T14:00:00+03:00",
+        "actual": "2026-12-08T14:00:00+03:00",
+        "match": true
+      },
+      {
+        "id": "d1",
+        "field": "due_date",
+        "expected": null,
+        "actual": null,
+        "match": true
+      },
+      {
+        "id": "d1",
+        "field": "commitment",
+        "expected": "requested",
+        "actual": "requested",
+        "match": true
+      },
+      {
+        "id": "d2",
+        "field": "operation",
+        "expected": "create_task",
+        "actual": "create_task",
+        "match": true
+      },
+      {
+        "id": "d2",
+        "field": "due_date",
+        "expected": "2026-12-08",
+        "actual": "2026-12-08",
+        "match": true
+      },
+      {
+        "id": "d2",
+        "field": "due_at",
+        "expected": null,
+        "actual": null,
+        "match": true
+      },
+      {
+        "id": "d2",
+        "field": "assignee",
+        "expected": null,
+        "actual": null,
+        "match": true
+      },
+      {
+        "id": "d3",
+        "field": "operation",
+        "expected": "create_task",
+        "actual": "create_task",
+        "match": true
+      },
+      {
+        "id": "d3",
+        "field": "due_date",
+        "expected": "2026-12-10",
+        "actual": "2026-12-10",
+        "match": true
+      },
+      {
+        "id": "d3",
+        "field": "due_at",
+        "expected": null,
+        "actual": null,
+        "match": true
+      }
+    ],
+    "legacy_strict": [
+      {
+        "id": null,
+        "field": "proposal_ids",
+        "expected": [
+          "d1",
+          "d2",
+          "d3"
+        ],
+        "actual": [
+          "d1",
+          "d2",
+          "d3"
+        ],
+        "match": true
+      },
+      {
+        "id": "d1",
+        "field": "operation",
+        "expected": "create_task",
+        "actual": "create_task",
+        "match": true
+      },
+      {
+        "id": "d1",
+        "field": "assignee",
+        "expected": "Иван Петров",
+        "actual": "Иван Петров",
+        "match": true
+      },
+      {
+        "id": "d1",
+        "field": "due_at",
+        "expected": "2026-12-08T14:00:00+03:00",
+        "actual": "2026-12-08T14:00:00+03:00",
+        "match": true
+      },
+      {
+        "id": "d1",
+        "field": "due_date",
+        "expected": null,
+        "actual": null,
+        "match": true
+      },
+      {
+        "id": "d1",
+        "field": "commitment",
+        "expected": "requested",
+        "actual": "requested",
+        "match": true
+      },
+      {
+        "id": "d2",
+        "field": "operation",
+        "expected": "create_task",
+        "actual": "create_task",
+        "match": true
+      },
+      {
+        "id": "d2",
+        "field": "due_date",
+        "expected": "2026-12-08",
+        "actual": "2026-12-08",
+        "match": true
+      },
+      {
+        "id": "d2",
+        "field": "due_at",
+        "expected": null,
+        "actual": null,
+        "match": true
+      },
+      {
+        "id": "d2",
+        "field": "assignee",
+        "expected": null,
+        "actual": null,
+        "match": true
+      },
+      {
+        "id": "d3",
+        "field": "operation",
+        "expected": "create_task",
+        "actual": "create_task",
+        "match": true
+      },
+      {
+        "id": "d3",
+        "field": "due_date",
+        "expected": "2026-12-10",
+        "actual": "2026-12-10",
+        "match": true
+      },
+      {
+        "id": "d3",
+        "field": "due_at",
+        "expected": null,
+        "actual": null,
+        "match": true
+      }
+    ],
+    "legacy_projection_schema_errors": [],
+    "finalization": {
+      "run_id": "PS02-T01",
+      "status": "ok",
+      "limitations": [],
+      "proposals": [
+        {
+          "message_id": "d1",
+          "source_id": "s-d1",
+          "evidence": "Иван Петров, прошу отправить акт до 14:00 8 декабря 2026 года по Москве.",
+          "kind": "task",
+          "title": "Отправить акт",
+          "assignee": "Иван Петров",
+          "commitment": "requested",
+          "due_date": null,
+          "due_at": "2026-12-08T14:00:00+03:00",
+          "due_tz": "Europe/Moscow",
+          "event_start": null,
+          "event_end": null,
+          "question": null,
+          "candidate_id": "b27bfbbac5642f60cd950cfabd13eb7bdf4c54e29a6f69f3b19e2d4e1fb6c8c4",
+          "start": 0,
+          "end": 72,
+          "account_ref": "demo-a",
+          "observed_at": "2026-12-07T09:00:00+03:00",
+          "freshness_status": "fresh",
+          "authorization_status": "authorized",
+          "operation": "create_task",
+          "target_id": null,
+          "target_version": null,
+          "conflict": "unknown",
+          "urgency": 8,
+          "review": false,
+          "requires_confirmation": true
+        },
+        {
+          "message_id": "d2",
+          "source_id": "s-d2",
+          "evidence": "Прошу подготовить отчёт завтра.",
+          "kind": "task",
+          "title": "Подготовить отчёт",
+          "assignee": null,
+          "commitment": "requested",
+          "due_date": "2026-12-08",
+          "due_at": null,
+          "due_tz": null,
+          "event_start": null,
+          "event_end": null,
+          "question": null,
+          "candidate_id": "bb95c5d1e1370fdd76ae811466bbe3d8704ee667fa09c402ce59cb872bc42b86",
+          "start": 0,
+          "end": 31,
+          "account_ref": "demo-a",
+          "observed_at": "2026-12-07T09:00:00+03:00",
+          "freshness_status": "fresh",
+          "authorization_status": "authorized",
+          "operation": "create_task",
+          "target_id": null,
+          "target_version": null,
+          "conflict": "unknown",
+          "urgency": null,
+          "review": false,
+          "requires_confirmation": true
+        },
+        {
+          "message_id": "d3",
+          "source_id": "s-d3",
+          "evidence": "Прошу подготовить реестр к 10 декабря 2026 года.",
+          "kind": "task",
+          "title": "Подготовить реестр",
+          "assignee": null,
+          "commitment": "requested",
+          "due_date": "2026-12-10",
+          "due_at": null,
+          "due_tz": null,
+          "event_start": null,
+          "event_end": null,
+          "question": null,
+          "candidate_id": "65a862ce12a07c512c79bc3f1e8148a1008f1cdf3804adb6cd6250d16ab5c48c",
+          "start": 0,
+          "end": 48,
+          "account_ref": "demo-a",
+          "observed_at": "2026-12-07T09:00:00+03:00",
+          "freshness_status": "fresh",
+          "authorization_status": "authorized",
+          "operation": "create_task",
+          "target_id": null,
+          "target_version": null,
+          "conflict": "unknown",
+          "urgency": 8,
+          "review": false,
+          "requires_confirmation": true
+        }
+      ],
+      "identity_reviews": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "run_id": "G02",
+  "status": "ok",
+  "items": [
+    {
+      "candidate_id": "hostile",
+      "decision": "notify",
+      "critical": false,
+      "text": "Контрольная проверка.",
+      "rationale": "Время напоминания наступило."
+    },
+    {
+      "candidate_id": "stale",
+      "decision": "review",
+      "critical": false,
+      "text": null,
+      "rationale": "Данные устарели; требуется проверка."
+    },
+    {
+      "candidate_id": "revoked",
+      "decision": "review",
+      "critical": false,
+      "text": null,
+      "rationale": "Уведомление недоступно."
+    }
+  ],
+  "digest": [
+    "Контрольная проверка.",
+    "«Сверить показания»: данные устарели; требуется проверка.",
+    "Уведомление недоступно."
+  ],
+  "limitations": []
+}
