@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "review": "ARCH-QA v1.1",
+  "date": "2026-12-06",
+  "verdict": "READY WITH CONDITIONS",
+  "repository": "https://github.com/AABrovarnik/PAIM.git",
+  "source_branch": "docs/architecture-revision-v1.0",
+  "source_commit": "020b437efcdae73ab7a4ca6be7a37dce5f72a574",
+  "qa_branch": "docs/architecture-revision-qa-v1.0",
+  "scope": "synthetic pilot design and historical evidence review; static only",
+  "pinned_sources": [
+    {
+      "id": "S01",
+      "commit": "3227125893353471869ce1befad3c10bf820a942",
+      "git_blob": "8456bbd65332fde23dffe488eb8f6248f50f1705",
+      "path": "docs/concept/v3/ARCHITECTURE.md",
+      "url": "https://github.com/AABrovarnik/PAIM/blob/3227125893353471869ce1befad3c10bf820a942/docs/concept/v3/ARCHITECTURE.md"
+    },
+    {
+      "id": "S02",
+      "commit": "3227125893353471869ce1befad3c10bf820a942",
+      "git_blob": "0a8261a007c98259a41573d235a13857684cd8b7",
+      "path": "docs/concept/v3/INFORMATION_MAP.md",
+      "url": "https://github.com/AABrovarnik/PAIM/blob/3227125893353471869ce1befad3c10bf820a942/docs/concept/v3/INFORMATION_MAP.md"
+    },
+    {
+      "id": "S03",
+      "commit": "3227125893353471869ce1befad3c10bf820a942",
+      "git_blob": "91980580bdb21919bc21ddf14dd292a1a1d6c0b8",
+      "path": "docs/architecture/DATABASE_SCHEMA.md",
+      "url": "https://github.com/AABrovarnik/PAIM/blob/3227125893353471869ce1befad3c10bf820a942/docs/architecture/DATABASE_SCHEMA.md"
+    },
+    {
+      "id": "S04",
+      "commit": "29785be96a7866b83f7da0bbb685bcbea455b02f",
+      "git_blob": "f834bb62cde5479b80492043642f832a9cb83437",
+      "path": "docs/architecture/ALGORITHMS.md",
+      "url": "https://github.com/AABrovarnik/PAIM/blob/29785be96a7866b83f7da0bbb685bcbea455b02f/docs/architecture/ALGORITHMS.md"
+    },
+    {
+      "id": "S05",
+      "commit": "39e7a78479268236fa001bd8664ac724b1eec57b",
+      "git_blob": "bb5401a325432fd8000fe8c99395dcabc4770fed",
+      "path": "docs/planning/SPIKE_GATE.md",
+      "url": "https://github.com/AABrovarnik/PAIM/blob/39e7a78479268236fa001bd8664ac724b1eec57b/docs/planning/SPIKE_GATE.md"
+    },
+    {
+      "id": "S06",
+      "commit": "39e7a78479268236fa001bd8664ac724b1eec57b",
+      "git_blob": "96601c41251245a26f6b5147e1dc3fa81e6cb3ff",
+      "path": "AGENTS.md",
+      "url": "https://github.com/AABrovarnik/PAIM/blob/39e7a78479268236fa001bd8664ac724b1eec57b/AGENTS.md"
+    },
+    {
+      "id": "S07",
+      "commit": "044ee6d81acbf30591d0d5060de336f3c9451154",
+      "git_blob": "39d1ba077cc050bc755d918854ab8b782075f822",
+      "path": "docs/aitm/releases/v1.0/TEST_PASSPORT.md",
+      "url": "https://github.com/AABrovarnik/PAIM/blob/044ee6d81acbf30591d0d5060de336f3c9451154/docs/aitm/releases/v1.0/TEST_PASSPORT.md"
+    },
+    {
+      "id": "S08",
+      "commit": "044ee6d81acbf30591d0d5060de336f3c9451154",
+      "git_blob": "0d95f4c934690c58740e4ba8c08cb298113127a6",
+      "path": "docs/aitm/versions/v0.1.2/runtime/planning.py",
+      "url": "https://github.com/AABrovarnik/PAIM/blob/044ee6d81acbf30591d0d5060de336f3c9451154/docs/aitm/versions/v0.1.2/runtime/planning.py"
+    },
+    {
+      "id": "S09",
+      "commit": "044ee6d81acbf30591d0d5060de336f3c9451154",
+      "git_blob": "1c6e6e554abb33a542fe5981be02cd690740d14c",
+      "path": "docs/aitm/versions/v0.1.2/runtime/scheduler.py",
+      "url": "https://github.com/AABrovarnik/PAIM/blob/044ee6d81acbf30591d0d5060de336f3c9451154/docs/aitm/versions/v0.1.2/runtime/scheduler.py"
+    },
+    {
+      "id": "S10",
+      "commit": "044ee6d81acbf30591d0d5060de336f3c9451154",
+      "git_blob": "36d82ff154ad520cd96ecb08c5fba82a92faaceb",
+      "path": "docs/aitm/versions/v0.1.2/runtime/validation.py",
+      "url": "https://github.com/AABrovarnik/PAIM/blob/044ee6d81acbf30591d0d5060de336f3c9451154/docs/aitm/versions/v0.1.2/runtime/validation.py"
+    },
+    {
+      "id": "S11",
+      "commit": "044ee6d81acbf30591d0d5060de336f3c9451154",
+      "git_blob": "c1701e3ef7f51f9b0302da73517d0cfd60cb5f52",
+      "path": "docs/aitm/versions/v0.1.2/DATA_CONTRACT.md",
+      "url": "https://github.com/AABrovarnik/PAIM/blob/044ee6d81acbf30591d0d5060de336f3c9451154/docs/aitm/versions/v0.1.2/DATA_CONTRACT.md"
+    },
+    {
+      "id": "S12",
+      "commit": "044ee6d81acbf30591d0d5060de336f3c9451154",
+      "git_blob": "bf063ff114362eb14b044730c5f8953942e60ea7",
+      "path": "docs/aitm/releases/v1.0/INTEGRATION_GUIDE.md",
+      "url": "https://github.com/AABrovarnik/PAIM/blob/044ee6d81acbf30591d0d5060de336f3c9451154/docs/aitm/releases/v1.0/INTEGRATION_GUIDE.md"
+    }
+  ],
+  "additional_git_sources": [
+    {
+      "repo": "AABrovarnik/PAIM",
+      "commit": "020b437efcdae73ab7a4ca6be7a37dce5f72a574",
+      "path": "docs/REUSE_FIRST.md",
+      "git_blob": "dcfd9f97c871ce15572730422904d5f758bd4c9d"
+    },
+    {
+      "repo": "AABrovarnik/PAIM",
+      "commit": "020b437efcdae73ab7a4ca6be7a37dce5f72a574",
+      "path": "docs/research/ASR_R01_RESEARCH.md",
+      "git_blob": "1fe0fa0703876ca44be069843e7a0598846e20cb"
+    },
+    {
+      "repo": "AABrovarnik/PAIM",
+      "commit": "020b437efcdae73ab7a4ca6be7a37dce5f72a574",
+      "path": "docs/architecture-revision/v1.0/CODEX_ARCH_QA_TASK.md",
+      "git_blob": "885c6b351617c96049dbac81137b24a680c6a729"
+    },
+    {
+      "repo": "AABrovarnik/PAIM",
+      "commit": "39e7a78479268236fa001bd8664ac724b1eec57b",
+      "path": "docs/requirements/MASTER_TZ.md",
+      "git_blob": "7e4c389851ae0257a97700aa3f89b733e7eeeb5b"
+    },
+    {
+      "repo": "AABrovarnik/PAIM",
+      "commit": "68c0b8f633df542a7f8601d2519dfaf597b4a435",
+      "path": "docs/aitm/releases/v1.0/RELEASE_MANIFEST.json",
+      "git_blob": "efda3eda5ad5533febfb5d9cab19e710ba4878c1"
+    },
+    {
+      "repo": "AABrovarnik/PAIM",
+      "commit": "044ee6d81acbf30591d0d5060de336f3c9451154",
+      "path": "docs/aitm/versions/v0.1.2/runtime/reminders.py",
+      "git_blob": "fd69d02e85c0eb78d566c2014fb8e06fe14fb26e"
+    },
+    {
+      "repo": "AABrovarnik/PAIM",
+      "commit": "29785be96a7866b83f7da0bbb685bcbea455b02f",
+      "path": "docs/experiments/xvd-exp-002/PILOT_PROTOCOL.md",
+      "git_blob": "90de833870d288cc33b57ca31e43d37f775a90bc"
+    },
+    {
+      "repo": "AABrovarnik/PAIM",
+      "commit": "29785be96a7866b83f7da0bbb685bcbea455b02f",
+      "path": "docs/experiments/xvd-exp-002/DECISION_REGISTER.md",
+      "git_blob": "0508525671d9916892df5ba519004853bfbe92b7"
+    },
+    {
+      "repo": "AABrovarnik/PIB",
+      "commit": "98c6965fd96b054ff3205367c3e734ec4ee17b93",
+      "path": "README.md",
+      "git_blob": "39de776085c79593a5468e2e7a33f8d702bed640"
+    },
+    {
+      "repo": "AABrovarnik/PIB",
+      "commit": "98c6965fd96b054ff3205367c3e734ec4ee17b93",
+      "path": "AGENTS.md",
+      "git_blob": "1565c130bb72ee848dce3ff3fa118d41e121983e"
+    },
+    {
+      "repo": "AABrovarnik/PIB",
+      "commit": "98c6965fd96b054ff3205367c3e734ec4ee17b93",
+      "path": "docs/ARCHITECTURE.md",
+      "git_blob": "2434847133bca5497d33c328be7039d6fc275b67"
+    },
+    {
+      "repo": "AABrovarnik/PIB",
+      "commit": "98c6965fd96b054ff3205367c3e734ec4ee17b93",
+      "path": "tests/results/v1.0-QA/t01-attachment/INDEPENDENT_REVIEW.md",
+      "git_blob": "6d8fca74b0d4fbf40e915b45c7e502d7dd1f475c"
+    }
+  ],
+  "source_trees": [
+    {
+      "commit": "020b437efcdae73ab7a4ca6be7a37dce5f72a574",
+      "path": "docs/architecture-revision/v1.0",
+      "git_tree": "0135e5cc6db1b509696a4a8bfde96ff8cdbbcdf9",
+      "reviewed_documents": 15
+    },
+    {
+      "commits": [
+        "494d020db1a3480b73e911189bf20143f0011189",
+        "020b437efcdae73ab7a4ca6be7a37dce5f72a574"
+      ],
+      "path": "docs/aitm/versions/v0.1.2",
+      "git_tree": "42935030754ae4196f9048305992d502d402f3f9"
+    }
+  ],
+  "local_sources": [
+    {
+      "project": "MEC",
+      "path": "QA/QA_REPORT.md",
+      "sha256": "a1ca4eb320314c1adc949c01f306d53b5b9ea249595a5cb58a26e2728725f688"
+    },
+    {
+      "project": "MEC",
+      "path": "MEC_v1.0.1-rc.1_QA_work/candidate/model-escalation-controller/SKILL.md",
+      "sha256": "166bf45cc44ea1cb86d483a854057c310d0d4fc9be24db9cb2b249385deeeac1"
+    }
+  ],
+  "web_sources": {
+    "retrieval_date": "2026-12-06",
+    "status": "documentation and selected upstream files inspected; implementations not executed",
+    "references": [
+      {
+        "candidate": "Agent Skills",
+        "url": "https://agentskills.io/specification"
+      },
+      {
+        "candidate": "OpenAI Skill Creator",
+        "url": "https://raw.githubusercontent.com/openai/skills/main/skills/.system/skill-creator/SKILL.md",
+        "license": "Apache-2.0 in adjacent LICENSE.txt"
+      },
+      {
+        "candidate": "OpenAI Skill Installer",
+        "url": "https://raw.githubusercontent.com/openai/skills/main/skills/.system/skill-installer/SKILL.md"
+      },
+      {
+        "candidate": "Anthropic Skill Creator and eval runner",
+        "url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/scripts/run_eval.py",
+        "license": "Apache-2.0 in component LICENSE.txt"
+      },
+      {
+        "candidate": "Anthropic DOCX Skill",
+        "url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/docx/SKILL.md",
+        "license": "Apache-2.0 in component LICENSE.txt"
+      },
+      {
+        "candidate": "Vercel Skills",
+        "url": "https://raw.githubusercontent.com/vercel-labs/skills/main/package.json",
+        "observed_manifest_version": "1.10.1",
+        "license": "MIT"
+      },
+      {
+        "candidate": "Google Tasks",
+        "url": "https://developers.google.com/workspace/tasks/reference/rest/v1/tasks",
+        "api_version": "v1"
+      },
+      {
+        "candidate": "Google Calendar",
+        "url": "https://developers.google.com/workspace/calendar/api/guides/sync",
+        "api_version": "v3"
+      },
+      {
+        "candidate": "Google Calendar events",
+        "url": "https://developers.google.com/workspace/calendar/api/v3/reference/events",
+        "api_version": "v3"
+      },
+      {
+        "candidate": "Todoist",
+        "url": "https://developer.todoist.com/"
+      },
+      {
+        "candidate": "Codex project context",
+        "url": "https://developers.openai.com/codex/guides/agents-md"
+      },
+      {
+        "candidate": "Claude Code memory",
+        "url": "https://code.claude.com/docs/en/memory"
+      },
+      {
+        "candidate": "OpenClaw memory",
+        "url": "https://docs.openclaw.ai/concepts/memory"
+      },
+      {
+        "candidate": "OpenAI conversation state",
+        "url": "https://platform.openai.com/docs/guides/conversation-state"
+      },
+      {
+        "candidate": "MarkItDown",
+        "url": "https://raw.githubusercontent.com/microsoft/markitdown/main/packages/markitdown/pyproject.toml",
+        "observed_manifest_version": null,
+        "license": "MIT"
+      },
+      {
+        "candidate": "Docling",
+        "url": "https://raw.githubusercontent.com/docling-project/docling/main/pyproject.toml",
+        "observed_manifest_version": "2.156.0",
+        "license": "MIT"
+      },
+      {
+        "candidate": "Promptfoo",
+        "url": "https://raw.githubusercontent.com/promptfoo/promptfoo/main/package.json",
+        "observed_manifest_version": "0.127.0",
+        "license": "MIT"
+      },
+      {
+        "candidate": "OpenAI Skill Evals",
+        "url": "https://developers.openai.com/blog/eval-skills"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "PREFLIGHT",
+      "status": "VERIFIED",
+      "commands": [
+        "git --version",
+        "git rev-parse --show-toplevel --git-common-dir HEAD",
+        "git remote get-url origin",
+        "git status --short --branch --untracked-files=all",
+        "git worktree list --porcelain",
+        "git fetch origin refs/heads/docs/architecture-revision-v1.0:refs/remotes/origin/docs/architecture-revision-v1.0",
+        "git ls-remote --heads https://github.com/AABrovarnik/PAIM.git refs/heads/docs/architecture-revision-v1.0 refs/heads/docs/architecture-revision-qa-v1.0",
+        "git merge --ff-only --no-overwrite-ignore 020b437efcdae73ab7a4ca6be7a37dce5f72a574",
+        "git switch -c docs/architecture-revision-qa-v1.0 020b437efcdae73ab7a4ca6be7a37dce5f72a574"
+      ],
+      "result": "clean worktree, exact origin SHA, QA branch absent locally and remotely before creation; local branch created at source commit",
+      "exit_status": 0
+    },
+    {
+      "id": "Q01",
+      "status": "STATIC_REVIEW_COMPLETE",
+      "commands": [
+        "git show <commit>:<source-path>",
+        "git ls-tree -r --name-only <commit>"
+      ],
+      "result": "historical authority and current design reconstructed; source/ADR/risk scopes compared"
+    },
+    {
+      "id": "Q02",
+      "status": "STATIC_REVIEW_COMPLETE",
+      "commands": [
+        "git show 044ee6d:docs/aitm/versions/v0.1.2/runtime/planning.py",
+        "git show 044ee6d:docs/aitm/versions/v0.1.2/runtime/validation.py"
+      ],
+      "result": "walked absent row check and literal-quote branch; illustrative cases not executed"
+    },
+    {
+      "id": "Q03",
+      "status": "STATIC_REVIEW_COMPLETE",
+      "commands": [
+        "git show 044ee6d:docs/aitm/versions/v0.1.2/runtime/scheduler.py",
+        "git show 044ee6d:docs/aitm/versions/v0.1.2/runtime/reminders.py"
+      ],
+      "result": "inspected source grants, local observation, generic rendering, terminal cancelled, simulated uncertain and uncovered lifecycle"
+    },
+    {
+      "id": "Q04",
+      "status": "NOT_RUN",
+      "reason": "optional runtime replay would not resolve statically established findings or provider acceptance gaps; historical reports and frozen outputs inspected"
+    },
+    {
+      "id": "Q05",
+      "status": "SOURCE_PINS_VERIFIED",
+      "commands": [
+        "git cat-file -t <commit>",
+        "git rev-parse --verify <commit>:<source-path>",
+        "git diff --name-status 494d020 044ee6d -- docs/aitm/versions/v0.1.2/runtime docs/aitm/versions/v0.1.2/tests"
+      ],
+      "result": "12 of 12 pinned sources resolved; 76 manifest implementation entries matched twice and 11 report entries matched at source tip; identical baseline/source runtime tree"
+    },
+    {
+      "id": "T00/T01–T09 and ASR-EXP01–03",
+      "status": "NOT_RUN",
+      "reason": "separate scope and approvals"
+    }
+  ],
+  "limitations": [
+    "Current session model ID, reasoning, tier, subscription, quota and usage telemetry unavailable; no settings changed or additional workers used.",
+    "PIB read from pinned local Git revision; MEC local documents fingerprinted without upstream verification.",
+    "Upstream web candidates not frozen to commits, with manifest versions recorded when available. No runtime compatibility or transitive license audit.",
+    "Historical synthetic/offline evidence is not live-provider or production proof.",
+    "The manifest omits its own hash; the containing Git commit covers it. Publication verification is reported after the content commit."
+  ],
+  "report_artifacts": [
+    {
+      "path": "ARCH_QA_REPORT.md",
+      "bytes": 17888,
+      "sha256": "c39af6e970de8a10b6a4a2dc0ccad5fce549f5ae69592fd535612daa8695067a"
+    },
+    {
+      "path": "AR_TRACE_MATRIX.md",
+      "bytes": 14598,
+      "sha256": "fdd1a039e020c4eb3942f99475c77e0e7bb5e3465fb2f77321ace5f9094cef14"
+    },
+    {
+      "path": "ADR_REVIEW.md",
+      "bytes": 20850,
+      "sha256": "9f164856488ef70f7841ac27fd54c67c3a576bd7fe57510d26a7c3bdcbcf8d30"
+    },
+    {
+      "path": "RISK_AND_TEST_GAPS.md",
+      "bytes": 16183,
+      "sha256": "fb8aa018d03fe765a9e24f8b8fc662728b131bcbd84d0565f3d57fb164c86475"
+    },
+    {
+      "path": "RESOURCE_USAGE.md",
+      "bytes": 5398,
+      "sha256": "0c9dcfdeb139333f55caa8ea4fb73aed4ac099a27656f6249155642d3964710d"
+    }
+  ]
+}
