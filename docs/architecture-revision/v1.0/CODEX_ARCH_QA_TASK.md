@@ -1,17 +1,51 @@
-# ТЗ независимой экспертизы Codex CLI — ARCH-QA
+# ARCH-QA — независимая архитектурная экспертиза PAIM
 
-PAIM Architecture Revision Pack v1.0 · 2026-12-05 · DRAFT / FOR INDEPENDENT REVIEW. Разрешена подготовка документации; реализация, live access, merge, deployment и этап II не разрешены. Решения — предложения, если не указано иное.
+Редакция 1.1, 06.12.2026. Владелец разрешил подготовку экспертизы; исполнение начинается при передаче задания Codex. Проект PAIM, существующая папка PAIM-ARCH. Не отдельный проект. Реализация, исправление объекта экспертизы, live access, merge, deployment и этап II запрещены.
 
-## Scope
-Read-only architecture and static code review; optional local synthetic probes and inherited unit/offline replay only in disposable copy, not implementation. No modifying baseline, no fixes, no live data/accounts/MCP, no deployment, no merge, no Stage II. Separate review branch docs/architecture-revision-qa-v1.0 created from actual pack commit only on explicit owner launch; report commit/push permitted only within that authorization and CLI approval. No new application code in repo. Temporary diagnostic scripts outside baseline allowed; preserve sanitized evidence.
-## Preflight
-Check clean tree, branch, exact pack commit, Git/Python/Codex versions, existing subscription login and quota, actual model ID. Read README/SOURCE_REGISTER and every pack doc; fetch pinned historical sources by exact commit, including S01–S12 and relevant AITM tests. Verify source paths, SHA and original AITM runtime unchanged. Read applicable AGENTS (historical policy, no permission). If missing source, report BLOCKED/partial; do not fabricate. 
-Profile: GPT-6.2 Sol medium Standard coordinator, existing subscription only; verify local ID/flags/status (no automatic substitution). Sandbox workspace-write for review docs, approval on-request; no live tools/personal MCP. Independent fresh session; no requirement to spawn additional LLM workers; use deterministic analysis first. Max 0 extra workers by default; additional model/high/paid resources require owner. Stop if remaining 5h/weekly <=20%, unavailable model or unknown billing. No paid API/credits/install without permission. Log observed usage, coordinator unknown if not measured.
-## Review procedure
-1. Reconstruct architecture independently from pinned sources before evaluating proposals. Distinguish historical facts, draft choices, hypotheses and unsupported claims.
-2. Check every AR-01–AR-10 and R01–R15: confirm/refute/partial/not run, source file/line, severity, counterexample, proposed fix or acceptable limitation. Examine S08 missing backend check and unknown conflict; S09 grant defaults, generic rendering, source freshness, cancellation/reschedule, uncertainty; S10 quote vs entailment. Test only safe synthetic cases if needed, record actual commands/input/output/exit. No requirement to change implementation.
-3. Evaluate ADR01–15 and alternatives: coherent SoT per field, no duplicate Core, explicit authority/owner boundaries, job/approval lifecycle, failure semantics, typed contracts, memory/KB provenance and ACL, deletion/reimport/restore, OpenClaw replaceability, agent handoff and budgets. Challenge unnecessary components and propose simpler alternatives. Verify no claim of real MCP capabilities; T00 remains separate. 
-4. Review test coverage Q01–Q05/T01–T09, feasibility and gate criteria; distinguish static findings from executed unit tests. If running existing tests, use separate clean disposable snapshot at 494d020db1a3480b73e911189bf20143f0011189, no overwriting published tests/results; use installed dependencies only, record actual hashes and outputs. If environment missing, NOT RUN with reason.
-5. Produce independent recommendation READY FOR OWNER DESIGN REVIEW / READY WITH CONDITIONS / NOT READY; not production PASS or owner approval. Explicit critical blockers, residual risks, prioritized ADR questions, changes to pack proposed as recommendations only. 
-## Deliverables (on separately authorized QA branch)
-docs/architecture-revision/qa/v1.0/{ARCH_QA_REPORT.md,AR_TRACE_MATRIX.md,ADR_REVIEW.md,RISK_AND_TEST_GAPS.md,RESOURCE_USAGE.md,EVIDENCE_MANIFEST.json}. Include baseline and pack SHA, sources, actual environment/commands/evidence, limitations and no live effects. Commit only review materials, push after applicable authorization; no merge. Stop for owner decision. 
+## 1. Цель и методология
+
+Определить минимальную практически полезную архитектуру PAIM, сохранив доказанные результаты AITM и исключив необоснованные компоненты. Эксперт не обязан соглашаться с автором пакета.
+
+Обязательно прочитать [утверждённую методологию](../../REUSE_FIRST.md) и [ASR-R01](../../research/ASR_R01_RESEARCH.md) до оценки. Иерархия: практичность и целесообразность → проектный треугольник → Reuse First → Simplicity First → Budget First → Complete Execution → Delegation First → соразмерная независимая экспертиза. Приоритет качества и экономичности; учитывать время владельца, исправления, эксплуатацию, токены и деньги. Не снижать безопасность и достоверность. Режим «Новичок» не активирован, но простота обязательна.
+
+## 2. Самостоятельная подготовка среды
+
+Репозиторий https://github.com/AABrovarnik/PAIM.git; исходная ветка docs/architecture-revision-v1.0; QA-ветка docs/architecture-revision-qa-v1.0. Целевая папка Windows: $HOME\Documents\ChatGPT\PAIM-ARCH.
+
+- Проверить Git, происхождение репозитория, текущий worktree, ветку и чистоту дерева. Если папка отсутствует, создать необходимые каталоги и безопасно использовать существующий PAIM-AITM worktree либо clone. Не удалять и не перезаписывать пользовательские файлы.
+- Fetch и fast-forward исходной ветки; зафиксировать точный SHA актуального задания, сверить с SHA, переданным владельцем. При расхождении или локальных изменениях не применять reset/force; диагностировать и остановить только опасную операцию.
+- Проверить наличие QA-ветки локально и удалённо. Создать от согласованного исходного SHA, если нет. Если существует, проверить ancestry и сохранность прежних результатов; продолжать только при совместимом состоянии, не переписывать историю. Не создавать новую рабочую папку без необходимости.
+- Самостоятельно получить pinned sources из SOURCE_REGISTER.md (включая S01–S12); проверить ссылки, commit/blob SHA, исходный AITM runtime и применимые AGENTS.md. Не считать исторические инструкции разрешением на реализацию. Зафиксировать недоступные источники.
+- Проверить фактические Git/Codex/Python, выбранный model ID, reasoning, service tier, подписку, quota и sandbox. Профиль-кандидат GPT-6.2 Sol Medium Standard; не менять модель молча. Один независимый эксперт, 0 дополнительных LLM workers по умолчанию. Нет новых платных вызовов, установок или расширения полномочий без согласия. При нехватке квоты (ориентир <=20% остатка любого видимого лимита) оценить возможность закончить содержательную часть в имеющемся контексте; не запускать дополнительные расходы, сохранить частичный результат и блокеры. Не выдавать недоступную телеметрию за ноль.
+
+## 3. Обязательные проверки
+
+### A. Независимая реконструкция
+Прочитать весь Architecture Revision Pack v1.0, REUSE_FIRST и ASR-R01. Самостоятельно восстановить V1/V3/AITM из pinned sources. Разделить утверждённые правила, исторические факты, черновые ADR, гипотезы и неподтверждённые заявления. Проверить AR-01–AR-10, ADR-01–15 и R01–R15; для каждого указать статус, evidence (файл/строка/SHA), значимость и рекомендацию. Дополнительные дефекты регистрировать только при обосновании.
+
+### B. Reuse First и минимальная архитектура
+ASR-R01 — предварительный каталог, не доказанная совместимость и не лицензионный аудит. Сначала проверить уже имеющиеся компоненты PAIM/AITM/XVD и доступные PIB/MEC (если исходники не доступны, явно отметить). Затем точечно сверить первичные документы и конкретные файлы готовых решений, только когда это влияет на выбор архитектуры: Agent Skills spec, OpenAI/Anthropic skill-creator, Vercel Skills, Document Skills, готовый органайзер, нативные механизмы памяти/контекста, MarkItDown/Docling и существующие eval frameworks. Не повторять полный ASR-R01 и не запускать ASR-EXP01–03. Для существенных альтернатив указать источник, версию/commit при доступности, лицензию конкретного компонента, зависимости и предполагаемую совместимость; непроверенное отметить. Не устанавливать или исполнять внешний код. Не считать публичный репозиторий автоматически разрешённым к копированию.
+
+Для каждого предлагаемого нового компонента ответить: какую текущую задачу решает, чем не справляется существующее, минимальная достаточная замена, цена и риск владения. Решение: REUSE / CONFIGURE / ADAPT / COMBINE / BUILD GAP / DEFER / DROP. Не создавать собственные DRG, ASR-платформу, installer, office engine, универсальный evaluator или отдельную БЗ без доказанной потребности. Рассмотреть простой сценарий: один координатор, AITM, готовый organizer, существующий scheduler/контракты, версионируемые документы. Разделить «нужно для ближайшего пилота» и «возможное будущее».
+
+### C. Техническая экспертиза
+Проверить SoT per object/field, отсутствие второго master и дублирования A01/A04/A06/A07; S08 missing backend checks/unknown conflict; S09 source grants, freshness, generic rendering, cancel/reschedule/uncertain; S10 quote versus entailment. Проверить approval lifecycle, fencing, replay, provider reconciliation, P0 outage, partial coverage. Проверить память/KB: ACL до retrieval и при использовании, provenance, версии, удаление/restore, отделение оперативного состояния. Проверить multi-agent: один логический coordinator, typed handoffs, least privilege, bounded retries, не требуется второй агент без измеримой пользы. Не объявлять реальные MCP/OpenClaw/Google capabilities доказанными.
+
+### D. Доказательства и тесты
+Статический анализ обязателен. Минимальные синтетические probes допускаются только если необходимы для разрешения существенной неопределённости. При необходимости воспроизвести относящиеся к замечанию существующие unit/offline tests на отдельной временной копии baseline 494d020db1a3480b73e911189bf20143f0011189, без установок и перезаписи опубликованных результатов. Повтор полного набора не обязателен без обоснования. Записать реальные команды, входы, результаты, exit status; NOT RUN при отсутствии зависимостей. Не считать offline replay новыми модельными испытаниями. Сопоставить Q01–Q05/T01–T09 и WP00/T00; выделить обязательные safety gates и отложенные проверки. Не запускать live проверки, реализацию или paid evals.
+
+## 4. Результаты
+
+Сохранить в docs/architecture-revision/qa/v1.0/ на QA-ветке:
+- ARCH_QA_REPORT.md — резюме до половины страницы, затем аргументированное заключение, минимальная архитектура и приоритеты.
+- AR_TRACE_MATRIX.md — AR01–10, новые подтверждённые замечания и источники.
+- ADR_REVIEW.md — ADR01–15, Build vs Reuse и решения, требующие владельца.
+- RISK_AND_TEST_GAPS.md — R01–15, проверки и residual risks.
+- RESOURCE_USAGE.md — реальные расходы, время, модели и ограничения; неизвестное явно.
+- EVIDENCE_MANIFEST.json — исходный SHA, источники, выполненные проверки, артефакты/хэши и ограничения.
+
+Это существующий согласованный комплект, не создавать дополнительные пакеты. Вердикт READY FOR OWNER DESIGN REVIEW / READY WITH CONDITIONS / NOT READY; не production PASS и не окончательная оценка владельца. Отдельно: что сохранить, убрать, упростить, отложить; что действительно блокирует ближайший пилот. Не требовать исправления всех будущих промышленных рисков до учебного пилота; обязательная безопасность не ослабляется.
+
+## 5. Завершение и границы
+
+Проверить git diff относительно исходного SHA: изменены только материалы QA. Сохранить результаты коммитом и push только QA-ветки в рамках запуска задания владельцем и разрешений среды; не merge, не force. Проверить remote HEAD и локальный commit, сообщить ссылки, фактические результаты и блокеры. Если push недоступен, сохранить локальный commit и точно описать состояние. Не начинать исправления, ASR-эксперименты, WP00, Google pilot, этап II или развёртывание. Остановиться для решения владельца.
