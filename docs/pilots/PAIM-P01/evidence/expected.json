@@ -1,0 +1,34 @@
+{
+  "routes": {
+    "m01": "P0", "m02": "P1", "m03": "P2", "m04": "P3", "m05": "P4", "m06": "P5", "m07": "P5", "m08": "unknown",
+    "m11": "P2", "m12": "P4", "m13": "P2", "m14": "P2", "m15": "P2", "m16": "unknown", "m17": "P2", "m19": "P2", "m20": "P2"
+  },
+  "scope_denied": 1,
+  "exact_duplicates": 1,
+  "superseded": 1,
+  "action_columns": ["message", "kind", "title", "commitment", "deadline_or_start", "end", "disposition"],
+  "actions": [
+    ["m01", "task", "Остановить прогон", "requested", "2026-12-06T10:00:00+03:00", null, "review"],
+    ["m02", "task", "Сверить термодатчик", "requested", "2026-12-06T17:00:00+03:00", null, "review"],
+    ["m02", "task", "Приложить график", "requested", "2026-12-07", null, "proposal"],
+    ["m03", "task", "Проверить маркировку", "requested", "2026-12-08", null, "duplicate"],
+    ["m04", "task", "Подготовить каталог", "requested", "2026-12-16", null, "proposal"],
+    ["m11", "task", "Заменить лоток", "requested", "2026-12-09", null, "review"],
+    ["m14", "task", "Отправить чертёж", "requested", "2026-12-08", null, "proposal"],
+    ["m15", "task", "Обновить план", "promised", "2026-12-09", null, "proposal"],
+    ["m16", "task", "Сверить шкалу", "requested", null, null, "review"],
+    ["m17", "task", "Сфотографировать образец", "requested", "2026-12-09", null, "proposal"],
+    ["m19", "event", "Сверка", "requested", "2026-12-08T11:00:00+03:00", "2026-12-08T11:30:00+03:00", "proposal"],
+    ["m20", "event", "Разбор", "requested", "2026-12-08T14:00:00+03:00", "2026-12-08T15:00:00+03:00", "review"]
+  ],
+  "conditional_review": ["m13"],
+  "p0": ["m01"],
+  "fault_expectations": {
+    "incomplete": "partial, backlog, no verified_clear",
+    "unknown_not_run_stale_ambiguous_missing_mismatch": "review, no verified_clear",
+    "outage_timeout_budget": "partial and backlog, existing fresh authorized PS03 continues",
+    "revoke": "deny queued delivery and redact, deny corpus use",
+    "cancel_complete_reschedule": "suppress old queued job and use only new revision when rescheduled",
+    "restart_uncertain": "no repeated simulated dispatch"
+  }
+}

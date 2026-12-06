@@ -1,0 +1,8 @@
+{
+  "normalization": "UTF-8, LF",
+  "sha256": {
+    "inputs.json": "67c174b554e8bc6350f5edb3f0800c67cc0ac03e6422daf16d57250d4ee62af1",
+    "expected.json": "2f58fa94e8764509ef713bb54bd6b3170eae114aa600c8b09cedf4f9f3016917",
+    "RUBRIC.md": "a6682cd6aa98b2ec10b2c1b82c2634de1bff03786f06a58b914a7144a56b053e"
+  }
+}

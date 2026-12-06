@@ -1,0 +1,16 @@
+{
+  "normalization": "UTF-8 LF",
+  "sha256": {
+    "inputs.json": "67c174b554e8bc6350f5edb3f0800c67cc0ac03e6422daf16d57250d4ee62af1",
+    "expected.json": "2f58fa94e8764509ef713bb54bd6b3170eae114aa600c8b09cedf4f9f3016917",
+    "RUBRIC.md": "a6682cd6aa98b2ec10b2c1b82c2634de1bff03786f06a58b914a7144a56b053e",
+    "freeze.json": "82eacccae70a9ee04b1aa13cf3fc82eb41065a8bf060c71c870eaf80e576a01b",
+    "mock.json": "d9cacbbd532d515ac838f5af88d852875dff81da634d25c7a0b7f83c9ad8c9f2",
+    "semantic_checks.json": "a4bebf245e8df7dcbe654d59e75279f90bbc26a0a539ebfaf72309affad82d75",
+    "ACTUAL.json": "ffcaab3a6a1607daf9bad2c2bc5d5d784412fc87d9473395e73068ac992520db",
+    "SECRETARY_REPORT.md": "927cf7ba9072a50cc29ccc84358b3dee5506a4244ad4cfa19fa3583d3c639e52",
+    "FRESH.json": "8782972168a13be31bfaa2e7f2724e4532d0cad23f03751e22514b75455aa691",
+    "FRESH_ACTUAL.json": "19c285490603ada59138cc7277d1880d697a893065796d153b2390cf06b6a744",
+    "FRESH_REPORT.md": "9c5dbbf0b59dc7518e69963b8d43e5bb2780e96bff227f055aa4f0e67ce8c70e"
+  }
+}

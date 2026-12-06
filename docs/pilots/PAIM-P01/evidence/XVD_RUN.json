@@ -1,0 +1,27 @@
+{
+  "mode": "independent fresh CLI context",
+  "budget": {
+    "before_review_used_percent": [
+      33,
+      42
+    ],
+    "after_review_used_percent": [
+      35,
+      42
+    ],
+    "credit_balance_unchanged_during_review": true
+  },
+  "exit_code": 0,
+  "item_types": [
+    "agent_message"
+  ],
+  "usage": {
+    "input_tokens": 26525,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 983,
+    "reasoning_output_tokens": 123
+  },
+  "status": "COMPLETED",
+  "elapsed_seconds": 29.922
+}
