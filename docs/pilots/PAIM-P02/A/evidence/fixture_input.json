@@ -1,0 +1,27 @@
+{
+  "mode": "LOCAL_SYNTHETIC_FIXTURE",
+  "now": "2026-12-08T09:00:00Z",
+  "columns": ["id", "title", "priority", "rank", "dependencies", "deadline"],
+  "tasks": [
+    ["T01", "Подготовить образец", 50, 30, [], {"date": "2026-12-09"}],
+    ["T02", "Провести сверку", 95, 40, ["T01"], {"at": "2026-12-09T09:00:00+03:00", "zone": "Europe/Moscow"}],
+    ["T03", "Описать стенд", 70, 10, [], null],
+    ["T04", "Сверить перечень", 70, 10, [], null],
+    ["T05", "Проверить запись", 65, 20, ["T06"], null],
+    ["T06", "Согласовать запись", 64, 20, ["T05"], null]
+  ],
+  "create": ["T07", "Сохранить выводы", 20, 50, [], null],
+  "create_request": "mock-create-007",
+  "additional_source": {"provider": "synthetic-doc", "ref": "fixture-note-07", "revision": 2},
+  "result": {"commit": "0123456789abcdef0123456789abcdef01234567", "ref": "fixture://T01/result"},
+  "decisions": {"rework": "fixture://owner/rework-1", "accepted": "fixture://owner/accept-2"},
+  "expected": {
+    "initial_ready": ["T03", "T04", "T01"],
+    "while_result_under_review": ["T03", "T04"],
+    "after_dependency_accepted": ["T02", "T03", "T04"],
+    "after_manual_override": ["T04", "T02", "T03"],
+    "cycle": ["T05", "T06"],
+    "create_count": 7,
+    "lifecycle": ["create", "link_source", "edit", "close", "reopen", "close", "archive"]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "exit_codes": [
+    0,
+    0
+  ],
+  "elapsed_seconds": 0.978,
+  "deterministic_bytes": true,
+  "input_sha256": "ab8bd0f6684528c3991a3d029bf40e730ad3b11c67ac8c0d904fa5e3075d243d",
+  "actual_sha256": "8e49923eea2625e5ae97ae95b330846b0c0bd4bbe268349e9eec54ae979d32e7",
+  "utc": "2026-12-08T03:02:54.446809+00:00",
+  "checks": [
+    "deadlines_and_admission",
+    "dependency_cycle_and_stable_tie",
+    "done_rework_accept_and_override",
+    "export_restore",
+    "lifecycle_duplicate_and_reconcile",
+    "no_effect",
+    "reuse_a01"
+  ]
+}

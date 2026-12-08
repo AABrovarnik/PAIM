@@ -1,0 +1,501 @@
+{
+  "checks": {
+    "deadlines_and_admission": {
+      "admission": {
+        "deadline_unknown": false,
+        "fresh": true,
+        "partial": false,
+        "revoked": false,
+        "stale": false,
+        "unknown": false,
+        "version_conflict": false
+      },
+      "deadline_types": [
+        "date_only",
+        "instant_with_zone",
+        "unknown"
+      ]
+    },
+    "dependency_cycle_and_stable_tie": {
+      "cycle": [
+        "T05",
+        "T06"
+      ],
+      "initial": [
+        "T03",
+        "T04",
+        "T01"
+      ],
+      "order_independent": true
+    },
+    "done_rework_accept_and_override": {
+      "after_accept": [
+        "T02",
+        "T03",
+        "T04"
+      ],
+      "after_override": [
+        "T04",
+        "T02",
+        "T03"
+      ],
+      "during_review": [
+        "T03",
+        "T04"
+      ]
+    },
+    "export_restore": {
+      "same_data": true,
+      "same_queue": true,
+      "sha256": "9b4baaddce9eca8e1f2843ec98bef0460cd3744f75d4fea920efa3ac689311f2"
+    },
+    "lifecycle_duplicate_and_reconcile": {
+      "foreign_payload_rejected": true,
+      "purge": "NOT RUN",
+      "read": "T07",
+      "task_count": 7
+    },
+    "no_effect": {
+      "negative_probes": [
+        "socket.__new__",
+        "subprocess.Popen"
+      ],
+      "unexpected_attempts": []
+    },
+    "reuse_a01": {
+      "score": 57.0,
+      "unknown_urgency": null
+    }
+  },
+  "export": {
+    "chronology": [
+      {
+        "actor": "fixture-executor",
+        "fields_after": {
+          "result": {
+            "commit": "0123456789abcdef0123456789abcdef01234567",
+            "ref": "fixture://T01/result"
+          },
+          "status": "review"
+        },
+        "fields_before": {
+          "result": null,
+          "status": "queued"
+        },
+        "reason": "результат передан на проверку",
+        "task_id": "T01",
+        "timestamp_utc": "2026-12-08T09:00:00+00:00",
+        "type": "done",
+        "version_after": 2,
+        "version_before": 1
+      },
+      {
+        "actor": "fixture-owner",
+        "fields_after": {
+          "review_decision": "fixture://owner/rework-1",
+          "status": "rework"
+        },
+        "fields_before": {
+          "review_decision": null,
+          "status": "review"
+        },
+        "reason": "нужна повторная сверка",
+        "task_id": "T01",
+        "timestamp_utc": "2026-12-08T09:00:01+00:00",
+        "type": "rework",
+        "version_after": 3,
+        "version_before": 2
+      },
+      {
+        "actor": "fixture-executor",
+        "fields_after": {
+          "result": {
+            "commit": "0123456789abcdef0123456789abcdef01234567",
+            "ref": "fixture://T01/result-v2"
+          },
+          "status": "review"
+        },
+        "fields_before": {
+          "result": {
+            "commit": "0123456789abcdef0123456789abcdef01234567",
+            "ref": "fixture://T01/result"
+          },
+          "status": "rework"
+        },
+        "reason": "повторный результат передан",
+        "task_id": "T01",
+        "timestamp_utc": "2026-12-08T09:00:02+00:00",
+        "type": "done",
+        "version_after": 4,
+        "version_before": 3
+      },
+      {
+        "actor": "fixture-owner",
+        "fields_after": {
+          "acceptance": "fixture://owner/accept-2",
+          "status": "accepted"
+        },
+        "fields_before": {
+          "acceptance": null,
+          "status": "review"
+        },
+        "reason": "проверка результата завершена",
+        "task_id": "T01",
+        "timestamp_utc": "2026-12-08T09:00:03+00:00",
+        "type": "accept",
+        "version_after": 5,
+        "version_before": 4
+      },
+      {
+        "actor": "fixture-owner",
+        "fields_after": {
+          "override": true,
+          "rank": 0
+        },
+        "fields_before": {
+          "override": false,
+          "rank": 10
+        },
+        "reason": "раньше доступен стенд",
+        "task_id": "T04",
+        "timestamp_utc": "2026-12-08T09:00:04+00:00",
+        "type": "override",
+        "version_after": 2,
+        "version_before": 1
+      },
+      {
+        "actor": "fixture-transport",
+        "fields_after": {
+          "archived": false,
+          "deadline": null,
+          "deps": [],
+          "id": "T07",
+          "issue_id": "mock-issue:T07",
+          "issue_state": "open",
+          "override": false,
+          "owner": "fixture-executor",
+          "priority": 20,
+          "project_item_id": "mock-project-item:T07",
+          "rank": 50,
+          "sources": [
+            {
+              "provider": "synthetic",
+              "ref": "fixture:T07",
+              "revision": 1
+            }
+          ],
+          "status": "queued",
+          "title": "Сохранить выводы",
+          "version": 1
+        },
+        "reason": "создание с потерянным ответом",
+        "task_id": "T07",
+        "timestamp_utc": "2026-12-08T09:00:05+00:00",
+        "type": "create",
+        "version_after": 1,
+        "version_before": null
+      },
+      {
+        "actor": "fixture-executor",
+        "fields_after": {
+          "sources": [
+            {
+              "provider": "synthetic",
+              "ref": "fixture:T07",
+              "revision": 1
+            },
+            {
+              "provider": "synthetic-doc",
+              "ref": "fixture-note-07",
+              "revision": 2
+            }
+          ]
+        },
+        "fields_before": {
+          "sources": [
+            {
+              "provider": "synthetic",
+              "ref": "fixture:T07",
+              "revision": 1
+            }
+          ]
+        },
+        "reason": "второе свидетельство",
+        "task_id": "T07",
+        "timestamp_utc": "2026-12-08T09:00:06+00:00",
+        "type": "link_source",
+        "version_after": 2,
+        "version_before": 1
+      },
+      {
+        "actor": "fixture-executor",
+        "fields_after": {
+          "title": "Сохранить выводы испытания"
+        },
+        "fields_before": {
+          "title": "Сохранить выводы"
+        },
+        "reason": "уточнение заголовка",
+        "task_id": "T07",
+        "timestamp_utc": "2026-12-08T09:00:07+00:00",
+        "type": "edit",
+        "version_after": 3,
+        "version_before": 2
+      },
+      {
+        "actor": "fixture-executor",
+        "fields_after": {
+          "issue_state": "closed"
+        },
+        "fields_before": {
+          "issue_state": "open"
+        },
+        "reason": "цикл завершён",
+        "task_id": "T07",
+        "timestamp_utc": "2026-12-08T09:00:08+00:00",
+        "type": "close",
+        "version_after": 4,
+        "version_before": 3
+      },
+      {
+        "actor": "fixture-executor",
+        "fields_after": {
+          "issue_state": "open"
+        },
+        "fields_before": {
+          "issue_state": "closed"
+        },
+        "reason": "добавить пропущенную ссылку",
+        "task_id": "T07",
+        "timestamp_utc": "2026-12-08T09:00:09+00:00",
+        "type": "reopen",
+        "version_after": 5,
+        "version_before": 4
+      },
+      {
+        "actor": "fixture-executor",
+        "fields_after": {
+          "issue_state": "closed"
+        },
+        "fields_before": {
+          "issue_state": "open"
+        },
+        "reason": "ссылка проверена",
+        "task_id": "T07",
+        "timestamp_utc": "2026-12-08T09:00:10+00:00",
+        "type": "close",
+        "version_after": 6,
+        "version_before": 5
+      },
+      {
+        "actor": "fixture-owner",
+        "fields_after": {
+          "archived": true
+        },
+        "fields_before": {
+          "archived": false
+        },
+        "reason": "убрать из активного представления",
+        "task_id": "T07",
+        "timestamp_utc": "2026-12-08T09:00:11+00:00",
+        "type": "archive",
+        "version_after": 7,
+        "version_before": 6
+      }
+    ],
+    "receipts": {
+      "0a3406fa0388827b9c55caed16cd1d6ef3f2e12cc1d3427f2753d014a62f2b4a": {
+        "evidence": "mock-issue:T07",
+        "fingerprint": "283599a11a6194636233779b521ec98f257242eecc7a2edacfe1c2c58b6a248a",
+        "state": "reconciled",
+        "task_id": "T07"
+      }
+    },
+    "tasks": {
+      "T01": {
+        "acceptance": "fixture://owner/accept-2",
+        "archived": false,
+        "deadline": {
+          "date": "2026-12-09"
+        },
+        "deps": [],
+        "id": "T01",
+        "issue_id": "mock-issue:T01",
+        "issue_state": "open",
+        "override": false,
+        "owner": "fixture-executor",
+        "priority": 50,
+        "project_item_id": "mock-project-item:T01",
+        "rank": 30,
+        "result": {
+          "commit": "0123456789abcdef0123456789abcdef01234567",
+          "ref": "fixture://T01/result-v2"
+        },
+        "review_decision": "fixture://owner/rework-1",
+        "sources": [
+          {
+            "provider": "synthetic",
+            "ref": "fixture:T01",
+            "revision": 1
+          }
+        ],
+        "status": "accepted",
+        "title": "Подготовить образец",
+        "version": 5
+      },
+      "T02": {
+        "archived": false,
+        "deadline": {
+          "at": "2026-12-09T09:00:00+03:00",
+          "zone": "Europe/Moscow"
+        },
+        "deps": [
+          "T01"
+        ],
+        "id": "T02",
+        "issue_id": "mock-issue:T02",
+        "issue_state": "open",
+        "override": false,
+        "owner": "fixture-executor",
+        "priority": 95,
+        "project_item_id": "mock-project-item:T02",
+        "rank": 40,
+        "sources": [
+          {
+            "provider": "synthetic",
+            "ref": "fixture:T02",
+            "revision": 1
+          }
+        ],
+        "status": "queued",
+        "title": "Провести сверку",
+        "version": 1
+      },
+      "T03": {
+        "archived": false,
+        "deadline": null,
+        "deps": [],
+        "id": "T03",
+        "issue_id": "mock-issue:T03",
+        "issue_state": "open",
+        "override": false,
+        "owner": "fixture-executor",
+        "priority": 70,
+        "project_item_id": "mock-project-item:T03",
+        "rank": 10,
+        "sources": [
+          {
+            "provider": "synthetic",
+            "ref": "fixture:T03",
+            "revision": 1
+          }
+        ],
+        "status": "queued",
+        "title": "Описать стенд",
+        "version": 1
+      },
+      "T04": {
+        "archived": false,
+        "deadline": null,
+        "deps": [],
+        "id": "T04",
+        "issue_id": "mock-issue:T04",
+        "issue_state": "open",
+        "override": true,
+        "owner": "fixture-executor",
+        "priority": 70,
+        "project_item_id": "mock-project-item:T04",
+        "rank": 0,
+        "sources": [
+          {
+            "provider": "synthetic",
+            "ref": "fixture:T04",
+            "revision": 1
+          }
+        ],
+        "status": "queued",
+        "title": "Сверить перечень",
+        "version": 2
+      },
+      "T05": {
+        "archived": false,
+        "deadline": null,
+        "deps": [
+          "T06"
+        ],
+        "id": "T05",
+        "issue_id": "mock-issue:T05",
+        "issue_state": "open",
+        "override": false,
+        "owner": "fixture-executor",
+        "priority": 65,
+        "project_item_id": "mock-project-item:T05",
+        "rank": 20,
+        "sources": [
+          {
+            "provider": "synthetic",
+            "ref": "fixture:T05",
+            "revision": 1
+          }
+        ],
+        "status": "queued",
+        "title": "Проверить запись",
+        "version": 1
+      },
+      "T06": {
+        "archived": false,
+        "deadline": null,
+        "deps": [
+          "T05"
+        ],
+        "id": "T06",
+        "issue_id": "mock-issue:T06",
+        "issue_state": "open",
+        "override": false,
+        "owner": "fixture-executor",
+        "priority": 64,
+        "project_item_id": "mock-project-item:T06",
+        "rank": 20,
+        "sources": [
+          {
+            "provider": "synthetic",
+            "ref": "fixture:T06",
+            "revision": 1
+          }
+        ],
+        "status": "queued",
+        "title": "Согласовать запись",
+        "version": 1
+      },
+      "T07": {
+        "archived": true,
+        "deadline": null,
+        "deps": [],
+        "id": "T07",
+        "issue_id": "mock-issue:T07",
+        "issue_state": "closed",
+        "override": false,
+        "owner": "fixture-executor",
+        "priority": 20,
+        "project_item_id": "mock-project-item:T07",
+        "rank": 50,
+        "sources": [
+          {
+            "provider": "synthetic",
+            "ref": "fixture:T07",
+            "revision": 1
+          },
+          {
+            "provider": "synthetic-doc",
+            "ref": "fixture-note-07",
+            "revision": 2
+          }
+        ],
+        "status": "queued",
+        "title": "Сохранить выводы испытания",
+        "version": 7
+      }
+    }
+  },
+  "mode": "LOCAL_SYNTHETIC_FIXTURE"
+}
