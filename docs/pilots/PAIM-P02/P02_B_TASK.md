@@ -5,7 +5,7 @@
 |---|---|
 | ID | PAIM-P02-B |
 | Версия | 1.1 после ARCH-QA |
-| Статус | PREPARED / NOT STARTED; запуск не разрешён |
+| Статус | AUTHORIZED / NOT STARTED; запуск разрешён владельцем 08.12.2026 |
 | Исполнитель | Codex CLI, один координатор; независимый XVD |
 | Рабочая папка | `$HOME\Documents\ChatGPT\PAIM-ARCH` |
 | Репозиторий / ветка | AABrovarnik/PAIM / feature/paim-p02 |
@@ -48,7 +48,7 @@
 ## 5. План исполнения
 
 ### B0 — preflight и допуск
-Запуск только после отдельного решения владельца и передачи pinned ссылки. Безопасно синхронизировать origin feature/paim-p02 в существующей PAIM-ARCH: проверить git status/remote/SHA и отсутствие конфликтующих изменений, fetch и переключение без reset/force/merge main. При несовпадении scope/ветки или dirty tree остановить затронутую операцию и сообщить. Прочитать регламент и источники. Проверить доступную подписку, квоту, профиль и отсутствие дополнительных расходов. Отдельно отметить UNKNOWN для фактически недоступных данных.
+Решение владельца о запуске получено (OWNER_DECISION.md); запуск по pinned ссылке, без повторного согласования. Безопасно синхронизировать origin feature/paim-p02 в существующей PAIM-ARCH: проверить git status/remote/SHA и отсутствие конфликтующих изменений, fetch и переключение без reset/force/merge main. При несовпадении scope/ветки или dirty tree остановить затронутую операцию и сообщить. Прочитать регламент и источники. Проверить доступную подписку, квоту, профиль и отсутствие дополнительных расходов. Отдельно отметить UNKNOWN для фактически недоступных данных.
 
 ### B1 — дизайн, разделение и заморозка
 Holdout 24 сообщения: P0/negatives (отрицание, условие, обычная срочность), calendar proposal без явного приказа, несколько действий и связанный контекст, date-only/exact time/unknown zone, existing/duplicate/revision, conflict, injection/mixed benign, conditional, forbidden scope, unknown/partial/outage. Минимумы FR-03; группы пересекаются. Старые 20+10 используются только как development/replay.
@@ -120,4 +120,4 @@ Raw/visible/ready TP/FP/FN, точность источника/срока/ин�
 `B/REPORT.md`, `B/evidence/` (input/expected/rubric/config/batch/output freeze, hashes, separation/access, worker inputs/outputs, scoring strict/semantic, paired errors, faults, tests, XVD, resources), минимальный новый B overlay/schema/adapter. Публиковать только разрешённые артефакты в feature/paim-p02. Фактические команды, exit codes, источники, limits, coverage, UNKNOWN/NOT RUN. Verify remote SHA и readback. Никакого Drive Bridge.
 
 ## 10. Контрольные точки
-B0 owner launch → B1 freeze → B2 paired fresh → B3 score → B4 no-effect tests → B5 XVD/report/stop. При нарушении hard gate или scope остановить затронутую операцию; partial report. Не запускать P02-C/D, реальную интеграцию или новую корректирующую серию. Владелец рассматривает QA, условный выбор трекера и B отдельно.
+B0 owner launch → B1 freeze → B2 paired fresh → B3 score → B4 no-effect tests → B5 XVD/report/stop. При нарушении hard gate или scope остановить затронутую операцию; partial report. Не запускать P02-C/D, реальную интеграцию или новую корректирующую серию. QA, условный выбор трекера и запуск B утверждены владельцем. После отчёта — отдельная приёмка и решение о следующем этапе.
