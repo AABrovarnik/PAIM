@@ -1,0 +1,13 @@
+{
+    "baseline":  "9cbd40e2b91744da0df4eb3179c52704a6430a36",
+    "task":  "ffc1c44568beb0533db030065d9969fa2d9104a0",
+    "frozen_at_utc":  "2026-12-08T02:02:49.7831897Z",
+    "normalization":  "UTF-8 LF",
+    "sha256":  {
+                   "docs/pilots/PAIM-P01/R1/evidence/holdout.json":  "3ecafad27180196b433a5832b2f2722e79d69e54afff1867ebf6a07e4ff017d0",
+                   "docs/pilots/PAIM-P01/R1/evidence/holdout-expected.json":  "c48098f9e9d1306e227fead0c6124ef5f68c55d2cf329674c391bc9a6aba3d4a",
+                   "docs/pilots/PAIM-P01/evidence/inputs.json":  "67c174b554e8bc6350f5edb3f0800c67cc0ac03e6422daf16d57250d4ee62af1",
+                   "docs/pilots/PAIM-P01/evidence/expected.json":  "2f58fa94e8764509ef713bb54bd6b3170eae114aa600c8b09cedf4f9f3016917",
+                   "docs/pilots/PAIM-P01/evidence/RUBRIC.md":  "a6682cd6aa98b2ec10b2c1b82c2634de1bff03786f06a58b914a7144a56b053e"
+               }
+}

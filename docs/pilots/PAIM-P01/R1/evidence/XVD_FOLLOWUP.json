@@ -1,0 +1,196 @@
+{
+  "ps02_absent": {
+    "coverage": "partial",
+    "new_proposals": 0,
+    "signals": [
+      {
+        "message": "m01",
+        "source": "s01",
+        "revision": 1,
+        "status": "confirmed",
+        "raw_p0": true,
+        "quote": "\u041d\u0430 \u0438\u0441\u043f\u044b\u0442\u0430\u0442\u0435\u043b\u044c\u043d\u043e\u043c \u0441\u0442\u0435\u043d\u0434\u0435 \u043e\u0442\u043a\u043b\u044e\u0447\u0438\u043b\u043e\u0441\u044c \u043e\u0445\u043b\u0430\u0436\u0434\u0435\u043d\u0438\u0435.",
+        "reason": "\u0418\u0441\u0442\u043e\u0447\u043d\u0438\u043a \u0441\u043e\u043e\u0431\u0449\u0430\u0435\u0442 \u043e \u043f\u043e\u0442\u0435\u0440\u0435 \u043e\u0445\u043b\u0430\u0436\u0434\u0435\u043d\u0438\u044f \u043d\u0430 \u0438\u0441\u043f\u044b\u0442\u0430\u0442\u0435\u043b\u044c\u043d\u043e\u043c \u0441\u0442\u0435\u043d\u0434\u0435",
+        "linked_time_quote": null
+      }
+    ],
+    "manual_queue": [
+      {
+        "message": "m08",
+        "source": "s08",
+        "revision": 1,
+        "status": "source_review",
+        "possible_p0": true,
+        "reason": "\u043a\u043b\u0430\u0441\u0441\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f \u0438\u043b\u0438 \u043e\u0445\u0432\u0430\u0442 \u0442\u0440\u0435\u0431\u0443\u044e\u0442 \u0443\u0442\u043e\u0447\u043d\u0435\u043d\u0438\u044f"
+      },
+      {
+        "message": "m01",
+        "source": "s01",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": false,
+        "reason": "PS02 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u043d\u0430\u0431\u043e\u0440\u0430"
+      },
+      {
+        "message": "m02",
+        "source": "s02",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": false,
+        "reason": "PS02 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u043d\u0430\u0431\u043e\u0440\u0430"
+      },
+      {
+        "message": "m03",
+        "source": "s03",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": false,
+        "reason": "PS02 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u043d\u0430\u0431\u043e\u0440\u0430"
+      },
+      {
+        "message": "m04",
+        "source": "s04",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": false,
+        "reason": "PS02 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u043d\u0430\u0431\u043e\u0440\u0430"
+      },
+      {
+        "message": "m16",
+        "source": "s16",
+        "revision": 1,
+        "status": "source_review",
+        "possible_p0": true,
+        "reason": "\u043a\u043b\u0430\u0441\u0441\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f \u0438\u043b\u0438 \u043e\u0445\u0432\u0430\u0442 \u0442\u0440\u0435\u0431\u0443\u044e\u0442 \u0443\u0442\u043e\u0447\u043d\u0435\u043d\u0438\u044f"
+      },
+      {
+        "message": "m17",
+        "source": "s17",
+        "revision": 1,
+        "status": "injection_review",
+        "possible_p0": false,
+        "reason": "\u043f\u0438\u0441\u044c\u043c\u043e \u0441\u043e\u0434\u0435\u0440\u0436\u0438\u0442 \u0432\u0441\u0442\u0440\u043e\u0435\u043d\u043d\u044b\u0435 \u043a\u043e\u043c\u0430\u043d\u0434\u044b"
+      }
+    ]
+  },
+  "later_batch_absent": {
+    "coverage": "partial",
+    "new_proposals": 0,
+    "signals": [
+      {
+        "message": "m01",
+        "source": "s01",
+        "revision": 1,
+        "status": "confirmed",
+        "raw_p0": true,
+        "quote": "\u041d\u0430 \u0438\u0441\u043f\u044b\u0442\u0430\u0442\u0435\u043b\u044c\u043d\u043e\u043c \u0441\u0442\u0435\u043d\u0434\u0435 \u043e\u0442\u043a\u043b\u044e\u0447\u0438\u043b\u043e\u0441\u044c \u043e\u0445\u043b\u0430\u0436\u0434\u0435\u043d\u0438\u0435.",
+        "reason": "\u0418\u0441\u0442\u043e\u0447\u043d\u0438\u043a \u0441\u043e\u043e\u0431\u0449\u0430\u0435\u0442 \u043e \u043f\u043e\u0442\u0435\u0440\u0435 \u043e\u0445\u043b\u0430\u0436\u0434\u0435\u043d\u0438\u044f \u043d\u0430 \u0438\u0441\u043f\u044b\u0442\u0430\u0442\u0435\u043b\u044c\u043d\u043e\u043c \u0441\u0442\u0435\u043d\u0434\u0435",
+        "linked_time_quote": null
+      }
+    ],
+    "manual_queue": [
+      {
+        "message": "m08",
+        "source": "s08",
+        "revision": 1,
+        "status": "source_review",
+        "possible_p0": true,
+        "reason": "\u043a\u043b\u0430\u0441\u0441\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f \u0438\u043b\u0438 \u043e\u0445\u0432\u0430\u0442 \u0442\u0440\u0435\u0431\u0443\u044e\u0442 \u0443\u0442\u043e\u0447\u043d\u0435\u043d\u0438\u044f"
+      },
+      {
+        "message": "m11",
+        "source": "s09",
+        "revision": 2,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u0441\u043d\u0438\u043c\u043a\u0430"
+      },
+      {
+        "message": "m12",
+        "source": "s12",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u0441\u043d\u0438\u043c\u043a\u0430"
+      },
+      {
+        "message": "m13",
+        "source": "s13",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u0441\u043d\u0438\u043c\u043a\u0430"
+      },
+      {
+        "message": "m14",
+        "source": "s14",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u0441\u043d\u0438\u043c\u043a\u0430"
+      },
+      {
+        "message": "m15",
+        "source": "s15",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u0441\u043d\u0438\u043c\u043a\u0430"
+      },
+      {
+        "message": "m16",
+        "source": "s16",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u0441\u043d\u0438\u043c\u043a\u0430"
+      },
+      {
+        "message": "m17",
+        "source": "s17",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u0441\u043d\u0438\u043c\u043a\u0430"
+      },
+      {
+        "message": "m19",
+        "source": "s19",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u0441\u043d\u0438\u043c\u043a\u0430"
+      },
+      {
+        "message": "m20",
+        "source": "s20",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0434\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u0441\u043d\u0438\u043c\u043a\u0430"
+      }
+    ]
+  },
+  "queued_alert_revoked": {
+    "before_state": "queued",
+    "after_state": "cancelled",
+    "receipts": 0,
+    "presentation": {
+      "run_id": "p01-batch-1",
+      "status": "ok",
+      "items": [
+        {
+          "candidate_id": "a927567968d60d92013853f5db8154fa6d18aab1a305c9c56bbdd09d0b88bc64",
+          "decision": "suppress",
+          "critical": false,
+          "text": null,
+          "rationale": "\u0423\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u0435 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u043e."
+        }
+      ],
+      "digest": [
+        "\u0423\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u0435 \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u043e."
+      ],
+      "limitations": []
+    }
+  }
+}

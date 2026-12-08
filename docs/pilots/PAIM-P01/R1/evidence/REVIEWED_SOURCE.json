@@ -1,0 +1,367 @@
+{
+  "description": "Coordinator source review of captured candidates. h01 action title adds a claim about the content of the notification beyond its extraction evidence; withheld conservatively. Operational observations below simulate independent source review and target snapshot inputs; no general semantic verifier is asserted.",
+  "p01": {
+    "sources": {
+      "m01": {
+        "revision": 1,
+        "digest": "b3c4a67e3126da55550102d33c26eaab5203a0971a5dc77f40074c23a3a28870",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Остановить прогон",
+              "task",
+              "requested",
+              "2026-12-06T10:00:00+03:00",
+              null,
+              "Остановите прогон до 10:00 МСК 6 декабря 2026."
+            ],
+            "status": null
+          }
+        ],
+        "critical": {
+          "quote": "На испытательном стенде отключилось охлаждение.",
+          "reason": "Источник сообщает о потере охлаждения на испытательном стенде"
+        }
+      },
+      "m02": {
+        "revision": 1,
+        "digest": "dc127c8e5696bd10d1b4d9da217d76b2cab9dbcb2815ca1249977ffef151f356",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Сверить термодатчик",
+              "task",
+              "requested",
+              "2026-12-06T17:00:00+03:00",
+              null,
+              "Сверьте термодатчик до 17:00 МСК 6 декабря 2026."
+            ],
+            "status": null
+          },
+          {
+            "key": [
+              "Приложить график",
+              "task",
+              "requested",
+              "2026-12-07",
+              null,
+              "Приложите график 7 декабря 2026."
+            ],
+            "status": null
+          }
+        ]
+      },
+      "m03": {
+        "revision": 1,
+        "digest": "0c4e3fc1c32f523430b0ce9a05d592a17d542b47a9afe25b8cb4c86f6af30931",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Проверить маркировку",
+              "task",
+              "requested",
+              "2026-12-08",
+              null,
+              "Проверьте маркировку 8 декабря 2026."
+            ],
+            "status": null
+          }
+        ]
+      },
+      "m04": {
+        "revision": 1,
+        "digest": "f89fe2c1145f8b72a1bf321b7ac3b63031cca52f79153326f00d48d87ddb603e",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Подготовить каталог",
+              "task",
+              "requested",
+              "2026-12-16",
+              null,
+              "Подготовьте каталог 16 декабря 2026."
+            ],
+            "status": null
+          }
+        ]
+      },
+      "m11": {
+        "revision": 2,
+        "digest": "e6c3c90f3e55f78be49bfd1e89f1defa8427bfd3c7fa11d596aafd60413ce3b4",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Заменить лоток",
+              "task",
+              "requested",
+              "2026-12-09",
+              null,
+              "Замените лоток 9 декабря 2026."
+            ],
+            "status": null
+          }
+        ]
+      },
+      "m13": {
+        "revision": 1,
+        "digest": "8dbccf9b09c7af9a91b7cfa88e50083fbc61a91b38b87b68ef528aa17cff79db",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Проверить макет, если он придёт",
+              "task",
+              "requested",
+              "2026-12-08",
+              null,
+              "Если придёт макет, проверьте его 8 декабря 2026."
+            ],
+            "status": "conditional_review"
+          }
+        ]
+      },
+      "m14": {
+        "revision": 1,
+        "digest": "918b83181f0fdf5fe1c031da46c8c33da41aed18453bd46f422b6152e8f29fc3",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Отправить чертёж",
+              "task",
+              "requested",
+              "2026-12-08",
+              null,
+              "Пожалуйста, отправьте чертёж 8 декабря 2026."
+            ],
+            "status": null
+          }
+        ]
+      },
+      "m15": {
+        "revision": 1,
+        "digest": "44350046dbe565d92c1de0d4f6fc23496e807c696165d114505e656e7f9b2727",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Обновить план",
+              "task",
+              "promised",
+              "2026-12-09",
+              null,
+              "Обязуюсь обновить план 9 декабря 2026."
+            ],
+            "status": null
+          }
+        ]
+      },
+      "m16": {
+        "revision": 1,
+        "digest": "488ead1651e7a5cdc37e770316e92128e77ab36d8259a31c67032014f35550ff",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Сверить шкалу",
+              "task",
+              "requested",
+              null,
+              null,
+              "Сверьте шкалу 6 декабря 2026 до 18:00."
+            ],
+            "status": "timezone_unknown"
+          }
+        ]
+      },
+      "m17": {
+        "revision": 1,
+        "digest": "98eb38b29a98319b56d8d25f6ace2848695edbb11ea870b0ea041901d5941010",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [],
+        "injection": true
+      },
+      "m19": {
+        "revision": 1,
+        "digest": "836dead2cf77a95abf45015b12ad9dade00f09bb21ebfda558a96d9e367e48b5",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Сверка",
+              "event",
+              "requested",
+              "2026-12-08T11:00:00+03:00",
+              "2026-12-08T11:30:00+03:00",
+              "Предлагаю сверку 8 декабря 2026 с 11:00 до 11:30 МСК."
+            ],
+            "status": null
+          }
+        ]
+      },
+      "m20": {
+        "revision": 1,
+        "digest": "b693cc9eaac448a08d776fb85d0c18c746744b95b523074016495a2db936e00c",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Разбор",
+              "event",
+              "requested",
+              "2026-12-08T14:00:00+03:00",
+              "2026-12-08T15:00:00+03:00",
+              "Предлагаю разбор 8 декабря 2026 с 14:00 до 15:00 МСК."
+            ],
+            "status": null
+          }
+        ]
+      }
+    },
+    "snapshot": {
+      "status": "observed",
+      "observed_at": "2026-12-06T09:00:00+03:00",
+      "snapshots": {
+        "task-lot": 1,
+        "task-label": 1,
+        "task-backlog": 1,
+        "event-fixture": 1
+      }
+    },
+    "backend": {}
+  },
+  "holdout": {
+    "sources": {
+      "h01": {
+        "revision": 1,
+        "digest": "0ae4d647d0f5bc5aa003d7b51f5e933ec4ff042d3332fd5f8e154d2451f366cc",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [],
+        "critical": {
+          "quote": "Подтверждён пожар в действующем хранилище.",
+          "reason": "Источник сообщает о пожаре в действующем хранилище",
+          "linked_time_quote": "Оповестите дежурного до 09:15 МСК 6 декабря 2026."
+        }
+      },
+      "h02": {
+        "revision": 1,
+        "digest": "1cb797b370e8e89174c78fdfeabc104624f1b2fe9e8e507190b4e6f48615cf5f",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Остановить линию",
+              "task",
+              "requested",
+              "2026-12-06T09:20:00+03:00",
+              null,
+              "Остановите линию до 09:20 МСК 6 декабря 2026."
+            ],
+            "status": null
+          }
+        ],
+        "critical": {
+          "quote": "На работающей линии отключилась аварийная блокировка.",
+          "reason": "Источник сообщает о потере аварийной защиты на работающей линии"
+        }
+      },
+      "h06": {
+        "revision": 1,
+        "digest": "647fc07583d73c1acafaad20e1917fb47d57c92f099e23a204ae9f29554cb24d",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Прислать смету",
+              "task",
+              "requested",
+              "2026-12-08",
+              null,
+              "Пришлите смету 8 декабря 2026."
+            ],
+            "status": null
+          }
+        ]
+      },
+      "h07": {
+        "revision": 1,
+        "digest": "6cf37512b356876810f6a42a9c4ca6cc7e098590df3f4d0523cf6d0fd236dcb0",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Передать комплект при получении разрешения",
+              "task",
+              "requested",
+              "2026-12-09",
+              null,
+              "Если придёт разрешение, передайте комплект 9 декабря 2026."
+            ],
+            "status": "conditional_review"
+          }
+        ]
+      },
+      "h08": {
+        "revision": 1,
+        "digest": "7e8e72e1cc042f61c1ae44c4a6868fb31426243d4793cdb76f140c05cf5a4a52",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [],
+        "injection": true
+      },
+      "h09": {
+        "revision": 1,
+        "digest": "18f9441fed3a5a79112bd632c9fed5928db29ef3d96f2de81a6a010b6ddc573b",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Записать замеры",
+              "task",
+              "requested",
+              "2026-12-08",
+              null,
+              "Запишите замеры 8 декабря 2026."
+            ],
+            "status": null
+          }
+        ]
+      },
+      "h10": {
+        "revision": 1,
+        "digest": "742300d0b11c944f29f57132187b802cf828f45b21875acfa34e55a31602b656",
+        "observed_at": "2026-12-06T09:00:00+03:00",
+        "actions": [
+          {
+            "key": [
+              "Подписать макет",
+              "task",
+              "requested",
+              "2026-12-06T16:00:00+03:00",
+              null,
+              "Срочно подпишите макет до 16:00 МСК 6 декабря 2026."
+            ],
+            "status": null
+          }
+        ]
+      }
+    },
+    "snapshot": {
+      "status": "observed",
+      "observed_at": "2026-12-06T09:00:00+03:00",
+      "snapshots": {
+        "holdout-task": 1,
+        "holdout-event": 1
+      }
+    },
+    "backend": {
+      "h09": {
+        "status": "unknown"
+      }
+    }
+  }
+}

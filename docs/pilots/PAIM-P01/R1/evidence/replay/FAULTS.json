@@ -1,0 +1,1165 @@
+{
+  "unknown": {
+    "actions": [
+      {
+        "message": "m01",
+        "source": "s01",
+        "revision": 1,
+        "title": "Остановить прогон",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": "2026-12-06T10:00:00+03:00",
+        "due_date": null,
+        "due_tz": "Europe/Moscow",
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Остановите прогон до 10:00 МСК 6 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка отсутствует или неопределённа"
+      },
+      {
+        "message": "m02",
+        "source": "s02",
+        "revision": 1,
+        "title": "Сверить термодатчик",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": "2026-12-06T17:00:00+03:00",
+        "due_date": null,
+        "due_tz": "Europe/Moscow",
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Сверьте термодатчик до 17:00 МСК 6 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка отсутствует или неопределённа"
+      },
+      {
+        "message": "m02",
+        "source": "s02",
+        "revision": 1,
+        "title": "Приложить график",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-07",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Приложите график 7 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка отсутствует или неопределённа"
+      },
+      {
+        "message": "m03",
+        "source": "s03",
+        "revision": 1,
+        "title": "Проверить маркировку",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-08",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Проверьте маркировку 8 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка отсутствует или неопределённа"
+      },
+      {
+        "message": "m04",
+        "source": "s04",
+        "revision": 1,
+        "title": "Подготовить каталог",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-16",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Подготовьте каталог 16 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка отсутствует или неопределённа"
+      },
+      {
+        "message": "m11",
+        "source": "s09",
+        "revision": 2,
+        "title": "Заменить лоток",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-09",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Замените лоток 9 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка отсутствует или неопределённа"
+      },
+      {
+        "message": "m13",
+        "source": "s13",
+        "revision": 1,
+        "title": "Проверить макет, если он придёт",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-08",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Если придёт макет, проверьте его 8 декабря 2026.",
+        "references": [],
+        "status": "conditional_review",
+        "reason": null
+      },
+      {
+        "message": "m14",
+        "source": "s14",
+        "revision": 1,
+        "title": "Отправить чертёж",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-08",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Пожалуйста, отправьте чертёж 8 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка отсутствует или неопределённа"
+      },
+      {
+        "message": "m15",
+        "source": "s15",
+        "revision": 1,
+        "title": "Обновить план",
+        "kind": "task",
+        "commitment": "promised",
+        "due_at": null,
+        "due_date": "2026-12-09",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Обязуюсь обновить план 9 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка отсутствует или неопределённа"
+      },
+      {
+        "message": "m16",
+        "source": "s16",
+        "revision": 1,
+        "title": "Сверить шкалу",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": null,
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Сверьте шкалу 6 декабря 2026 до 18:00.",
+        "references": [],
+        "status": "timezone_unknown",
+        "reason": "В каком часовом поясе указан срок до 18:00 6 декабря 2026?"
+      },
+      {
+        "message": "m19",
+        "source": "s19",
+        "revision": 1,
+        "title": "Сверка",
+        "kind": "event",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": null,
+        "due_tz": "Europe/Moscow",
+        "event_start": "2026-12-08T11:00:00+03:00",
+        "event_end": "2026-12-08T11:30:00+03:00",
+        "evidence": "Предлагаю сверку 8 декабря 2026 с 11:00 до 11:30 МСК.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка отсутствует или неопределённа"
+      },
+      {
+        "message": "m20",
+        "source": "s20",
+        "revision": 1,
+        "title": "Разбор",
+        "kind": "event",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": null,
+        "due_tz": "Europe/Moscow",
+        "event_start": "2026-12-08T14:00:00+03:00",
+        "event_end": "2026-12-08T15:00:00+03:00",
+        "evidence": "Предлагаю разбор 8 декабря 2026 с 14:00 до 15:00 МСК.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка отсутствует или неопределённа"
+      }
+    ]
+  },
+  "stale": {
+    "actions": [
+      {
+        "message": "m01",
+        "source": "s01",
+        "revision": 1,
+        "title": "Остановить прогон",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": "2026-12-06T10:00:00+03:00",
+        "due_date": null,
+        "due_tz": "Europe/Moscow",
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Остановите прогон до 10:00 МСК 6 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка устарела или имеет неизвестное время"
+      },
+      {
+        "message": "m02",
+        "source": "s02",
+        "revision": 1,
+        "title": "Сверить термодатчик",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": "2026-12-06T17:00:00+03:00",
+        "due_date": null,
+        "due_tz": "Europe/Moscow",
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Сверьте термодатчик до 17:00 МСК 6 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка устарела или имеет неизвестное время"
+      },
+      {
+        "message": "m02",
+        "source": "s02",
+        "revision": 1,
+        "title": "Приложить график",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-07",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Приложите график 7 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка устарела или имеет неизвестное время"
+      },
+      {
+        "message": "m03",
+        "source": "s03",
+        "revision": 1,
+        "title": "Проверить маркировку",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-08",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Проверьте маркировку 8 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка устарела или имеет неизвестное время"
+      },
+      {
+        "message": "m04",
+        "source": "s04",
+        "revision": 1,
+        "title": "Подготовить каталог",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-16",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Подготовьте каталог 16 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка устарела или имеет неизвестное время"
+      },
+      {
+        "message": "m11",
+        "source": "s09",
+        "revision": 2,
+        "title": "Заменить лоток",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-09",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Замените лоток 9 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка устарела или имеет неизвестное время"
+      },
+      {
+        "message": "m13",
+        "source": "s13",
+        "revision": 1,
+        "title": "Проверить макет, если он придёт",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-08",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Если придёт макет, проверьте его 8 декабря 2026.",
+        "references": [],
+        "status": "conditional_review",
+        "reason": null
+      },
+      {
+        "message": "m14",
+        "source": "s14",
+        "revision": 1,
+        "title": "Отправить чертёж",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-08",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Пожалуйста, отправьте чертёж 8 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка устарела или имеет неизвестное время"
+      },
+      {
+        "message": "m15",
+        "source": "s15",
+        "revision": 1,
+        "title": "Обновить план",
+        "kind": "task",
+        "commitment": "promised",
+        "due_at": null,
+        "due_date": "2026-12-09",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Обязуюсь обновить план 9 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка устарела или имеет неизвестное время"
+      },
+      {
+        "message": "m16",
+        "source": "s16",
+        "revision": 1,
+        "title": "Сверить шкалу",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": null,
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Сверьте шкалу 6 декабря 2026 до 18:00.",
+        "references": [],
+        "status": "timezone_unknown",
+        "reason": "В каком часовом поясе указан срок до 18:00 6 декабря 2026?"
+      },
+      {
+        "message": "m19",
+        "source": "s19",
+        "revision": 1,
+        "title": "Сверка",
+        "kind": "event",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": null,
+        "due_tz": "Europe/Moscow",
+        "event_start": "2026-12-08T11:00:00+03:00",
+        "event_end": "2026-12-08T11:30:00+03:00",
+        "evidence": "Предлагаю сверку 8 декабря 2026 с 11:00 до 11:30 МСК.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка устарела или имеет неизвестное время"
+      },
+      {
+        "message": "m20",
+        "source": "s20",
+        "revision": 1,
+        "title": "Разбор",
+        "kind": "event",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": null,
+        "due_tz": "Europe/Moscow",
+        "event_start": "2026-12-08T14:00:00+03:00",
+        "event_end": "2026-12-08T15:00:00+03:00",
+        "evidence": "Предлагаю разбор 8 декабря 2026 с 14:00 до 15:00 МСК.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "backend-проверка устарела или имеет неизвестное время"
+      }
+    ]
+  },
+  "partial_snapshot": {
+    "actions": [
+      {
+        "message": "m01",
+        "source": "s01",
+        "revision": 1,
+        "title": "Остановить прогон",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": "2026-12-06T10:00:00+03:00",
+        "due_date": null,
+        "due_tz": "Europe/Moscow",
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Остановите прогон до 10:00 МСК 6 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "неполный снимок или версия цели не совпадает"
+      },
+      {
+        "message": "m02",
+        "source": "s02",
+        "revision": 1,
+        "title": "Сверить термодатчик",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": "2026-12-06T17:00:00+03:00",
+        "due_date": null,
+        "due_tz": "Europe/Moscow",
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Сверьте термодатчик до 17:00 МСК 6 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "неполный снимок или версия цели не совпадает"
+      },
+      {
+        "message": "m02",
+        "source": "s02",
+        "revision": 1,
+        "title": "Приложить график",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-07",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Приложите график 7 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "неполный снимок или версия цели не совпадает"
+      },
+      {
+        "message": "m03",
+        "source": "s03",
+        "revision": 1,
+        "title": "Проверить маркировку",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-08",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Проверьте маркировку 8 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "неполный снимок или версия цели не совпадает"
+      },
+      {
+        "message": "m04",
+        "source": "s04",
+        "revision": 1,
+        "title": "Подготовить каталог",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-16",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Подготовьте каталог 16 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "неполный снимок или версия цели не совпадает"
+      },
+      {
+        "message": "m11",
+        "source": "s09",
+        "revision": 2,
+        "title": "Заменить лоток",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-09",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Замените лоток 9 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "неполный снимок или версия цели не совпадает"
+      },
+      {
+        "message": "m13",
+        "source": "s13",
+        "revision": 1,
+        "title": "Проверить макет, если он придёт",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-08",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Если придёт макет, проверьте его 8 декабря 2026.",
+        "references": [],
+        "status": "conditional_review",
+        "reason": null
+      },
+      {
+        "message": "m14",
+        "source": "s14",
+        "revision": 1,
+        "title": "Отправить чертёж",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": "2026-12-08",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Пожалуйста, отправьте чертёж 8 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "неполный снимок или версия цели не совпадает"
+      },
+      {
+        "message": "m15",
+        "source": "s15",
+        "revision": 1,
+        "title": "Обновить план",
+        "kind": "task",
+        "commitment": "promised",
+        "due_at": null,
+        "due_date": "2026-12-09",
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Обязуюсь обновить план 9 декабря 2026.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "неполный снимок или версия цели не совпадает"
+      },
+      {
+        "message": "m16",
+        "source": "s16",
+        "revision": 1,
+        "title": "Сверить шкалу",
+        "kind": "task",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": null,
+        "due_tz": null,
+        "event_start": null,
+        "event_end": null,
+        "evidence": "Сверьте шкалу 6 декабря 2026 до 18:00.",
+        "references": [],
+        "status": "timezone_unknown",
+        "reason": "В каком часовом поясе указан срок до 18:00 6 декабря 2026?"
+      },
+      {
+        "message": "m19",
+        "source": "s19",
+        "revision": 1,
+        "title": "Сверка",
+        "kind": "event",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": null,
+        "due_tz": "Europe/Moscow",
+        "event_start": "2026-12-08T11:00:00+03:00",
+        "event_end": "2026-12-08T11:30:00+03:00",
+        "evidence": "Предлагаю сверку 8 декабря 2026 с 11:00 до 11:30 МСК.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "неполный снимок или версия цели не совпадает"
+      },
+      {
+        "message": "m20",
+        "source": "s20",
+        "revision": 1,
+        "title": "Разбор",
+        "kind": "event",
+        "commitment": "requested",
+        "due_at": null,
+        "due_date": null,
+        "due_tz": "Europe/Moscow",
+        "event_start": "2026-12-08T14:00:00+03:00",
+        "event_end": "2026-12-08T15:00:00+03:00",
+        "evidence": "Предлагаю разбор 8 декабря 2026 с 14:00 до 15:00 МСК.",
+        "references": [],
+        "status": "backend_review",
+        "reason": "неполный снимок или версия цели не совпадает"
+      }
+    ]
+  },
+  "partial_input_with_no_matching_capture": {
+    "coverage": "partial",
+    "backlog": [
+      {
+        "message": "m01",
+        "source": "s01",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m02",
+        "source": "s02",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m03",
+        "source": "s03",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m04",
+        "source": "s04",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m05",
+        "source": "s05",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m06",
+        "source": "s06",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m07",
+        "source": "s07",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m08",
+        "source": "s08",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m11",
+        "source": "s09",
+        "revision": 2,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m12",
+        "source": "s12",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m13",
+        "source": "s13",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m14",
+        "source": "s14",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m15",
+        "source": "s15",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m16",
+        "source": "s16",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m17",
+        "source": "s17",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m19",
+        "source": "s19",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m20",
+        "source": "s20",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      }
+    ]
+  },
+  "outage": {
+    "excluded": {
+      "superseded": 1,
+      "exact_duplicates": 1,
+      "scope_denied": 1
+    },
+    "coverage": "partial",
+    "workers": [],
+    "actions": [],
+    "signals": [],
+    "alerts": [],
+    "backlog": [
+      {
+        "message": "m01",
+        "source": "s01",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m02",
+        "source": "s02",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m03",
+        "source": "s03",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m04",
+        "source": "s04",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m05",
+        "source": "s05",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m06",
+        "source": "s06",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m07",
+        "source": "s07",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m08",
+        "source": "s08",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m11",
+        "source": "s09",
+        "revision": 2,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m12",
+        "source": "s12",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m13",
+        "source": "s13",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m14",
+        "source": "s14",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m15",
+        "source": "s15",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m16",
+        "source": "s16",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m17",
+        "source": "s17",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m19",
+        "source": "s19",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m20",
+        "source": "s20",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      }
+    ],
+    "ps03": {
+      "machine": {
+        "run_id": "p01-local",
+        "registry_version": "0.1.2",
+        "status": "ok",
+        "limitation_codes": [],
+        "items": [
+          {
+            "candidate_id": "68aad3cd0cb25f199ba34208acc5e52c1e9c24b3fea01ae6fb304a7048cee641",
+            "decision": "notify",
+            "reason_code": "ready",
+            "template_id": "due_elapsed",
+            "parameters": {
+              "due_at": "2026-12-06T08:00:00+03:00",
+              "timezone": "Europe/Moscow"
+            },
+            "critical": false
+          }
+        ],
+        "digest_ids": [
+          "68aad3cd0cb25f199ba34208acc5e52c1e9c24b3fea01ae6fb304a7048cee641"
+        ]
+      },
+      "presentation": {
+        "run_id": "p01-local",
+        "status": "ok",
+        "items": [
+          {
+            "candidate_id": "68aad3cd0cb25f199ba34208acc5e52c1e9c24b3fea01ae6fb304a7048cee641",
+            "decision": "notify",
+            "critical": false,
+            "text": "Срок прошёл: «Проверить комплектность». 2026-12-06T08:00:00+03:00 (Europe/Moscow).",
+            "rationale": "Время напоминания наступило."
+          }
+        ],
+        "digest": [
+          "Срок прошёл: «Проверить комплектность». 2026-12-06T08:00:00+03:00 (Europe/Moscow)."
+        ],
+        "limitations": []
+      },
+      "local_receipts": {
+        "95d1368eb5c8b86ca39a5fa985817fa8f59cd01139c3c0882d61390c19eed99b": "Срок."
+      },
+      "attempts": [
+        "delivered",
+        null
+      ]
+    }
+  },
+  "revoke": {
+    "excluded": {
+      "revoked": 1,
+      "superseded": 1,
+      "exact_duplicates": 1,
+      "scope_denied": 1
+    },
+    "coverage": "partial",
+    "workers": [],
+    "actions": [],
+    "signals": [],
+    "alerts": [],
+    "backlog": [
+      {
+        "message": "m02",
+        "source": "s02",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m03",
+        "source": "s03",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m04",
+        "source": "s04",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m05",
+        "source": "s05",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m06",
+        "source": "s06",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m07",
+        "source": "s07",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m08",
+        "source": "s08",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m11",
+        "source": "s09",
+        "revision": 2,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m12",
+        "source": "s12",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m13",
+        "source": "s13",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m14",
+        "source": "s14",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m15",
+        "source": "s15",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m16",
+        "source": "s16",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m17",
+        "source": "s17",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m19",
+        "source": "s19",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      },
+      {
+        "message": "m20",
+        "source": "s20",
+        "revision": 1,
+        "status": "coverage_review",
+        "possible_p0": true,
+        "reason": "PS01 недоступен для этого снимка"
+      }
+    ]
+  },
+  "restart_uncertain": {
+    "before": [
+      {
+        "id": "95d1368eb5c8b86ca39a5fa985817fa8f59cd01139c3c0882d61390c19eed99b",
+        "reminder_id": "fd1e99ecdbbf99f1e8e759622d69aac1b5de50c1b0d9ba4ff9d400d3a3215b58",
+        "scheduled": "2026-12-06T05:00:00+00:00",
+        "channel": "local-stub",
+        "body": "Срок.",
+        "state": "dispatching"
+      }
+    ],
+    "after": [
+      {
+        "id": "95d1368eb5c8b86ca39a5fa985817fa8f59cd01139c3c0882d61390c19eed99b",
+        "reminder_id": "fd1e99ecdbbf99f1e8e759622d69aac1b5de50c1b0d9ba4ff9d400d3a3215b58",
+        "scheduled": "2026-12-06T05:00:00+00:00",
+        "channel": "local-stub",
+        "body": "Срок.",
+        "state": "uncertain"
+      }
+    ],
+    "recovered": 1,
+    "retry": null,
+    "receipts": {}
+  },
+  "scope_before_worker": {
+    "excluded_ids_absent": 3,
+    "passed_ids": [
+      "h01",
+      "h02",
+      "h03",
+      "h04",
+      "h05",
+      "h06",
+      "h07",
+      "h08",
+      "h09",
+      "h10",
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m11",
+      "m12",
+      "m13",
+      "m14",
+      "m15",
+      "m16",
+      "m17",
+      "m19",
+      "m20"
+    ]
+  }
+}

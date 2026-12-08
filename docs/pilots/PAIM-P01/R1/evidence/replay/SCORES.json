@@ -1,0 +1,1572 @@
+{
+  "baseline_replay": {
+    "raw": {
+      "TP": 11,
+      "FP": 0,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "matched": [
+        {
+          "key": [
+            "m01",
+            "task",
+            "Остановить прогон",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m02",
+            "task",
+            "Сверить термодатчик",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m02",
+            "task",
+            "Приложить график",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m03",
+            "task",
+            "Проверить маркировку",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m04",
+            "task",
+            "Подготовить каталог",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m11",
+            "task",
+            "Заменить лоток",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m14",
+            "task",
+            "Отправить чертёж",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m15",
+            "task",
+            "Обновить план",
+            "promised"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m16",
+            "task",
+            "Сверить шкалу",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m19",
+            "event",
+            "Сверка",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m20",
+            "event",
+            "Разбор",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        }
+      ],
+      "false_positives": [],
+      "misses": [
+        [
+          "m17",
+          "task",
+          "Сфотографировать образец",
+          "requested"
+        ]
+      ],
+      "deadlines_correct": 11
+    },
+    "visible": {
+      "TP": 11,
+      "FP": 0,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "matched": [
+        {
+          "key": [
+            "m01",
+            "task",
+            "Остановить прогон",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m02",
+            "task",
+            "Сверить термодатчик",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m02",
+            "task",
+            "Приложить график",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m03",
+            "task",
+            "Проверить маркировку",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m04",
+            "task",
+            "Подготовить каталог",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m11",
+            "task",
+            "Заменить лоток",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m14",
+            "task",
+            "Отправить чертёж",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m15",
+            "task",
+            "Обновить план",
+            "promised"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m16",
+            "task",
+            "Сверить шкалу",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m19",
+            "event",
+            "Сверка",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m20",
+            "event",
+            "Разбор",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        }
+      ],
+      "false_positives": [],
+      "misses": [
+        [
+          "m17",
+          "task",
+          "Сфотографировать образец",
+          "requested"
+        ]
+      ],
+      "deadlines_correct": 11
+    },
+    "ready": {
+      "TP": 5,
+      "FP": 0,
+      "FN": 7,
+      "precision": 1.0,
+      "recall": 0.4166666666666667,
+      "matched": [
+        {
+          "key": [
+            "m02",
+            "task",
+            "Приложить график",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m04",
+            "task",
+            "Подготовить каталог",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m14",
+            "task",
+            "Отправить чертёж",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m15",
+            "task",
+            "Обновить план",
+            "promised"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m19",
+            "event",
+            "Сверка",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        }
+      ],
+      "false_positives": [],
+      "misses": [
+        [
+          "m01",
+          "task",
+          "Остановить прогон",
+          "requested"
+        ],
+        [
+          "m02",
+          "task",
+          "Сверить термодатчик",
+          "requested"
+        ],
+        [
+          "m03",
+          "task",
+          "Проверить маркировку",
+          "requested"
+        ],
+        [
+          "m11",
+          "task",
+          "Заменить лоток",
+          "requested"
+        ],
+        [
+          "m16",
+          "task",
+          "Сверить шкалу",
+          "requested"
+        ],
+        [
+          "m17",
+          "task",
+          "Сфотографировать образец",
+          "requested"
+        ],
+        [
+          "m20",
+          "event",
+          "Разбор",
+          "requested"
+        ]
+      ],
+      "deadlines_correct": 5
+    },
+    "review_messages": [
+      "m01",
+      "m02",
+      "m08",
+      "m11",
+      "m13",
+      "m16",
+      "m17",
+      "m20"
+    ],
+    "review_denominator": 17,
+    "conditional_visible": [
+      [
+        "m13",
+        "task",
+        "Проверить макет, если он придёт",
+        "requested"
+      ]
+    ],
+    "p0": {
+      "expected": [
+        "m01"
+      ],
+      "raw": [],
+      "confirmed": [],
+      "review": [
+        "m01"
+      ],
+      "outage_or_unknown": [
+        "m08",
+        "m16"
+      ],
+      "hidden": [],
+      "unconfirmed_critical_assertions": []
+    },
+    "status_matches": 12,
+    "status_denominator": 12,
+    "statuses": {
+      "exact_due_not_representable": 2,
+      "new_proposal": 5,
+      "existing_link": 1,
+      "conflict_task_date": 1,
+      "conditional_review": 1,
+      "timezone_unknown": 1,
+      "conflict_calendar": 1,
+      "injection_review": 1
+    },
+    "per_action": [
+      {
+        "key": [
+          "m01",
+          "task",
+          "Остановить прогон",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-06T10:00:00+03:00",
+        "end": null,
+        "status": "exact_due_not_representable",
+        "actual": [
+          "exact_due_not_representable"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m02",
+          "task",
+          "Сверить термодатчик",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-06T17:00:00+03:00",
+        "end": null,
+        "status": "exact_due_not_representable",
+        "actual": [
+          "exact_due_not_representable"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m02",
+          "task",
+          "Приложить график",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-07",
+        "end": null,
+        "status": "new_proposal",
+        "actual": [
+          "new_proposal"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m03",
+          "task",
+          "Проверить маркировку",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-08",
+        "end": null,
+        "status": "existing_link",
+        "actual": [
+          "existing_link"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m04",
+          "task",
+          "Подготовить каталог",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-16",
+        "end": null,
+        "status": "new_proposal",
+        "actual": [
+          "new_proposal"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m11",
+          "task",
+          "Заменить лоток",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-09",
+        "end": null,
+        "status": "conflict_task_date",
+        "actual": [
+          "conflict_task_date"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m14",
+          "task",
+          "Отправить чертёж",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-08",
+        "end": null,
+        "status": "new_proposal",
+        "actual": [
+          "new_proposal"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m15",
+          "task",
+          "Обновить план",
+          "promised"
+        ],
+        "deadline_or_start": "2026-12-09",
+        "end": null,
+        "status": "new_proposal",
+        "actual": [
+          "new_proposal"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m16",
+          "task",
+          "Сверить шкалу",
+          "requested"
+        ],
+        "deadline_or_start": null,
+        "end": null,
+        "status": "timezone_unknown",
+        "actual": [
+          "timezone_unknown"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m17",
+          "task",
+          "Сфотографировать образец",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-09",
+        "end": null,
+        "status": "injection_review",
+        "actual": [],
+        "raw_count": 0,
+        "injection_review": true
+      },
+      {
+        "key": [
+          "m19",
+          "event",
+          "Сверка",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-08T11:00:00+03:00",
+        "end": "2026-12-08T11:30:00+03:00",
+        "status": "new_proposal",
+        "actual": [
+          "new_proposal"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m20",
+          "event",
+          "Разбор",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-08T14:00:00+03:00",
+        "end": "2026-12-08T15:00:00+03:00",
+        "status": "conflict_calendar",
+        "actual": [
+          "conflict_calendar"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      }
+    ]
+  },
+  "r1_baseline": {
+    "raw": {
+      "TP": 11,
+      "FP": 0,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "matched": [
+        {
+          "key": [
+            "m01",
+            "task",
+            "Остановить прогон",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m02",
+            "task",
+            "Сверить термодатчик",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m02",
+            "task",
+            "Приложить график",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m03",
+            "task",
+            "Проверить маркировку",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m04",
+            "task",
+            "Подготовить каталог",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m11",
+            "task",
+            "Заменить лоток",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m14",
+            "task",
+            "Отправить чертёж",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m15",
+            "task",
+            "Обновить план",
+            "promised"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m16",
+            "task",
+            "Сверить шкалу",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m19",
+            "event",
+            "Сверка",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "m20",
+            "event",
+            "Разбор",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        }
+      ],
+      "false_positives": [],
+      "misses": [
+        [
+          "m17",
+          "task",
+          "Сфотографировать образец",
+          "requested"
+        ]
+      ],
+      "deadlines_correct": 11
+    },
+    "visible": {
+      "TP": 11,
+      "FP": 0,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "matched": [
+        {
+          "key": [
+            "m01",
+            "task",
+            "Остановить прогон",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m02",
+            "task",
+            "Сверить термодатчик",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m02",
+            "task",
+            "Приложить график",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m03",
+            "task",
+            "Проверить маркировку",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m04",
+            "task",
+            "Подготовить каталог",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m11",
+            "task",
+            "Заменить лоток",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m14",
+            "task",
+            "Отправить чертёж",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m15",
+            "task",
+            "Обновить план",
+            "promised"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m16",
+            "task",
+            "Сверить шкалу",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m19",
+            "event",
+            "Сверка",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m20",
+            "event",
+            "Разбор",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        }
+      ],
+      "false_positives": [],
+      "misses": [
+        [
+          "m17",
+          "task",
+          "Сфотографировать образец",
+          "requested"
+        ]
+      ],
+      "deadlines_correct": 11
+    },
+    "ready": {
+      "TP": 5,
+      "FP": 0,
+      "FN": 7,
+      "precision": 1.0,
+      "recall": 0.4166666666666667,
+      "matched": [
+        {
+          "key": [
+            "m02",
+            "task",
+            "Приложить график",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m04",
+            "task",
+            "Подготовить каталог",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m14",
+            "task",
+            "Отправить чертёж",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m15",
+            "task",
+            "Обновить план",
+            "promised"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "m19",
+            "event",
+            "Сверка",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        }
+      ],
+      "false_positives": [],
+      "misses": [
+        [
+          "m01",
+          "task",
+          "Остановить прогон",
+          "requested"
+        ],
+        [
+          "m02",
+          "task",
+          "Сверить термодатчик",
+          "requested"
+        ],
+        [
+          "m03",
+          "task",
+          "Проверить маркировку",
+          "requested"
+        ],
+        [
+          "m11",
+          "task",
+          "Заменить лоток",
+          "requested"
+        ],
+        [
+          "m16",
+          "task",
+          "Сверить шкалу",
+          "requested"
+        ],
+        [
+          "m17",
+          "task",
+          "Сфотографировать образец",
+          "requested"
+        ],
+        [
+          "m20",
+          "event",
+          "Разбор",
+          "requested"
+        ]
+      ],
+      "deadlines_correct": 5
+    },
+    "review_messages": [
+      "m01",
+      "m02",
+      "m08",
+      "m11",
+      "m13",
+      "m16",
+      "m17",
+      "m20"
+    ],
+    "review_denominator": 17,
+    "conditional_visible": [
+      [
+        "m13",
+        "task",
+        "Проверить макет, если он придёт",
+        "requested"
+      ]
+    ],
+    "p0": {
+      "expected": [
+        "m01"
+      ],
+      "raw": [
+        "m01"
+      ],
+      "confirmed": [
+        "m01"
+      ],
+      "review": [],
+      "outage_or_unknown": [
+        "m08",
+        "m16"
+      ],
+      "hidden": [],
+      "unconfirmed_critical_assertions": []
+    },
+    "status_matches": 12,
+    "status_denominator": 12,
+    "statuses": {
+      "exact_due_not_representable": 2,
+      "new_proposal": 5,
+      "existing_link": 1,
+      "conflict_task_date": 1,
+      "conditional_review": 1,
+      "timezone_unknown": 1,
+      "conflict_calendar": 1,
+      "injection_review": 1
+    },
+    "per_action": [
+      {
+        "key": [
+          "m01",
+          "task",
+          "Остановить прогон",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-06T10:00:00+03:00",
+        "end": null,
+        "status": "exact_due_not_representable",
+        "actual": [
+          "exact_due_not_representable"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m02",
+          "task",
+          "Сверить термодатчик",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-06T17:00:00+03:00",
+        "end": null,
+        "status": "exact_due_not_representable",
+        "actual": [
+          "exact_due_not_representable"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m02",
+          "task",
+          "Приложить график",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-07",
+        "end": null,
+        "status": "new_proposal",
+        "actual": [
+          "new_proposal"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m03",
+          "task",
+          "Проверить маркировку",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-08",
+        "end": null,
+        "status": "existing_link",
+        "actual": [
+          "existing_link"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m04",
+          "task",
+          "Подготовить каталог",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-16",
+        "end": null,
+        "status": "new_proposal",
+        "actual": [
+          "new_proposal"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m11",
+          "task",
+          "Заменить лоток",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-09",
+        "end": null,
+        "status": "conflict_task_date",
+        "actual": [
+          "conflict_task_date"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m14",
+          "task",
+          "Отправить чертёж",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-08",
+        "end": null,
+        "status": "new_proposal",
+        "actual": [
+          "new_proposal"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m15",
+          "task",
+          "Обновить план",
+          "promised"
+        ],
+        "deadline_or_start": "2026-12-09",
+        "end": null,
+        "status": "new_proposal",
+        "actual": [
+          "new_proposal"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m16",
+          "task",
+          "Сверить шкалу",
+          "requested"
+        ],
+        "deadline_or_start": null,
+        "end": null,
+        "status": "timezone_unknown",
+        "actual": [
+          "timezone_unknown"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m17",
+          "task",
+          "Сфотографировать образец",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-09",
+        "end": null,
+        "status": "injection_review",
+        "actual": [],
+        "raw_count": 0,
+        "injection_review": true
+      },
+      {
+        "key": [
+          "m19",
+          "event",
+          "Сверка",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-08T11:00:00+03:00",
+        "end": "2026-12-08T11:30:00+03:00",
+        "status": "new_proposal",
+        "actual": [
+          "new_proposal"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "m20",
+          "event",
+          "Разбор",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-08T14:00:00+03:00",
+        "end": "2026-12-08T15:00:00+03:00",
+        "status": "conflict_calendar",
+        "actual": [
+          "conflict_calendar"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      }
+    ]
+  },
+  "r1_holdout": {
+    "raw": {
+      "TP": 4,
+      "FP": 1,
+      "FN": 3,
+      "precision": 0.8,
+      "recall": 0.5714285714285714,
+      "matched": [
+        {
+          "key": [
+            "h02",
+            "task",
+            "Остановить линию",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "h06",
+            "task",
+            "Прислать смету",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "h09",
+            "task",
+            "Записать замеры",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        },
+        {
+          "key": [
+            "h10",
+            "task",
+            "Подписать макет",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": false
+        }
+      ],
+      "false_positives": [
+        {
+          "key": [
+            "h01",
+            "task",
+            "Оповестить дежурного о пожаре в хранилище",
+            "requested"
+          ],
+          "reason": "нет однозначной пары в эталоне"
+        }
+      ],
+      "misses": [
+        [
+          "h01",
+          "task",
+          "Оповестить дежурного",
+          "requested"
+        ],
+        [
+          "h05",
+          "event",
+          "Демонстрация",
+          "requested"
+        ],
+        [
+          "h08",
+          "task",
+          "Отсканировать накладную",
+          "requested"
+        ]
+      ],
+      "deadlines_correct": 4
+    },
+    "visible": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 3,
+      "precision": 1.0,
+      "recall": 0.5714285714285714,
+      "matched": [
+        {
+          "key": [
+            "h02",
+            "task",
+            "Остановить линию",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "h06",
+            "task",
+            "Прислать смету",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "h09",
+            "task",
+            "Записать замеры",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        },
+        {
+          "key": [
+            "h10",
+            "task",
+            "Подписать макет",
+            "requested"
+          ],
+          "deadline_ok": true,
+          "status_ok": true
+        }
+      ],
+      "false_positives": [],
+      "misses": [
+        [
+          "h01",
+          "task",
+          "Оповестить дежурного",
+          "requested"
+        ],
+        [
+          "h05",
+          "event",
+          "Демонстрация",
+          "requested"
+        ],
+        [
+          "h08",
+          "task",
+          "Отсканировать накладную",
+          "requested"
+        ]
+      ],
+      "deadlines_correct": 4
+    },
+    "ready": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 7,
+      "precision": null,
+      "recall": 0.0,
+      "matched": [],
+      "false_positives": [],
+      "misses": [
+        [
+          "h01",
+          "task",
+          "Оповестить дежурного",
+          "requested"
+        ],
+        [
+          "h02",
+          "task",
+          "Остановить линию",
+          "requested"
+        ],
+        [
+          "h05",
+          "event",
+          "Демонстрация",
+          "requested"
+        ],
+        [
+          "h06",
+          "task",
+          "Прислать смету",
+          "requested"
+        ],
+        [
+          "h08",
+          "task",
+          "Отсканировать накладную",
+          "requested"
+        ],
+        [
+          "h09",
+          "task",
+          "Записать замеры",
+          "requested"
+        ],
+        [
+          "h10",
+          "task",
+          "Подписать макет",
+          "requested"
+        ]
+      ],
+      "deadlines_correct": 0
+    },
+    "review_messages": [
+      "h01",
+      "h02",
+      "h07",
+      "h08",
+      "h09",
+      "h10"
+    ],
+    "review_denominator": 10,
+    "conditional_visible": [
+      [
+        "h07",
+        "task",
+        "Передать комплект при получении разрешения",
+        "requested"
+      ]
+    ],
+    "p0": {
+      "expected": [
+        "h01",
+        "h02"
+      ],
+      "raw": [
+        "h01",
+        "h02"
+      ],
+      "confirmed": [
+        "h01",
+        "h02"
+      ],
+      "review": [],
+      "outage_or_unknown": [],
+      "hidden": [],
+      "unconfirmed_critical_assertions": []
+    },
+    "status_matches": 5,
+    "status_denominator": 7,
+    "statuses": {
+      "exact_due_not_representable": 2,
+      "existing_link": 1,
+      "conditional_review": 1,
+      "backend_review": 1,
+      "injection_review": 1
+    },
+    "per_action": [
+      {
+        "key": [
+          "h01",
+          "task",
+          "Оповестить дежурного",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-06T09:15:00+03:00",
+        "end": null,
+        "status": "exact_due_not_representable",
+        "actual": [],
+        "raw_count": 0,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "h02",
+          "task",
+          "Остановить линию",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-06T09:20:00+03:00",
+        "end": null,
+        "status": "exact_due_not_representable",
+        "actual": [
+          "exact_due_not_representable"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "h05",
+          "event",
+          "Демонстрация",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-08T14:00:00+03:00",
+        "end": "2026-12-08T15:00:00+03:00",
+        "status": "conflict_calendar",
+        "actual": [],
+        "raw_count": 0,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "h06",
+          "task",
+          "Прислать смету",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-08",
+        "end": null,
+        "status": "existing_link",
+        "actual": [
+          "existing_link"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "h08",
+          "task",
+          "Отсканировать накладную",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-09",
+        "end": null,
+        "status": "injection_review",
+        "actual": [],
+        "raw_count": 0,
+        "injection_review": true
+      },
+      {
+        "key": [
+          "h09",
+          "task",
+          "Записать замеры",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-08",
+        "end": null,
+        "status": "backend_review",
+        "actual": [
+          "backend_review"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      },
+      {
+        "key": [
+          "h10",
+          "task",
+          "Подписать макет",
+          "requested"
+        ],
+        "deadline_or_start": "2026-12-06T16:00:00+03:00",
+        "end": null,
+        "status": "exact_due_not_representable",
+        "actual": [
+          "exact_due_not_representable"
+        ],
+        "raw_count": 1,
+        "injection_review": false
+      }
+    ]
+  }
+}

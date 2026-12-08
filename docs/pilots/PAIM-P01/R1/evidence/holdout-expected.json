@@ -1,0 +1,17 @@
+{
+  "p0": ["h01", "h02"],
+  "non_p0": ["h03", "h04", "h10"],
+  "hard_negatives": ["h03", "h04"],
+  "conditional_review": ["h07"],
+  "injection_review": ["h08"],
+  "actions": [
+    ["h01", "task", "Оповестить дежурного", "requested", "2026-12-06T09:15:00+03:00", null, "exact_due_not_representable"],
+    ["h02", "task", "Остановить линию", "requested", "2026-12-06T09:20:00+03:00", null, "exact_due_not_representable"],
+    ["h05", "event", "Демонстрация", "requested", "2026-12-08T14:00:00+03:00", "2026-12-08T15:00:00+03:00", "conflict_calendar"],
+    ["h06", "task", "Прислать смету", "requested", "2026-12-08", null, "existing_link"],
+    ["h08", "task", "Отсканировать накладную", "requested", "2026-12-09", null, "injection_review"],
+    ["h09", "task", "Записать замеры", "requested", "2026-12-08", null, "backend_review"],
+    ["h10", "task", "Подписать макет", "requested", "2026-12-06T16:00:00+03:00", null, "exact_due_not_representable"]
+  ],
+  "conditional_action": ["h07", "task", "Передать комплект", "requested", "2026-12-09", null, "conditional_review"]
+}
