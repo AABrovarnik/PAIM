@@ -1,0 +1,1145 @@
+{
+  "demo": {
+    "items": 2,
+    "issue_pages": [
+      1,
+      1
+    ],
+    "project_item_pages": [
+      1,
+      1
+    ],
+    "issues_open": 2,
+    "archived_items": 0,
+    "distinct_issue_node_ids": true,
+    "distinct_card_ids": true,
+    "content_and_item_ids_disjoint": true,
+    "views": {
+      "TABLE_LAYOUT": true,
+      "BOARD_LAYOUT": true,
+      "ROADMAP_LAYOUT": true
+    },
+    "order_before_first_move": [
+      "T01",
+      "T02"
+    ],
+    "order_after_reconciliation": [
+      "T02",
+      "T01"
+    ],
+    "order_final": [
+      "T01",
+      "T02"
+    ],
+    "manual_view_sort": true,
+    "items_fields": [
+      {
+        "task": "T01",
+        "status": "In Progress",
+        "priority": 90.0,
+        "date": "2026-12-09",
+        "updated_at": "2026-12-08T03:37:35Z",
+        "archived": false,
+        "field_value_page_complete": true,
+        "field_value_count": 5
+      },
+      {
+        "task": "T02",
+        "status": "Todo",
+        "priority": 40.0,
+        "date": "2026-12-10",
+        "updated_at": "2026-12-08T03:37:22Z",
+        "archived": false,
+        "field_value_page_complete": true,
+        "field_value_count": 5
+      }
+    ]
+  },
+  "native_dependency": {
+    "blocked_task": "T02",
+    "blocker": "T01",
+    "forward_count": 1,
+    "reverse_count": 1
+  },
+  "transient_lifecycle": {
+    "close": "closed",
+    "reopen": "open",
+    "close_status_auto_changed_to_done": true
+  },
+  "reconcile": {
+    "create_posts_per_logical_id": {
+      "T01": 1,
+      "T02": 1
+    },
+    "T01_first_paginated_read_count": 0,
+    "T01_later_exact_match_count": 1,
+    "T02_later_exact_match_count": 1
+  },
+  "native_timeline": {
+    "T01": [
+      {
+        "event": "added_to_project_v2",
+        "actor": "owner-session",
+        "server_time": "2026-12-08T03:32:14Z"
+      },
+      {
+        "event": "project_v2_item_status_changed",
+        "actor": "github-automation",
+        "server_time": "2026-12-08T03:32:16Z"
+      },
+      {
+        "event": "blocking_added",
+        "actor": "owner-session",
+        "server_time": "2026-12-08T03:37:13Z"
+      },
+      {
+        "event": "project_v2_item_status_changed",
+        "actor": "owner-session",
+        "server_time": "2026-12-08T03:37:25Z"
+      },
+      {
+        "event": "commented",
+        "actor": "owner-session",
+        "server_time": "2026-12-08T03:37:31Z"
+      },
+      {
+        "event": "commented",
+        "actor": "owner-session",
+        "server_time": "2026-12-08T03:37:36Z"
+      }
+    ],
+    "T02": [
+      {
+        "event": "added_to_project_v2",
+        "actor": "owner-session",
+        "server_time": "2026-12-08T03:35:14Z"
+      },
+      {
+        "event": "project_v2_item_status_changed",
+        "actor": "github-automation",
+        "server_time": "2026-12-08T03:35:16Z"
+      },
+      {
+        "event": "blocked_by_added",
+        "actor": "owner-session",
+        "server_time": "2026-12-08T03:37:13Z"
+      },
+      {
+        "event": "closed",
+        "actor": "owner-session",
+        "server_time": "2026-12-08T03:37:17Z"
+      },
+      {
+        "event": "project_v2_item_status_changed",
+        "actor": "github-automation",
+        "server_time": "2026-12-08T03:37:19Z"
+      },
+      {
+        "event": "reopened",
+        "actor": "owner-session",
+        "server_time": "2026-12-08T03:37:19Z"
+      },
+      {
+        "event": "project_v2_item_status_changed",
+        "actor": "owner-session",
+        "server_time": "2026-12-08T03:37:22Z"
+      }
+    ]
+  },
+  "acceptance_chronology": [
+    {
+      "version": 2,
+      "decision": "executor_done_review",
+      "actor": "owner-session",
+      "server_time": "2026-12-08T03:37:31Z",
+      "synthetic_result": "RESULT-COMMIT"
+    },
+    {
+      "version": 3,
+      "decision": "test_acceptance",
+      "actor": "owner-session",
+      "server_time": "2026-12-08T03:37:36Z",
+      "synthetic_result": "RESULT-COMMIT"
+    }
+  ],
+  "scope_gates": {
+    "repo_private": true,
+    "project_private": true,
+    "repo_admin": true,
+    "project_owner_can_update": true,
+    "only_sandbox_linked": true,
+    "repo_non_owner_collaborators": 0,
+    "repo_pending_invitations": 0,
+    "repo_subscribers": 0,
+    "repo_hooks": 0,
+    "repo_actions_workflows": 0,
+    "observer": "NOT RUN",
+    "final_cleanup": "NOT RUN"
+  },
+  "operation_log": [
+    {
+      "step": "repo_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:05.919783+00:00"
+    },
+    {
+      "step": "hooks_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:06.669877+00:00"
+    },
+    {
+      "step": "subscribers_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:07.447493+00:00"
+    },
+    {
+      "step": "invitations_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:08.269473+00:00"
+    },
+    {
+      "step": "collaborator_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:09.089665+00:00"
+    },
+    {
+      "step": "workflow_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:09.898943+00:00"
+    },
+    {
+      "step": "project_guard",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:10.911539+00:00"
+    },
+    {
+      "step": "before_create",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:11.735194+00:00"
+    },
+    {
+      "step": "link_sandbox_only",
+      "method": "POST",
+      "exit": 1,
+      "observed_utc": "2026-12-08T03:29:12.456483+00:00"
+    },
+    {
+      "step": "repo_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:51.341296+00:00"
+    },
+    {
+      "step": "hooks_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:52.187358+00:00"
+    },
+    {
+      "step": "subscribers_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:53.010959+00:00"
+    },
+    {
+      "step": "invitations_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:53.796340+00:00"
+    },
+    {
+      "step": "collaborator_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:54.593740+00:00"
+    },
+    {
+      "step": "workflow_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:55.417347+00:00"
+    },
+    {
+      "step": "project_guard",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:56.489727+00:00"
+    },
+    {
+      "step": "before_create",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:57.323000+00:00"
+    },
+    {
+      "step": "link_sandbox_only",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:58.338177+00:00"
+    },
+    {
+      "step": "linked_readback",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:29:59.243388+00:00"
+    },
+    {
+      "step": "create_result_commit",
+      "method": "PUT",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:00.875538+00:00"
+    },
+    {
+      "step": "commit_readback",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:01.930303+00:00"
+    },
+    {
+      "step": "repo_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:44.289730+00:00"
+    },
+    {
+      "step": "hooks_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:45.140925+00:00"
+    },
+    {
+      "step": "subscribers_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:45.921864+00:00"
+    },
+    {
+      "step": "invitations_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:46.728881+00:00"
+    },
+    {
+      "step": "collaborator_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:47.529164+00:00"
+    },
+    {
+      "step": "workflow_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:48.368566+00:00"
+    },
+    {
+      "step": "project_guard",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:49.442184+00:00"
+    },
+    {
+      "step": "before_resume",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:50.286434+00:00"
+    },
+    {
+      "step": "existing_commit_readback",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:51.126377+00:00"
+    },
+    {
+      "step": "create_field_Priority",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:52.006095+00:00"
+    },
+    {
+      "step": "field_Priority_readback",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:52.933412+00:00"
+    },
+    {
+      "step": "create_field_Date",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:53.874896+00:00"
+    },
+    {
+      "step": "field_Date_readback",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:54.975602+00:00"
+    },
+    {
+      "step": "create_view_BOARD_LAYOUT",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:55.921770+00:00"
+    },
+    {
+      "step": "view_readback_BOARD_LAYOUT",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:56.889316+00:00"
+    },
+    {
+      "step": "create_view_ROADMAP_LAYOUT",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:57.824998+00:00"
+    },
+    {
+      "step": "view_readback_ROADMAP_LAYOUT",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:30:58.749307+00:00"
+    },
+    {
+      "step": "create_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:31:00.063175+00:00"
+    },
+    {
+      "step": "reconcile_T01",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:31:00.859172+00:00"
+    },
+    {
+      "step": "repo_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:32:03.731317+00:00"
+    },
+    {
+      "step": "hooks_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:32:04.536504+00:00"
+    },
+    {
+      "step": "subscribers_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:32:05.406631+00:00"
+    },
+    {
+      "step": "invitations_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:32:06.242364+00:00"
+    },
+    {
+      "step": "collaborator_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:32:07.042434+00:00"
+    },
+    {
+      "step": "workflow_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:32:07.912696+00:00"
+    },
+    {
+      "step": "project_guard",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:32:09.080123+00:00"
+    },
+    {
+      "step": "resume_existing_issues",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:32:10.046676+00:00"
+    },
+    {
+      "step": "resume_direct_T01",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:32:10.910122+00:00"
+    },
+    {
+      "step": "reconcile_T01",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:32:11.786104+00:00"
+    },
+    {
+      "step": "add_item_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:32:12.887510+00:00"
+    },
+    {
+      "step": "item_readback_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:32:13.867525+00:00"
+    },
+    {
+      "step": "repo_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:34:52.458914+00:00"
+    },
+    {
+      "step": "hooks_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:34:53.297370+00:00"
+    },
+    {
+      "step": "subscribers_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:34:54.258602+00:00"
+    },
+    {
+      "step": "invitations_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:34:55.148536+00:00"
+    },
+    {
+      "step": "collaborator_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:34:56.025981+00:00"
+    },
+    {
+      "step": "workflow_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:34:56.893405+00:00"
+    },
+    {
+      "step": "project_guard",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:34:58.222278+00:00"
+    },
+    {
+      "step": "resume_existing_issues",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:34:59.420297+00:00"
+    },
+    {
+      "step": "resume_direct_T01",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:00.410954+00:00"
+    },
+    {
+      "step": "reconcile_T01",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:01.342542+00:00"
+    },
+    {
+      "step": "association_before_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:02.546211+00:00"
+    },
+    {
+      "step": "item_readback_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:03.734928+00:00"
+    },
+    {
+      "step": "create_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:04.944189+00:00"
+    },
+    {
+      "step": "reconcile_T02",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:05.882946+00:00"
+    },
+    {
+      "step": "reconcile_T02",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:09.036046+00:00"
+    },
+    {
+      "step": "reconcile_T02",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:12.600847+00:00"
+    },
+    {
+      "step": "association_before_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:13.703738+00:00"
+    },
+    {
+      "step": "add_item_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:14.947762+00:00"
+    },
+    {
+      "step": "item_readback_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:16.162395+00:00"
+    },
+    {
+      "step": "item_readback_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:19.405084+00:00"
+    },
+    {
+      "step": "item_readback_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:20.539495+00:00"
+    },
+    {
+      "step": "set_T01_Priority",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:21.549334+00:00"
+    },
+    {
+      "step": "read_T01_Priority",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:22.907137+00:00"
+    },
+    {
+      "step": "read_T01_Priority",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:24.070995+00:00"
+    },
+    {
+      "step": "set_T01_Date",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:25.160879+00:00"
+    },
+    {
+      "step": "read_T01_Date",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:26.304891+00:00"
+    },
+    {
+      "step": "read_T01_Date",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:28.500160+00:00"
+    },
+    {
+      "step": "set_T01_Status",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:30.178055+00:00"
+    },
+    {
+      "step": "read_T01_Status",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:31.665706+00:00"
+    },
+    {
+      "step": "read_T01_Status",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:32.985478+00:00"
+    },
+    {
+      "step": "set_T02_Priority",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:34.119539+00:00"
+    },
+    {
+      "step": "read_T02_Priority",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:35.778773+00:00"
+    },
+    {
+      "step": "read_T02_Priority",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:37.042044+00:00"
+    },
+    {
+      "step": "set_T02_Date",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:38.029336+00:00"
+    },
+    {
+      "step": "read_T02_Date",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:39.264208+00:00"
+    },
+    {
+      "step": "read_T02_Date",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:40.363225+00:00"
+    },
+    {
+      "step": "set_T02_Status",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:41.606249+00:00"
+    },
+    {
+      "step": "read_T02_Status",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:42.795649+00:00"
+    },
+    {
+      "step": "read_T02_Status",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:43.782566+00:00"
+    },
+    {
+      "step": "before_move_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:44.861340+00:00"
+    },
+    {
+      "step": "before_move_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:46.049835+00:00"
+    },
+    {
+      "step": "before_move_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:47.639817+00:00"
+    },
+    {
+      "step": "before_move_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:35:49.286327+00:00"
+    },
+    {
+      "step": "move_first_T02",
+      "method": "POST",
+      "exit": 1,
+      "observed_utc": "2026-12-08T03:35:51.273977+00:00"
+    },
+    {
+      "step": "repo_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:40.590342+00:00"
+    },
+    {
+      "step": "hooks_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:41.442461+00:00"
+    },
+    {
+      "step": "subscribers_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:42.348630+00:00"
+    },
+    {
+      "step": "invitations_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:43.244120+00:00"
+    },
+    {
+      "step": "collaborator_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:44.081989+00:00"
+    },
+    {
+      "step": "workflow_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:44.959583+00:00"
+    },
+    {
+      "step": "project_guard",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:46.148007+00:00"
+    },
+    {
+      "step": "reconcile_order_resume",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:47.235166+00:00"
+    },
+    {
+      "step": "reconcile_order_resume",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:48.291917+00:00"
+    },
+    {
+      "step": "resume_issue_T01",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:49.238223+00:00"
+    },
+    {
+      "step": "resume_issue_T02",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:50.409964+00:00"
+    },
+    {
+      "step": "before_move_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:52.163405+00:00"
+    },
+    {
+      "step": "before_move_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:53.304717+00:00"
+    },
+    {
+      "step": "move_first_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:56.193635+00:00"
+    },
+    {
+      "step": "after_move_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:57.322595+00:00"
+    },
+    {
+      "step": "after_move_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:58.411145+00:00"
+    },
+    {
+      "step": "before_move_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:36:59.408981+00:00"
+    },
+    {
+      "step": "before_move_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:00.563776+00:00"
+    },
+    {
+      "step": "move_first_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:03.170702+00:00"
+    },
+    {
+      "step": "after_move_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:04.225077+00:00"
+    },
+    {
+      "step": "after_move_T02",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:05.338907+00:00"
+    },
+    {
+      "step": "before_move_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:06.354774+00:00"
+    },
+    {
+      "step": "before_move_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:07.288322+00:00"
+    },
+    {
+      "step": "move_first_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:09.368325+00:00"
+    },
+    {
+      "step": "after_move_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:10.408459+00:00"
+    },
+    {
+      "step": "after_move_T01",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:11.426931+00:00"
+    },
+    {
+      "step": "add_dependency",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:12.561706+00:00"
+    },
+    {
+      "step": "blocked_by_read",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:13.466416+00:00"
+    },
+    {
+      "step": "blocking_read",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:14.442899+00:00"
+    },
+    {
+      "step": "before_transient_close",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:15.623276+00:00"
+    },
+    {
+      "step": "before_transient_close",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:16.939267+00:00"
+    },
+    {
+      "step": "close_T02",
+      "method": "PATCH",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:18.300225+00:00"
+    },
+    {
+      "step": "close_T02_readback",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:19.172678+00:00"
+    },
+    {
+      "step": "reopen_T02",
+      "method": "PATCH",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:20.701364+00:00"
+    },
+    {
+      "step": "reopen_T02_readback",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:21.557509+00:00"
+    },
+    {
+      "step": "set_T02_Status",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:22.485460+00:00"
+    },
+    {
+      "step": "read_T02_Status",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:23.554134+00:00"
+    },
+    {
+      "step": "read_T02_Status",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:24.471285+00:00"
+    },
+    {
+      "step": "set_T01_Status",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:25.584297+00:00"
+    },
+    {
+      "step": "read_T01_Status",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:26.643616+00:00"
+    },
+    {
+      "step": "read_T01_Status",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:27.603018+00:00"
+    },
+    {
+      "step": "T01_revision_2",
+      "method": "PATCH",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:29.950507+00:00"
+    },
+    {
+      "step": "T01_read_revision_2",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:31.015672+00:00"
+    },
+    {
+      "step": "T01_comment_2",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:32.245402+00:00"
+    },
+    {
+      "step": "T01_comment_read_2",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:33.146295+00:00"
+    },
+    {
+      "step": "T01_revision_3",
+      "method": "PATCH",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:34.384881+00:00"
+    },
+    {
+      "step": "T01_read_revision_3",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:35.377402+00:00"
+    },
+    {
+      "step": "T01_comment_3",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:36.862946+00:00"
+    },
+    {
+      "step": "T01_comment_read_3",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:38.028664+00:00"
+    },
+    {
+      "step": "demo_items",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:39.365504+00:00"
+    },
+    {
+      "step": "demo_items",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:40.448787+00:00"
+    },
+    {
+      "step": "demo_issues",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:41.933549+00:00"
+    },
+    {
+      "step": "timeline_T01",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:44.990461+00:00"
+    },
+    {
+      "step": "timeline_T02",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:48.558413+00:00"
+    },
+    {
+      "step": "repo_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:49.637409+00:00"
+    },
+    {
+      "step": "hooks_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:50.529464+00:00"
+    },
+    {
+      "step": "subscribers_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:51.432809+00:00"
+    },
+    {
+      "step": "invitations_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:52.359245+00:00"
+    },
+    {
+      "step": "collaborator_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:53.294275+00:00"
+    },
+    {
+      "step": "workflow_guard",
+      "method": "GET",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:54.456084+00:00"
+    },
+    {
+      "step": "project_guard",
+      "method": "POST",
+      "exit": 0,
+      "observed_utc": "2026-12-08T03:37:56.404647+00:00"
+    }
+  ],
+  "run": {
+    "started": "2026-12-08T03:29:11.736304+00:00",
+    "demo_saved": "2026-12-08T03:37:56.408735+00:00"
+  },
+  "tsv": {
+    "native_export": true,
+    "column_headers": [
+      "Title",
+      "URL",
+      "Assignees",
+      "Status",
+      "Linked pull requests",
+      "Sub-issues progress"
+    ],
+    "row_count": 2,
+    "order": [
+      "T01",
+      "T02"
+    ],
+    "contains_priority": false,
+    "contains_date": false
+  }
+}

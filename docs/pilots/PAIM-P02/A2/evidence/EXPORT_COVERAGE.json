@@ -1,0 +1,39 @@
+{
+  "project_fields": 15,
+  "items": [
+    {
+      "task": "T01",
+      "types": [
+        "ProjectV2ItemFieldRepositoryValue",
+        "ProjectV2ItemFieldTextValue",
+        "ProjectV2ItemFieldSingleSelectValue",
+        "ProjectV2ItemFieldNumberValue",
+        "ProjectV2ItemFieldDateValue"
+      ],
+      "named_values": [
+        "Title",
+        "Status",
+        "Priority",
+        "Date"
+      ],
+      "unexpanded_value_nodes": 1
+    },
+    {
+      "task": "T02",
+      "types": [
+        "ProjectV2ItemFieldRepositoryValue",
+        "ProjectV2ItemFieldTextValue",
+        "ProjectV2ItemFieldSingleSelectValue",
+        "ProjectV2ItemFieldNumberValue",
+        "ProjectV2ItemFieldDateValue"
+      ],
+      "named_values": [
+        "Title",
+        "Status",
+        "Priority",
+        "Date"
+      ],
+      "unexpanded_value_nodes": 1
+    }
+  ]
+}
