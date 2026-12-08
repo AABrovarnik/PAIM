@@ -1,17 +1,49 @@
-# PAIM-P02-ARCH-QA — ТЗ независимой архитектурной экспертизы
-Статус: PREPARED / NOT STARTED. Не runtime XVD P02-D. Независимый Codex в новом контексте, не автор решений; read-only анализ проверяемых исходников, разрешены только отчётные изменения в QA/ этого этапа после запуска. 
-## Общие правила исполнения
-Запуск только после отдельного решения владельца и передачи ссылки. Codex CLI в существующей рабочей папке `$HOME\Documents\ChatGPT\PAIM-ARCH`, репозиторий AABrovarnik/PAIM, ветка feature/paim-p01. Безопасно синхронизировать, проверить git status, remote, SHA и фактический доступ; не сбрасывать чужие изменения, не force push. При несовпадении scope остановить затронутую операцию. Прочитать AGENTS.md, docs/REUSE_FIRST.md, OWNER_DECISION.md и PILOT_PLAN.md этого этапа, исходные источники. Один координатор, существующая подписка, GPT-6.2 Sol Medium как кандидат, фактически проверить модель/effort/tier, $0 дополнительных расходов. Не устанавливать ПО, не менять права/credentials, не использовать отдельный платный API, не запускать VPS, реальные Gmail/Google Tasks/Calendar/Telegram, не менять visibility, не merge/deploy, не переходить в Stage II. Не публиковать secrets, персональные данные, raw private logs. Публичный репозиторий только для разрешённых синтетических/проектных материалов. Не изменять исторические файлы. Результат: фактические команды, exit codes, источники, ограничения, NOT RUN/BLOCKED для неисполненного, токены/время/квота/расходы (UNKNOWN если недоступны). Commit/push только разрешённых отчётных артефактов в согласованной ветке, проверить удалённый SHA и содержимое. Не дублировать в Drive. Итоговая приёмка за владельцем.
+# PAIM-P02-ARCH-QA — независимая архитектурная экспертиза
 
-## Исходники
-Pinned базовый срез 21b6a913d9bca42852f5ea0565ba7fec8c98b951: [TASK_MANAGER_REQUIREMENTS](../../architecture-revision/v1.0/TASK_MANAGER_REQUIREMENTS.md), [TM-R01](../../research/TM_R01_RESEARCH.md), [P01 owner decision](../PAIM-P01/OWNER_DECISION.md), [R1 report](../PAIM-P01/R1/REPORT.md), [R1 XVD](../PAIM-P01/R1/evidence/XVD.md), [план P02](PILOT_PLAN.md). Дополнительно актуальный commit запуска с OWNER_DECISION.md P02, P02-A/B ТЗ и обновлённым architecture addendum. Проверить historical ARCH-QA, AITM v1.0/runtime v0.1.2, A01/A04/A06/A07, XVD; найти точные пути/ref, не полагаться на названия. Если A выполнено, включить его отчёт и evidence, иначе отметить A NOT RUN, не выдавать предположения за runtime verification.
-## Объект экспертизы
-Q01: trace требований владельца (multi-channel, unified registry, CRUD, queue, tracking, chronology, knowledge, public/private) к контрактам, проверкам, решениям; distinguish approved vs proposal vs future.
-Q02: Source of Truth матрица по object/field: tracker native state, PAIM policy/proposals/approval/derived queue, Google Tasks/Calendar external state, Git commit/artifacts, KB approved originals; one logical ID/link, conflict/revision, delete/revoke, no duplicate master, no hidden sync loop. 
-Q03: распределение функций LLM/deterministic/tracker/knowledge/owner, reuse existing runtime, A01/A04/A06/A07, single scheduler authority; не создавать второй CRUD/dispatcher/KB без доказанного gap; приоритет vs eligibility/order, deps/cycle, exact dates/timezone, idempotency/reconcile and ownership.
-Q04: threat and trust boundaries: unauthorized actions, prompt injection, cross-account leak, stale/partial, approval and revocation, uncertainty after restart, P0 independence; public development vs private production separation, independently scoped Projects visibility, ACL, tokens, public history/copies, secrets outside git, sanitized outward changes, migration/rollback plan not permission. Не считать private достаточной гарантией. 
-Q05: оценить целесообразность GitHub первого кандидата vs Google Tasks/Plane/OpenProject, capability claims vs actual read/write, real permissions unknown, costs/maintenance/portability/history gaps; проверить арифметику и основания экспертных баллов TM-R01, не подменять их тестами. Не запускать мутации/установки; при необходимости read-only проверка официальных docs.
-Q06: проверка дизайна B: сравнимость A/B, freeze before tuning, holdout leakage, strict/semantic scoring, P0 and visible vs ready metrics, false negatives, evidence, resource cap, regression coverage, независимость XVD. Не считать один call доказанным снижением стоимости.
-Q07: gates and minimum next step: A read-only and mock vs live smoke permission, B dependencies, no auto C/D/live, owner acceptance, real workload proof; проверить полноту deliverables и отсутствие лишней архитектуры. 
-## Метод и результат
-Одна независимая экспертная сессия, без группы агентов; установить commit/ref и фактическую модель/ресурсы. Статическая сверка документов и релевантного кода, источник file:line/commit для каждого finding; не повторять эксперимент автоматически. Указать inspected/reproduced/NOT RUN, risk severity, evidence, impact, minimal remedy, owner decision required. Отдельно contradictions and missing evidence; не исправлять архитектуру в рамках проверки. QA/ARCH_QA_REPORT.md, QA/TRACE_MATRIX.md (Q01–Q07 и требования), QA/FINDINGS.md (ID, severity, evidence, recommendation), QA/USAGE.md. Экспертный вывод READY / READY WITH CONDITIONS / NOT READY только для следующего согласованного шага, не для эксплуатации; итоговая приёмка владельца. Stop after publication.
+## 1. Паспорт
+| Поле | Значение |
+|---|---|
+| ID / версия | P02-ARCH-QA / 1.1 |
+| Статус | PREPARED / WAITING A2 / NOT STARTED |
+| Исполнитель | Независимый Codex, свежий контекст, не автор решений |
+| Среда | PAIM-ARCH, feature/paim-p01 |
+| Бюджет | $0, существующая подписка |
+
+## 2. Цель
+Проверить SoT, архитектуру единого реестра, безопасность, отсутствие дублирования и целесообразность кандидата после A/A2. Это статическая архитектурная экспертиза, не runtime XVD P02-D и не приёмка владельца.
+
+## 3. Исходные данные
+- [Решения](OWNER_DECISION.md), [план](PILOT_PLAN.md), [требования](../../architecture-revision/v1.0/TASK_MANAGER_REQUIREMENTS.md), [TM-R01](../../research/TM_R01_RESEARCH.md), регламент, AGENTS.
+- P01 owner decision, R1 REPORT/XVD, исторический ARCH-QA, AITM v1.0/runtime v0.1.2, A01/A04/A06/A07, XVD; установить точные paths/ref.
+- P02-A pinned 2c4e579f48c2030af5abda56eca566cd89c73a57: [REPORT](A/REPORT.md), [matrix](A/CAPABILITY_MATRIX.md), [read-only](A/evidence/READ_ONLY.md), [tests](A/evidence/TESTS_AND_USAGE.md). A принят с ограничениями: Projects BLOCKED, remote CRUD NOT RUN, 8 PR/0 Issues, fixture не remote proof.
+- [A2 ТЗ](P02_A2_TASK.md), [access procedure](PROJECT_ACCESS_PROCEDURE.md); на момент запуска получить A2 report/commit/evidence и owner review. Если A2 не завершено, не запускать QA без отдельного решения владельца. При partial A2 явно отметить недоказанное; не подменять локальным fixture. Private evidence читать только с разрешением, не публиковать его в PAIM.
+- [B ТЗ](P02_B_TASK.md). Freeze актуальный SHA запуска и источники, не полагаться на moving links.
+
+## 4. Требования и план экспертизы
+| ID | Предмет | Проверка |
+|---|---|---|
+| Q01 | Требования | Trace multi-channel, registry, CRUD, queue, tracking, chronology, KB, public/private; approved vs proposal/future |
+| Q02 | SoT | Object/field ownership tracker/PAIM/Google/Git/KB; logical ID, version, conflicts, delete/revoke, no duplicate master/sync loop |
+| Q03 | Разделение функций | LLM/deterministic/tracker/KB/owner; reuse A01/A04/A06/A07/PS03; single scheduler, eligibility/order/deps/cycle, date/time, reconcile, no duplicate CRUD |
+| Q04 | Security | Scope/injection/stale/partial/revoke/uncertain/P0; independent private repo/Project ACL, broad OAuth scopes, cleanup, secret isolation, public copies, sanitized outward changes, migration/rollback |
+| Q05 | Целесообразность | A/A2 actual capabilities vs docs/fixtures; native history gaps, order vs sort, export/restore, observer/permissions; alternatives Plane/OpenProject/Tasks; cost and arithmetic TM-R01; no claims beyond proof |
+| Q06 | Дизайн B | Fair A/B, holdout freeze/blindness, strict/semantic scoring, P0/visible/ready, evidence and resource cap, XVD independence |
+| Q07 | Гейты | A accepted limitations; A2 actual evidence/remaining gaps, separate B approval, no automatic C/D/live, measured workload benefit, minimum architecture |
+
+## 5. Метод
+1. Безопасно синхронизировать existing PAIM-ARCH, verify git status/remote/SHA/scope, read current instructions and sources.
+2. Один независимый экспертный контекст; статически сверить документы, relevant code и A/A2 evidence. У каждого finding file:line/commit; distinguish inspected/reproduced/NOT RUN, severity, impact, minimal remedy, owner decision.
+3. Проверить непротиворечивость доступа, фактическую историю, ограничения A2 и отсутствие выхода за sandbox; не запускать повторно remote smoke и не исправлять архитектуру в этой сессии.
+4. Проверить критерии B и минимальную последовательность дальнейших работ. Рекомендовать только обоснованный следующий шаг.
+
+## 6. Ограничения
+Отдельный запуск после A2 owner review. Existing subscription, один координатор, GPT-6.2 Sol Medium candidate, фактические model/effort/tier/quota фиксировать, UNKNOWN если недоступно. Без install/paid API/new rights/credentials/real data/remote mutations (кроме разрешённой публикации отчёта)/VPS/merge/deploy/Stage II. Не изменять исторические материалы, чужие файлы и visibility, не reset/force push. Не публиковать private raw logs/IDs/URLs/secrets. Read-only official docs допустимы. Не переисполнять эксперимент автоматически.
+
+## 7. Проверки и критерии приёмки
+Q01–Q07 покрыты trace matrix; по каждой проверке указаны evidence и limits. Findings severity/impact/remedy, contradictions/missing evidence, native vs adapter vs gap. Ноль неразрешённых эффектов, $0 дополнительных расходов. Экспертный READY/READY WITH CONDITIONS/NOT READY только для следующего согласованного шага, не production. Итоговая оценка владельца. 
+
+## 8. Отчётные материалы
+`QA/ARCH_QA_REPORT.md`, `QA/TRACE_MATRIX.md`, `QA/FINDINGS.md`, `QA/USAGE.md`. Команды/exit codes/источники/ограничения/ресурсы. Commit/push только отчётных материалов в согласованной ветке, verify remote SHA/readback; без Drive.
+
+## 9. Контрольные точки
+A2 завершено и рассмотрено → отдельная команда запуска QA → independent review → публикация → stop → owner decision B. Не запускать B/C/D автоматически.
